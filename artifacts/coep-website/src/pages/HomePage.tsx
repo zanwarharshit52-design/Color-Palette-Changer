@@ -116,16 +116,16 @@ const RESEARCH_PAPERS: ResearchPaper[] = [
 const TIMELINE_PREVIEW = [
   { year: "1854", title: "Foundation — Poona Civil Engineering College", description: "Founded by the British under Col. Francis Oliphant as Poona Civil Engineering College, one of the first engineering institutions in Asia.", color: RED, imageUrl: "/assets/generated/timeline-1854-foundation.dim_800x500.jpg" },
   { year: "1911", title: "Renamed — College of Engineering, Pune", description: "Re-designated as the College of Engineering, Pune (COEP), marking a new era of expanded programs and modernized infrastructure.", color: GOLD, imageUrl: "/assets/generated/timeline-1911-rename.dim_800x500.jpg" },
-  { year: "1947", title: "Post-Independence Expansion", description: "Following Indian independence, COEP expanded rapidly under the Maharashtra Government, becoming a premier institution for the nation's engineering workforce.", color: RED, imageUrl: "/assets/generated/timeline-1947-independence.dim_800x500.jpg" },
-  { year: "2022", title: "Elevated to Autonomous University Status", description: "Elevated to COEP Technological University — a Unitary Public University of the Government of Maharashtra, with full academic and administrative autonomy.", color: RED, imageUrl: "/assets/generated/timeline-2022-university.dim_800x500.jpg" },
+  { year: "1947", title: "Post-Independence Expansion", description: "Following Indian independence, COEP expanded rapidly under the Maharashtra Government, becoming a premier institution for the nation's engineering workforce.", color: GOLD, imageUrl: "/assets/generated/timeline-1947-independence.dim_800x500.jpg" },
+  { year: "2022", title: "Elevated to Autonomous University Status", description: "Elevated to COEP Technological University — a Unitary Public University of the Government of Maharashtra, with full academic and administrative autonomy.", color: GOLD, imageUrl: "/assets/generated/timeline-2022-university.dim_800x500.jpg" },
 ];
 
 const LIFE_IMAGES = [
   { label: "Historic Campus", gradient: "linear-gradient(135deg, #1A1A1A 20%, #DC2626 100%)" },
-  { label: "Sports & Athletics", gradient: "linear-gradient(135deg, #2A2A2A 0%, #1A1A1A 100%)" },
-  { label: "Cultural Fests", gradient: "linear-gradient(135deg, #C9A84C 0%, #EAB308 100%)" },
-  { label: "Research Labs", gradient: "linear-gradient(135deg, #1A1A1A 0%, #DC2626 100%)" },
-  { label: "Library", gradient: "linear-gradient(135deg, #2A2A2A 0%, #DC2626 100%)" },
+  { label: "Sports & Athletics", gradient: "linear-gradient(135deg, #2A2A2A 0%, #EAB308 100%)" },
+  { label: "Cultural Fests", gradient: "linear-gradient(135deg, #EAB308 0%, #FACC15 100%)" },
+  { label: "Research Labs", gradient: "linear-gradient(135deg, #EAB308 0%, #1A1A1A 100%)" },
+  { label: "Library", gradient: "linear-gradient(135deg, #2A2A2A 0%, #EAB308 100%)" },
 ];
 
 /* ─── Hero slides ────────────────────────────────────────────────────── */
@@ -250,8 +250,8 @@ function HeroSlider() {
           <div
             className="inline-flex items-center gap-2 px-3 py-1 mb-5 text-xs font-bold uppercase tracking-widest"
             style={{
-              background: RED,
-              color: "#fff",
+              background: GOLD,
+              color: "#0A0A0A",
               opacity: animating ? 0 : 1,
               transform: animating ? "translateY(8px)" : "translateY(0)",
               transition: "opacity 0.5s ease 0.1s, transform 0.5s ease 0.1s",
@@ -259,7 +259,7 @@ function HeroSlider() {
           >
             <span
               className="w-1.5 h-1.5 rounded-full"
-              style={{ background: GOLD }}
+              style={{ background: "#0A0A0A" }}
             />
             {slide.tag}
           </div>
@@ -477,8 +477,8 @@ function PortraitCard({ title, date, description, tag, gradient, index }: {
           }}
         />
         <div
-          className="absolute top-3 left-3 px-2.5 py-1 text-xs font-bold uppercase tracking-wider text-white"
-          style={{ background: `${RED}ee` }}
+          className="absolute top-3 left-3 px-2.5 py-1 text-xs font-bold uppercase tracking-wider"
+          style={{ background: GOLD, color: "#0A0A0A" }}
         >
           {tag}
         </div>
@@ -493,7 +493,7 @@ function PortraitCard({ title, date, description, tag, gradient, index }: {
         <div className="flex items-center gap-1.5 mt-auto pt-3 border-t border-gray-100">
           <span
             className="text-xs font-medium px-2.5 py-1"
-            style={{ background: "rgba(200,16,46,0.08)", color: RED }}
+            style={{ background: "rgba(234,179,8,0.12)", color: "#92700a" }}
           >
             {date}
           </span>
@@ -596,7 +596,7 @@ function SectionHead({ label, title, desc, light = false }: { label: string; tit
         transition: "opacity 0.6s ease, transform 0.6s ease",
       }}
     >
-      <p className="typo-section-label mb-2 font-semibold" style={{ color: light ? "rgba(255,255,255,0.7)" : RED }}>{label}</p>
+      <p className="typo-section-label mb-2 font-semibold" style={{ color: light ? "#FACC15" : GOLD }}>{label}</p>
       <h2 className="typo-section-headline" style={{ color: textColor }}>{title}</h2>
       {desc && <p className="typo-body mt-2" style={{ color: light ? "rgba(255,255,255,0.65)" : "#555" }}>{desc}</p>}
       <div style={{ marginTop: "0.75rem", height: 3, width: 56, background: GOLD, borderRadius: 2 }} />
@@ -613,7 +613,7 @@ function EventsSection() {
         <PortraitCarousel items={EVENTS} sectionId="events" />
         <div className="flex gap-2 justify-center mt-8">
           {EVENTS.map((ev) => (
-            <div key={ev.title} className="rounded-full" style={{ width: 8, height: 8, background: "rgba(200,16,46,0.18)" }} />
+            <div key={ev.title} className="rounded-full" style={{ width: 8, height: 8, background: "rgba(234,179,8,0.45)" }} />
           ))}
         </div>
       </div>
@@ -662,7 +662,7 @@ function CollabLogoTicker({ partners, reverse }: { partners: CollabPartner[]; re
       >
         {items.map((p, i) => (
           <div key={`collab-${i}-${p.name}`} className="flex-shrink-0 flex items-center justify-center px-4 py-2 border font-semibold text-xs uppercase tracking-wider"
-            style={{ background: "#fff", borderColor: "rgba(200,16,46,0.15)", color: RED, minWidth: 120 }}
+            style={{ background: "#fff", borderColor: "rgba(234,179,8,0.35)", color: "#7a5f00", minWidth: 120 }}
           >
             {p.name}
             {p.country && <span className="ml-1.5 opacity-55 text-[10px] normal-case font-normal">{p.country}</span>}
@@ -751,12 +751,12 @@ function LatestNews() {
             <div key={item.num} className="group relative flex gap-5 py-7 px-2 cursor-pointer">
               <div
                 className="flex-shrink-0 font-black leading-none select-none"
-                style={{ fontSize: "clamp(2.8rem, 5vw, 4.2rem)", color: "rgba(200,16,46,0.15)", minWidth: "4rem", fontFamily: "var(--font-nav)" }}
+                style={{ fontSize: "clamp(2.8rem, 5vw, 4.2rem)", color: "rgba(234,179,8,0.35)", minWidth: "4rem", fontFamily: "var(--font-nav)" }}
               >
                 {String(item.num).padStart(2, "0")}
               </div>
               <div className="flex-1 min-w-0 flex flex-col justify-center">
-                <span className="text-xs font-semibold px-2 py-0.5 inline-block w-fit mb-2" style={{ background: "rgba(200,16,46,0.08)", color: RED }}>{item.date}</span>
+                <span className="text-xs font-semibold px-2 py-0.5 inline-block w-fit mb-2" style={{ background: "rgba(234,179,8,0.13)", color: "#92700a" }}>{item.date}</span>
                 <h3 className="font-baskerville font-bold leading-snug mb-1.5 text-base" style={{ color: DARK }}>{item.title}</h3>
                 <p className="typo-footer-body text-gray-500 line-clamp-2">{item.excerpt}</p>
               </div>
