@@ -63,7 +63,7 @@ export function FacultyPage() {
         className="relative overflow-hidden"
         style={{
           background:
-            "linear-gradient(135deg, #2A2A2A 0%, #DC2626 55%, #2A2A2A 100%)",
+            "linear-gradient(135deg, #4B5563 0%, #DC2626 55%, #4B5563 100%)",
           minHeight: "340px",
         }}
       >
@@ -332,7 +332,7 @@ export function FacultyPage() {
                 </div>
                 <h3
                   className="typo-card-title font-semibold mb-2"
-                  style={{ color: "#2A2A2A" }}
+                  style={{ color: "#4B5563" }}
                 >
                   No faculty found
                 </h3>
@@ -361,7 +361,7 @@ export function FacultyPage() {
       <motion.section
         className="py-12 md:py-16"
         style={{
-          background: "linear-gradient(135deg, #2A2A2A 0%, #DC2626 100%)",
+          background: "linear-gradient(135deg, #4B5563 0%, #DC2626 100%)",
         }}
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
@@ -380,7 +380,7 @@ export function FacultyPage() {
           <Link
             to={DMS_ROUTE}
             className="inline-flex items-center gap-2 px-7 py-3 rounded-xl font-body font-bold text-sm transition-all hover:scale-105 hover:brightness-110 shrink-0"
-            style={{ background: "#EAB308", color: "#2A2A2A" }}
+            style={{ background: "#EAB308", color: "#4B5563" }}
           >
             Explore DMS
             <ArrowRight className="w-4 h-4" />
@@ -462,7 +462,7 @@ function FacultyGridCard({ faculty, index }: CardProps) {
         {faculty.isSpecial && (
           <div
             className="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-body font-bold uppercase tracking-wider"
-            style={{ background: "#EAB308", color: "#2A2A2A" }}
+            style={{ background: "#EAB308", color: "#4B5563" }}
           >
             Featured
           </div>
@@ -491,7 +491,7 @@ function FacultyGridCard({ faculty, index }: CardProps) {
         <div>
           <h3
             className="typo-card-title leading-snug line-clamp-2"
-            style={{ color: "#2A2A2A" }}
+            style={{ color: "#4B5563" }}
           >
             {faculty.name}
           </h3>

@@ -3,8 +3,8 @@ import { motion, useInView, useMotionValue, useSpring } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 
 const COBALT = "#DC2626";
-const DEEP_BLUE = "#2A2A2A";
-const MIDNIGHT = "#111111";
+const DEEP_BLUE = "#4B5563";
+const MIDNIGHT = "#374151";
 const GOLD = "#EAB308";
 
 const PLACEMENT_STATS = [
@@ -16,30 +16,30 @@ const PLACEMENT_STATS = [
 
 const COMPANIES = [
   { name: "TCS", color: "#DC2626" },
-  { name: "Infosys", color: "#007CC3" },
-  { name: "Wipro", color: "#341C75" },
-  { name: "Cognizant", color: "#0033A0" },
-  { name: "KPMG", color: "#00338D" },
-  { name: "Deloitte", color: "#86BC25" },
-  { name: "EY", color: "#C4A000" },
-  { name: "PwC", color: "#E0301E" },
-  { name: "HDFC Bank", color: "#004C8F" },
-  { name: "ICICI Bank", color: "#F26822" },
-  { name: "Axis Bank", color: "#800000" },
-  { name: "Bajaj Finance", color: "#0000A0" },
-  { name: "Reliance", color: "#1F4E97" },
-  { name: "Mahindra", color: "#CC0000" },
-  { name: "L&T", color: "#00539C" },
-  { name: "Bosch", color: "#EA0016" },
-  { name: "Emerson", color: "#1B5FAC" },
-  { name: "Forbes Marshall", color: "#003B75" },
-  { name: "Thermax", color: "#005BAB" },
-  { name: "Cummins", color: "#C04020" },
-  { name: "IBM", color: "#006699" },
-  { name: "Accenture", color: "#A100FF" },
-  { name: "Capgemini", color: "#0070AD" },
-  { name: "HCL", color: "#0066B3" },
-  { name: "Godrej", color: "#005F3C" },
+  { name: "Infosys", color: "#4B5563" },
+  { name: "Wipro", color: "#DC2626" },
+  { name: "Cognizant", color: "#4B5563" },
+  { name: "KPMG", color: "#DC2626" },
+  { name: "Deloitte", color: "#4B5563" },
+  { name: "EY", color: "#EAB308" },
+  { name: "PwC", color: "#DC2626" },
+  { name: "HDFC Bank", color: "#4B5563" },
+  { name: "ICICI Bank", color: "#DC2626" },
+  { name: "Axis Bank", color: "#4B5563" },
+  { name: "Bajaj Finance", color: "#DC2626" },
+  { name: "Reliance", color: "#4B5563" },
+  { name: "Mahindra", color: "#DC2626" },
+  { name: "L&T", color: "#4B5563" },
+  { name: "Bosch", color: "#DC2626" },
+  { name: "Emerson", color: "#4B5563" },
+  { name: "Forbes Marshall", color: "#EAB308" },
+  { name: "Thermax", color: "#4B5563" },
+  { name: "Cummins", color: "#DC2626" },
+  { name: "IBM", color: "#4B5563" },
+  { name: "Accenture", color: "#DC2626" },
+  { name: "Capgemini", color: "#4B5563" },
+  { name: "HCL", color: "#EAB308" },
+  { name: "Godrej", color: "#4B5563" },
 ];
 
 // Split companies into two rows for opposite-direction scrolling

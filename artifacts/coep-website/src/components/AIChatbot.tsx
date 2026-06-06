@@ -139,7 +139,7 @@ export function AIChatbot() {
                   style={{
                     background:
                       msg.role === "bot" ? "rgba(200,16,46,0.08)" : "#DC2626",
-                    color: msg.role === "bot" ? "#2A2A2A" : "#fff",
+                    color: msg.role === "bot" ? "#4B5563" : "#fff",
                     borderRadius:
                       msg.role === "bot"
                         ? "2px 12px 12px 12px"
@@ -193,7 +193,7 @@ export function AIChatbot() {
               onKeyDown={(e) => e.key === "Enter" && handleSend()}
               placeholder="Type a question…"
               className="flex-1 text-xs outline-none bg-transparent font-source"
-              style={{ color: "#111111" }}
+              style={{ color: "#374151" }}
               data-ocid="chatbot.input"
             />
             <button

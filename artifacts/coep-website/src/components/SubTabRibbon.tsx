@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 
 const COBALT = "#DC2626";
 const GOLD = "#EAB308";
-const MIDNIGHT = "#111111";
+const MIDNIGHT = "#374151";
 
 export interface SubTab {
   id: string;

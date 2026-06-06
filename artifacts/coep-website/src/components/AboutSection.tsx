@@ -118,7 +118,7 @@ export function AboutSection() {
           </Badge>
           <h2
             className="typo-section-heading font-cinzel font-bold"
-            style={{ color: "#111111" }}
+            style={{ color: "#374151" }}
           >
             Shaping Future Business Leaders
           </h2>
@@ -219,7 +219,7 @@ export function AboutSection() {
                   style={{
                     background: "rgba(201,162,39,0.08)",
                     border: "1px solid rgba(201,162,39,0.35)",
-                    color: "#111111",
+                    color: "#374151",
                   }}
                 >
                   <badge.icon
@@ -242,7 +242,7 @@ export function AboutSection() {
           >
             <div
               className="rounded-2xl overflow-hidden shadow-2xl flex items-center justify-center"
-              style={{ background: "#f0f3fb" }}
+              style={{ background: "#F3F4F6" }}
             >
               <motion.img
                 src="/assets/dms-faculty-group.jpeg"
@@ -295,7 +295,7 @@ export function AboutSection() {
               </p>
               <p
                 className="typo-stat-label font-inter font-semibold mt-1"
-                style={{ color: "#111111" }}
+                style={{ color: "#374151" }}
               >
                 {stat.label}
               </p>
@@ -329,7 +329,7 @@ export function AboutSection() {
                 style={{
                   background:
                     i === 0
-                      ? "linear-gradient(135deg, #DC2626 0%, #2A2A2A 100%)"
+                      ? "linear-gradient(135deg, #DC2626 0%, #4B5563 100%)"
                       : "linear-gradient(135deg, #EAB308 0%, #b89a18 100%)",
                 }}
               >
@@ -341,7 +341,7 @@ export function AboutSection() {
               <div>
                 <h4
                   className="typo-section-heading font-cinzel font-bold text-lg mb-2"
-                  style={{ color: "#111111", fontSize: "1.1rem" }}
+                  style={{ color: "#374151", fontSize: "1.1rem" }}
                 >
                   {item.title}
                 </h4>

@@ -158,7 +158,7 @@ export default function AuthoritiesPage() {
         data-ocid="authorities.hero"
         className="relative overflow-hidden"
         style={{
-          background: "linear-gradient(135deg, #1A1A1A 0%, #DC2626 100%)",
+          background: "linear-gradient(135deg, #4B5563 0%, #DC2626 100%)",
           minHeight: "340px",
         }}
       >

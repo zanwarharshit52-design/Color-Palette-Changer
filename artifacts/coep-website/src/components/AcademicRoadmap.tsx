@@ -171,7 +171,7 @@ const PHASE_STYLES: Record<
   Foundation: {
     bg: "rgba(193, 18, 31, 0.06)",
     border: "#DC2626",
-    nodeGrad: "linear-gradient(135deg, #DC2626 0%, #2A2A2A 100%)",
+    nodeGrad: "linear-gradient(135deg, #DC2626 0%, #4B5563 100%)",
     text: "#DC2626",
     glowColor: "rgba(193, 18, 31, 0.35)",
     label: "Year 1 · Semester 1",
@@ -179,16 +179,16 @@ const PHASE_STYLES: Record<
   Core: {
     bg: "rgba(17, 17, 17, 0.06)",
     border: "#444444",
-    nodeGrad: "linear-gradient(135deg, #333333 0%, #1A1A1A 100%)",
-    text: "#333333",
+    nodeGrad: "linear-gradient(135deg, #4B5563 0%, #4B5563 100%)",
+    text: "#4B5563",
     glowColor: "rgba(17, 17, 17, 0.3)",
     label: "Year 1 · Semester 2",
   },
   Advanced: {
     bg: "rgba(193, 18, 31, 0.05)",
-    border: "#2A2A2A",
-    nodeGrad: "linear-gradient(135deg, #2A2A2A 0%, #DC2626 100%)",
-    text: "#2A2A2A",
+    border: "#4B5563",
+    nodeGrad: "linear-gradient(135deg, #4B5563 0%, #DC2626 100%)",
+    text: "#4B5563",
     glowColor: "rgba(139, 0, 0, 0.3)",
     label: "Year 2 · Semester 3",
   },
@@ -305,7 +305,7 @@ function SemesterCard({
           style={{
             color: isActive
               ? node.phase === "Dissertation"
-                ? "#2A2A2A"
+                ? "#4B5563"
                 : "white"
               : ps.text,
             border: `1px solid ${ps.border}40`,
@@ -367,7 +367,7 @@ function TrackColumn({
         transition={{ duration: 0.6 }}
         className="rounded-2xl p-6 mb-10 text-white flex items-center gap-4 shadow-lg"
         style={{
-          background: `linear-gradient(135deg, ${color} 0%, #2A2A2A 100%)`,
+          background: `linear-gradient(135deg, ${color} 0%, #4B5563 100%)`,
           boxShadow: `0 8px 32px ${color}50`,
         }}
       >
@@ -456,7 +456,7 @@ function TrackColumn({
               <h4
                 className="font-cinzel font-bold text-lg leading-tight"
                 style={{
-                  color: active.phase === "Dissertation" ? "#2A2A2A" : "white",
+                  color: active.phase === "Dissertation" ? "#4B5563" : "white",
                 }}
               >
                 Semester {active.num}: {active.title}
@@ -522,7 +522,7 @@ export function AcademicRoadmap() {
       className="py-28"
       style={{
         background:
-          "linear-gradient(180deg, #f9f3e8 0%, #f5ede0 50%, #f0e6d5 100%)",
+          "linear-gradient(180deg, #F9FAFB 0%, #F3F4F6 50%, #E5E7EB 100%)",
       }}
       data-ocid="dms.roadmap_section"
     >
@@ -548,7 +548,7 @@ export function AcademicRoadmap() {
           </Badge>
           <h2
             className="typo-section-heading font-cinzel font-bold mb-5 text-4xl md:text-6xl"
-            style={{ color: "#2A2A2A" }}
+            style={{ color: "#4B5563" }}
           >
             Academic Roadmap
             <br />
@@ -557,7 +557,7 @@ export function AcademicRoadmap() {
           <p className="typo-body font-source text-muted-foreground max-w-2xl mx-auto text-xl leading-relaxed">
             Dual-track MBA: Choose between{" "}
             <strong style={{ color: "#DC2626" }}>General Management</strong> and{" "}
-            <strong style={{ color: "#2A2A2A" }}>Business Analytics</strong> —
+            <strong style={{ color: "#4B5563" }}>Business Analytics</strong> —
             both designed for transformative, industry-ready leadership.
           </p>
         </motion.div>
@@ -628,7 +628,7 @@ export function AcademicRoadmap() {
                 style={{
                   background:
                     mobileTrack === t
-                      ? "linear-gradient(135deg, #DC2626 0%, #2A2A2A 100%)"
+                      ? "linear-gradient(135deg, #DC2626 0%, #4B5563 100%)"
                       : "transparent",
                   color: mobileTrack === t ? "white" : "#DC2626",
                   boxShadow:
@@ -657,7 +657,7 @@ export function AcademicRoadmap() {
             icon={BarChart2}
             semesters={BA_SEMESTERS}
             track="ba"
-            color="#2A2A2A"
+            color="#4B5563"
           />
         </div>
 
@@ -677,7 +677,7 @@ export function AcademicRoadmap() {
               icon={BarChart2}
               semesters={BA_SEMESTERS}
               track="ba"
-              color="#2A2A2A"
+              color="#4B5563"
             />
           )}
         </div>
@@ -700,12 +700,12 @@ export function AcademicRoadmap() {
           >
             <Briefcase
               className="w-8 h-8 flex-shrink-0"
-              style={{ color: "#c9a800" }}
+              style={{ color: "#EAB308" }}
             />
             <div>
               <p
                 className="text-base font-bold font-inter"
-                style={{ color: "#2A2A2A" }}
+                style={{ color: "#4B5563" }}
               >
                 Summer Industry Internship — Between Semester 2 &amp; 3
               </p>

@@ -14,8 +14,8 @@ import {
 import { useEffect, useRef } from "react";
 
 const NAVY = "#DC2626";
-const DARK_NAVY = "#2A2A2A";
-const LIGHT_NAVY = "#2A2A2A";
+const DARK_NAVY = "#4B5563";
+const LIGHT_NAVY = "#4B5563";
 const GOLD = "#EAB308";
 
 const DMS_ROUTE =

@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import type { MouseEvent } from "react";
 
-const FOOTER_BG = "#141414";
+const FOOTER_BG = "#1F2937";
 const GOLD = "#EAB308";
 const MUTED_WHITE = "rgba(255,255,255,0.65)";
 const DIM_WHITE = "rgba(255,255,255,0.40)";
@@ -114,7 +114,7 @@ export function Footer() {
   const year = new Date().getFullYear();
   return (
     <footer style={{ background: FOOTER_BG }} className="text-white" data-testid="site-footer">
-      <div className="w-full" style={{ height: "4px", background: `linear-gradient(90deg, #2A2A2A, #DC2626, ${GOLD}, #DC2626, #2A2A2A)` }} aria-hidden="true" />
+      <div className="w-full" style={{ height: "4px", background: `linear-gradient(90deg, #4B5563, #DC2626, ${GOLD}, #DC2626, #4B5563)` }} aria-hidden="true" />
       <div className="max-w-7xl mx-auto py-16 px-6 lg:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
           {/* Brand */}

@@ -23,8 +23,8 @@ import {
 import { useCallback, useEffect, useRef, useState } from "react";
 
 const COBALT = "#DC2626";
-const DEEP_BLUE = "#2A2A2A";
-const MIDNIGHT = "#111111";
+const DEEP_BLUE = "#4B5563";
+const MIDNIGHT = "#374151";
 const GOLD = "#EAB308";
 
 // ─── Sub-tabs ─────────────────────────────────────────────────────────────────
@@ -482,13 +482,13 @@ const RECRUITER_ROWS = [
 
 const SECTOR_COLORS: Record<string, string> = {
   Technology: "#DC2626",
-  Finance: "#2A2A2A",
+  Finance: "#4B5563",
   "IT Consulting": "#1a5e8a",
   "IT Services": "#2563eb",
   Consulting: "#1e40af",
   Engineering: "#0e7490",
   Manufacturing: "#065f46",
-  Energy: "#2A2A2A",
+  Energy: "#4B5563",
   "Automotive IT": "#DC2626",
   Automotive: "#059669",
   Industrial: "#b45309",
@@ -1051,7 +1051,7 @@ function CareerServicesSection() {
                 className="typo-section-label font-bold px-3 py-1 rounded-full"
                 style={{
                   backgroundColor: "rgba(193, 18, 31, 0.1)",
-                  color: "#2A2A2A",
+                  color: "#4B5563",
                 }}
               >
                 {s.tag}
@@ -1425,7 +1425,7 @@ const ALUMNI = [
     batch: "2018",
     quote:
       "The interdisciplinary exposure at COEP — from core engineering to business fundamentals — was the perfect foundation for a product management career at Microsoft.",
-    companyColor: "#2A2A2A",
+    companyColor: "#4B5563",
     initials: "RK",
   },
   {
@@ -1436,7 +1436,7 @@ const ALUMNI = [
     batch: "2020",
     quote:
       "COEP's MBA programme with its focus on analytical thinking and the TPC's finance-sector preparation workshops directly helped me land my role at Goldman Sachs.",
-    companyColor: "#111111",
+    companyColor: "#374151",
     initials: "SP",
   },
   {

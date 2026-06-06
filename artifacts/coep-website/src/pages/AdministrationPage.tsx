@@ -15,8 +15,8 @@ import {
 } from "../data/administration";
 
 const COBALT = "#DC2626";
-const DEEP_BLUE = "#2A2A2A";
-const MIDNIGHT = "#111111";
+const DEEP_BLUE = "#4B5563";
+const MIDNIGHT = "#374151";
 const GOLD = "#EAB308";
 
 const ADMIN_TABS: SubTab[] = [
@@ -852,7 +852,7 @@ export default function AdministrationPage() {
                         const fb = document.createElement("div");
                         fb.className = "img-fallback w-full h-full";
                         fb.style.background =
-                          "linear-gradient(135deg, #DC2626 0%, #1A1A1A 100%)";
+                          "linear-gradient(135deg, #DC2626 0%, #4B5563 100%)";
                         parent.appendChild(fb);
                       }
                     }}
@@ -930,7 +930,7 @@ export default function AdministrationPage() {
                         const fb = document.createElement("div");
                         fb.className = "img-fallback w-full h-full";
                         fb.style.background =
-                          "linear-gradient(135deg, #2A2A2A 0%, #1A1A1A 100%)";
+                          "linear-gradient(135deg, #4B5563 0%, #4B5563 100%)";
                         parent.appendChild(fb);
                       }
                     }}

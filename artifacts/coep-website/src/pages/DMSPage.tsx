@@ -12,7 +12,7 @@ import { useEffect, useRef, useState } from "react";
 const GOLD = "#EAB308";
 const RED = "#DC2626";
 const COBALT = "#DC2626";
-const DARK = "#111111";
+const DARK = "#374151";
 
 const DMS_BREADCRUMBS = [
   { label: "Home", to: "/" },
@@ -35,12 +35,12 @@ interface DmsSlide { image: string; fallbackGradient: string; subtitle: string; 
 const DMS_SLIDES: DmsSlide[] = [
   {
     image: "/assets/dms-mba-journey.jpg",
-    fallbackGradient: "linear-gradient(135deg, #DC2626 0%, #1A1A1A 100%)",
+    fallbackGradient: "linear-gradient(135deg, #DC2626 0%, #4B5563 100%)",
     subtitle: "Your MBA journey at COEP — from foundational management concepts to transformative leadership.",
   },
   {
     image: "/assets/coep-campus-hd.jpg",
-    fallbackGradient: "linear-gradient(135deg, #111 0%, #DC2626 100%)",
+    fallbackGradient: "linear-gradient(135deg, #374151 0%, #DC2626 100%)",
     subtitle: "A premier MBA program with deep industry connections and a 95%+ placement record.",
   },
   {
@@ -89,7 +89,7 @@ function DmsHeroSlider() {
             style={{
               objectFit: s.image.includes("dms-mba-journey") ? "contain" : "cover",
               objectPosition: "center",
-              background: s.image.includes("dms-mba-journey") ? "#111" : undefined,
+              background: s.image.includes("dms-mba-journey") ? '#374151' : undefined,
               filter: "contrast(1.08) saturate(1.05) brightness(1.02)",
               imageRendering: "auto",
             }}
@@ -159,7 +159,7 @@ function DmsHeroSlider() {
             type="button"
             onClick={() => document.getElementById("programs")?.scrollIntoView({ behavior: "smooth" })}
             className="typo-btn px-6 py-2.5 rounded-full transition-all duration-200"
-            style={{ background: GOLD, color: "#111" }}
+            style={{ background: GOLD, color: '#374151' }}
             onMouseEnter={(e) => { (e.currentTarget as HTMLButtonElement).style.background = "#b8960c"; }}
             onMouseLeave={(e) => { (e.currentTarget as HTMLButtonElement).style.background = GOLD; }}
           >

@@ -18,11 +18,11 @@ import { useEffect, useRef, useState } from "react";
 const GOLD = "#EAB308";
 const GOLD_LIGHT = "#FACC15";
 const RED = "#DC2626";
-const BLACK = "#0A0A0A";
+const BLACK = "#374151";
 const WHITE = "#FFFFFF";
-const NAV_TEXT = "#1A1A1A";      /* Dark charcoal nav text on white bg */
-const DARK_GREY = "#2D3748";
-const SUB_RIBBON_BG = "#111111"; /* Near-black top ribbon */
+const NAV_TEXT = "#4B5563";      /* Dark charcoal nav text on white bg */
+const DARK_GREY = "#4B5563";
+const SUB_RIBBON_BG = "#374151"; /* Near-black top ribbon */
 const NAV_BG = "#FFFFFF";        /* White nav — RUAN style */
 
 /* ─── Quick Links Ribbon (very top, white) ──────────────────────── */
@@ -44,7 +44,7 @@ function QuickLinksRibbon() {
     <div
       className="hidden md:flex items-center justify-between w-full"
       style={{
-        background: "#000000",
+        background: "#374151",
         borderBottom: "1px solid rgba(201,162,39,0.3)",
         height: "32px",
         fontSize: "0.68rem",
@@ -348,7 +348,7 @@ function LogoBar({ collapsed }: { collapsed: boolean }) {
             className="typo-btn inline-flex items-center h-9 px-5 rounded transition-all duration-200"
             style={{ backgroundColor: RED, color: WHITE }}
             onMouseEnter={(e) => {
-              (e.currentTarget as HTMLAnchorElement).style.backgroundColor = "#2A2A2A";
+              (e.currentTarget as HTMLAnchorElement).style.backgroundColor = "#4B5563";
             }}
             onMouseLeave={(e) => {
               (e.currentTarget as HTMLAnchorElement).style.backgroundColor = RED;
@@ -386,7 +386,7 @@ function FlatDropdown({
       }}
     >
       <div className="max-w-[1280px] mx-auto px-4 xl:px-8 py-5">
-        <p className="typo-section-label mb-4" style={{ color: "#2A2A2A" }}>
+        <p className="typo-section-label mb-4" style={{ color: "#4B5563" }}>
           {item.label}
         </p>
         <div
@@ -405,9 +405,9 @@ function FlatDropdown({
                       <Link
                         to={link.href as "/"}
                         className="typo-footer-body flex items-center gap-2 py-1.5 transition-colors group"
-                        style={{ color: "#111111" }}
+                        style={{ color: "#374151" }}
                         onMouseEnter={(e) => { e.currentTarget.style.color = RED; }}
-                        onMouseLeave={(e) => { e.currentTarget.style.color = "#111111"; }}
+                        onMouseLeave={(e) => { e.currentTarget.style.color = "#374151"; }}
                         onClick={onClose}
                       >
                         <span
@@ -420,9 +420,9 @@ function FlatDropdown({
                       <a
                         href={link.href}
                         className="typo-footer-body flex items-center gap-2 py-1.5 transition-colors group"
-                        style={{ color: "#111111" }}
+                        style={{ color: "#374151" }}
                         onMouseEnter={(e) => { e.currentTarget.style.color = RED; }}
-                        onMouseLeave={(e) => { e.currentTarget.style.color = "#111111"; }}
+                        onMouseLeave={(e) => { e.currentTarget.style.color = "#374151"; }}
                         onClick={onClose}
                       >
                         <span
@@ -610,7 +610,7 @@ function MobileDrawer({ isOpen, onClose }: { isOpen: boolean; onClose: () => voi
                 )}
               </button>
               {expandedIdx === idx && item.links.length > 0 && (
-                <div style={{ backgroundColor: "#F5F5F5", borderTop: "1px solid rgba(0,0,0,0.08)" }}>
+                <div style={{ backgroundColor: "#F3F4F6", borderTop: "1px solid rgba(0,0,0,0.08)" }}>
                   {item.links.map((link) => (
                     <Link
                       key={link.label}

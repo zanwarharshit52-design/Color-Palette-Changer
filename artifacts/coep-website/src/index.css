@@ -38,38 +38,38 @@
   --coep-crimson-dark: #B91C1C;
   --coep-gold: #EAB308;
   --coep-gold-light: #FACC15;
-  --coep-obsidian: #0A0A0A;
-  --coep-midnight: #111111;
-  --coep-charcoal: #1A1A1A;
-  --coep-graphite: #2A2A2A;
-  --coep-steel: #444444;
-  --coep-silver: #888888;
-  --coep-smoke: #F4F4F5;
-  --coep-pearl: #E4E4E7;
-  --coep-platinum: #D4D4D8;
+  --coep-obsidian: #1F2937;
+  --coep-midnight: #374151;
+  --coep-charcoal: #4B5563;
+  --coep-graphite: #6B7280;
+  --coep-steel: #6B7280;
+  --coep-silver: #9CA3AF;
+  --coep-smoke: #F3F4F6;
+  --coep-pearl: #E5E7EB;
+  --coep-platinum: #D1D5DB;
   --coep-white: #FFFFFF;
-  --coep-off-white: #FAFAFA;
-  --coep-black: #0A0A0A;
-  --coep-mid-grey: #52525B;
-  --coep-nav-text: #18181B;
+  --coep-off-white: #F9FAFB;
+  --coep-black: #374151;
+  --coep-mid-grey: #6B7280;
+  --coep-nav-text: #374151;
 
   /* Legacy compat */
   --coep-red: #DC2626;
-  --coep-red-dark: #1A1A1A;
-  --coep-navy: #111111;
-  --coep-dark-grey: #3F3F46;
-  --coep-light-grey: #E4E4E7;
-  --coep-section-grey: #D4D4D8;
-  --coep-ice: #F4F4F5;
-  --coep-cream: #F4F4F5;
+  --coep-red-dark: #4B5563;
+  --coep-navy: #374151;
+  --coep-dark-grey: #6B7280;
+  --coep-light-grey: #E5E7EB;
+  --coep-section-grey: #D1D5DB;
+  --coep-ice: #F3F4F6;
+  --coep-cream: #F3F4F6;
 
-  /* Theme tokens — gray base with red + yellow accents */
-  --background: 240 5% 96%;
-  --foreground: 240 10% 10%;
+  /* Theme tokens — gray palette with red + yellow accents */
+  --background: 220 13% 95%;
+  --foreground: 220 13% 20%;
   --card: 0 0% 100%;
-  --card-foreground: 240 10% 10%;
+  --card-foreground: 220 13% 20%;
   --popover: 0 0% 100%;
-  --popover-foreground: 240 10% 10%;
+  --popover-foreground: 220 13% 20%;
   --primary: 0 72% 51%;
   --primary-foreground: 0 0% 100%;
   --secondary: 240 5% 90%;
@@ -98,9 +98,9 @@
   --font-display: "Cinzel", Georgia, serif;
   --font-mono: "Courier New", monospace;
 
-  --color-cobalt: #111111;
-  --color-deep-blue: #141414;
-  --color-midnight: #0A0A0A;
+  --color-cobalt: #4B5563;
+  --color-deep-blue: #1F2937;
+  --color-midnight: #1F2937;
   --color-gold: #EAB308;
 
   --elevate-1: rgba(0,0,0,.03);
@@ -235,8 +235,8 @@
 .section-cream { background-color: #F5F5F5; }
 .section-cream-mid { background-color: #EBEBEB; }
 .section-grey { background-color: #E8E8E8; }
-.section-navy { background-color: #111111; }
-.section-dark { background-color: #0A0A0A; }
+.section-navy { background-color: #374151; }
+.section-dark { background-color: #1F2937; }
 
 /* ── Yellow accent line utility ── */
 .gold-accent-top { border-top: 3px solid #EAB308; }

@@ -15,8 +15,8 @@ import { AnimatePresence, motion } from "motion/react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 const COBALT = "#DC2626";
-const DEEP_BLUE = "#2A2A2A";
-const MIDNIGHT = "#111111";
+const DEEP_BLUE = "#4B5563";
+const MIDNIGHT = "#374151";
 const GOLD = "#EAB308";
 // COBALT_MUTED used for subtle accent text
 
@@ -879,7 +879,7 @@ export default function AcademicsPage() {
                       <div
                         className="px-8 pt-8 pb-6"
                         style={{
-                          background: `linear-gradient(135deg, ${DEEP_BLUE} 0%, #2A2A2A 100%)`,
+                          background: `linear-gradient(135deg, ${DEEP_BLUE} 0%, #4B5563 100%)`,
                         }}
                       >
                         <div
@@ -1122,7 +1122,7 @@ export default function AcademicsPage() {
                     to="/academics/schools/school-of-multidisciplinary-sciences"
                     className="block px-8 py-6 flex items-center gap-4 group transition-opacity hover:opacity-90"
                     style={{
-                      background: `linear-gradient(120deg, ${DEEP_BLUE}, #2A2A2A)`,
+                      background: `linear-gradient(120deg, ${DEEP_BLUE}, #4B5563)`,
                     }}
                     data-ocid="academics.schools.multidisciplinary_link"
                   >

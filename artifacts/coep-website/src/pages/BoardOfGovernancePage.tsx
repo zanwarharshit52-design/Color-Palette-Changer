@@ -6,8 +6,8 @@ import { BOARD_OF_GOVERNANCE } from "../data/aboutus";
 import type { BoardMember } from "../data/aboutus";
 
 const COBALT = "#DC2626";
-const DEEP_BLUE = "#2A2A2A";
-const MIDNIGHT = "#111111";
+const DEEP_BLUE = "#4B5563";
+const MIDNIGHT = "#374151";
 const GOLD = "#EAB308";
 
 const ABOUT_US_TABS: SubTab[] = [
@@ -59,7 +59,7 @@ function HeroSection() {
     <section
       style={{
         background:
-          "linear-gradient(135deg, #1A1A1A 0%, #2A2A2A 45%, #DC2626 100%)",
+          "linear-gradient(135deg, #4B5563 0%, #4B5563 45%, #DC2626 100%)",
       }}
       className="relative overflow-hidden pt-28 pb-20 px-6"
       data-ocid="board-hero.section"

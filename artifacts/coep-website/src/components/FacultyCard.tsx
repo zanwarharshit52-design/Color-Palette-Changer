@@ -66,7 +66,7 @@ export function FacultyCard({ faculty, index }: FacultyCardProps) {
         {faculty.isSpecial && (
           <div
             className="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-inter font-bold uppercase tracking-wider"
-            style={{ background: "#EAB308", color: "#111111" }}
+            style={{ background: "#EAB308", color: "#374151" }}
           >
             Featured
           </div>
@@ -95,7 +95,7 @@ export function FacultyCard({ faculty, index }: FacultyCardProps) {
         <div>
           <h3
             className="typo-card-title line-clamp-2"
-            style={{ color: "#111111" }}
+            style={{ color: "#374151" }}
           >
             {faculty.name}
           </h3>
@@ -133,7 +133,7 @@ export function FacultyCard({ faculty, index }: FacultyCardProps) {
             <Badge
               variant="secondary"
               className="typo-support text-[10px] px-2 py-0 font-normal border-0"
-              style={{ background: "#f1f5f9", color: "#6b7280" }}
+              style={{ background: "#F3F4F6", color: "#6b7280" }}
             >
               +{faculty.expertise.length - 3}
             </Badge>

@@ -23,8 +23,8 @@ import { useNavigate, useParams } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 
 const COBALT = "#DC2626";
-const DEEP_BLUE = "#2A2A2A";
-const MIDNIGHT = "#111111";
+const DEEP_BLUE = "#4B5563";
+const MIDNIGHT = "#374151";
 const GOLD = "#EAB308";
 
 const TABS = [
@@ -199,7 +199,7 @@ function ApplyButton({
       className="inline-flex items-center gap-2 px-8 py-3.5 rounded-lg typo-btn transition-all duration-200 hover:scale-105 hover:shadow-lg"
       style={{
         backgroundColor: GOLD,
-        color: "#1a1a1a",
+        color: "#4B5563",
         boxShadow: "0 4px 18px rgba(232, 196, 42, 0.3)",
       }}
       data-ocid="admissions.apply_button"
@@ -1312,7 +1312,7 @@ function FeeStructureContent() {
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-bold text-sm transition-all duration-200 hover:scale-105"
               style={{
                 background: GOLD,
-                color: "#1a1a1a",
+                color: "#4B5563",
                 fontFamily: "Source Sans 3, sans-serif",
                 boxShadow: "0 4px 18px rgba(232, 196, 42, 0.3)",
               }}

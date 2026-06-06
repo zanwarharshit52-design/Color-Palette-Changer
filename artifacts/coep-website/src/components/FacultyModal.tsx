@@ -41,7 +41,7 @@ export function FacultyModal({ faculty, open, onClose }: FacultyModalProps) {
         <div
           className="relative h-44 overflow-hidden"
           style={{
-            background: "linear-gradient(135deg, #111111, #DC2626, #2A2A2A)",
+            background: "linear-gradient(135deg, #374151, #DC2626, #4B5563)",
           }}
         >
           <div className="absolute inset-0 opacity-10">
@@ -75,7 +75,7 @@ export function FacultyModal({ faculty, open, onClose }: FacultyModalProps) {
         <div className="pt-14 px-8 pb-6 space-y-4 max-h-[70vh] overflow-y-auto">
           <DialogTitle
             className="font-baskerville font-semibold text-2xl leading-tight"
-            style={{ color: "#111111" }}
+            style={{ color: "#374151" }}
           >
             {faculty.name}
           </DialogTitle>
@@ -153,7 +153,7 @@ export function FacultyModal({ faculty, open, onClose }: FacultyModalProps) {
               params={{ facultyId: faculty.id }}
               onClick={onClose}
               className="typo-btn text-sm px-5 py-2 rounded-lg transition-all duration-200 hover:opacity-90"
-              style={{ background: "#EAB308", color: "#111111" }}
+              style={{ background: "#EAB308", color: "#374151" }}
               data-ocid="faculty.read_more_button"
             >
               View Full Profile →
