@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "COEP Technological University"
+version = "1.0.0"
+id = "artifacts/coep-website"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23879
+
+[services.development]
+run = "pnpm --filter @workspace/coep-website run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/coep-website", "run", "build" ]
+publicDir = "artifacts/coep-website/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23879"
+BASE_PATH = "/"
