@@ -24,7 +24,7 @@ import { useEffect, useRef, useState } from "react";
 
 const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#0006B1";
+const MIDNIGHT = "#101D6B";
 const GOLD = "#EAB308";
 
 const TABS = [
@@ -1197,13 +1197,13 @@ function FeeStructureContent() {
                   </td>
                   <td
                     className="py-3.5 px-5 tabular-nums"
-                    style={{ color: "#0006B1" }}
+                    style={{ color: "#101D6B" }}
                   >
                     {f.tuitionFee}
                   </td>
                   <td
                     className="py-3.5 px-5 tabular-nums"
-                    style={{ color: "#0006B1" }}
+                    style={{ color: "#101D6B" }}
                   >
                     {f.otherFees}
                   </td>

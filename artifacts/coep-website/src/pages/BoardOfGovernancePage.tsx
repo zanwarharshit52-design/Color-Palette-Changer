@@ -7,7 +7,7 @@ import type { BoardMember } from "../data/aboutus";
 
 const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#0006B1";
+const MIDNIGHT = "#101D6B";
 const GOLD = "#EAB308";
 
 const ABOUT_US_TABS: SubTab[] = [
@@ -189,7 +189,7 @@ function ChairmanSection() {
               }}
               aria-hidden
             />
-            <p className="typo-body" style={{ color: "#0006B1" }}>
+            <p className="typo-body" style={{ color: "#101D6B" }}>
               {chairman.bio}
             </p>
           </div>
@@ -219,7 +219,7 @@ function IntroSection() {
         <h2 className="typo-section-heading mb-6" style={{ color: DEEP_BLUE }}>
           About the Board
         </h2>
-        <p className="typo-body-lg mb-6" style={{ color: "#0006B1" }}>
+        <p className="typo-body-lg mb-6" style={{ color: "#101D6B" }}>
           {intro}
         </p>
         <div
@@ -312,7 +312,7 @@ function MembersSection() {
                   </td>
                   <td
                     className="py-4 px-5 typo-body"
-                    style={{ color: "#0006B1" }}
+                    style={{ color: "#101D6B" }}
                   >
                     {m.member}
                   </td>
@@ -449,7 +449,7 @@ function FrameworkSection() {
               >
                 {card.title}
               </h3>
-              <p className="typo-body" style={{ color: "#0006B1" }}>
+              <p className="typo-body" style={{ color: "#101D6B" }}>
                 {card.body}
               </p>
             </div>

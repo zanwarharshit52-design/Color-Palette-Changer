@@ -7,7 +7,7 @@ import type { Alumni, TimelineEvent } from "../data/aboutus";
 
 const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#0006B1";
+const MIDNIGHT = "#101D6B";
 const GOLD = "#EAB308";
 
 const ABOUT_US_TABS: SubTab[] = [
@@ -404,7 +404,7 @@ export default function AboutUniversityPage() {
               >
                 172 Years of Engineering Excellence
               </h2>
-              <p className="typo-body" style={{ color: "#0006B1" }}>
+              <p className="typo-body" style={{ color: "#101D6B" }}>
                 Established in the era of British in the year 1854, well before
                 any of the formal degree awarding universities took roots in
                 India, College of Engineering Pune (COEP) now known as COEP
@@ -413,14 +413,14 @@ export default function AboutUniversityPage() {
                 College of Engineering, Guindy, and IIT Roorkee, having glorious
                 history of 172 years.
               </p>
-              <p className="typo-body" style={{ color: "#0006B1" }}>
+              <p className="typo-body" style={{ color: "#101D6B" }}>
                 Started as the Poona Engineering Class and Mechanical School, it
                 was used for training officers involved in public works such as
                 the construction of buildings, dams, canals, railways and
                 bridges. The school was renamed several times before it became
                 College of Engineering, Poona (COEP), in the year 1911.
               </p>
-              <p className="typo-body" style={{ color: "#0006B1" }}>
+              <p className="typo-body" style={{ color: "#101D6B" }}>
                 It was initially affiliated to the University of Bombay for a
                 degree of Licentiate in Civil Engineering known as LCE and later
                 to the University of Pune. The degree programs in Civil

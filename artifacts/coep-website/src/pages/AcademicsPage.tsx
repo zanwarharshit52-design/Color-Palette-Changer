@@ -16,7 +16,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 
 const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#0006B1";
+const MIDNIGHT = "#101D6B";
 const GOLD = "#EAB308";
 // COBALT_MUTED used for subtle accent text
 
@@ -721,7 +721,7 @@ export default function AcademicsPage() {
                     viewport={{ once: true }}
                     transition={{ duration: 0.5, delay: 0.1 }}
                     className="typo-body-lg mb-4"
-                    style={{ color: "#0006B1" }}
+                    style={{ color: "#101D6B" }}
                   >
                     COEP Technological University stands as one of India's most
                     storied engineering institutions, offering a transformative
@@ -1422,7 +1422,7 @@ export default function AcademicsPage() {
                               key={topic}
                               className="flex items-center gap-3 text-sm"
                               style={{
-                                color: "#0006B1",
+                                color: "#101D6B",
                                 fontFamily: "Source Sans 3, sans-serif",
                               }}
                             >

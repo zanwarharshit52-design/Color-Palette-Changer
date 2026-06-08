@@ -249,12 +249,12 @@ export default function AuthoritiesPage() {
               Governance Structure
             </span>
           </div>
-          <p className="typo-body-lg mb-5" style={{ color: "#0006B1" }}>
+          <p className="typo-body-lg mb-5" style={{ color: "#101D6B" }}>
             {AUTHORITIES_DATA.intro}
           </p>
           <div
             className="bg-cobalt-subtle border-l-4 border-cobalt rounded-lg px-6 py-4 typo-body"
-            style={{ color: "#0006B1" }}
+            style={{ color: "#101D6B" }}
           >
             <span className="font-inter font-bold text-cobalt">
               Legal Basis:{" "}

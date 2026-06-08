@@ -14,7 +14,7 @@ import { VICE_CHANCELLOR } from "../data/administration";
 
 const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#0006B1";
+const MIDNIGHT = "#101D6B";
 const GOLD = "#EAB308";
 
 function AnimatedSection({
@@ -185,7 +185,7 @@ export default function ViceChancellorPage() {
               >
                 {vc.designation}
               </p>
-              <p className="typo-body mb-8" style={{ color: "#0006B1" }}>
+              <p className="typo-body mb-8" style={{ color: "#101D6B" }}>
                 {vc.brief}
               </p>
               <div className="flex flex-col gap-2 mb-8">
@@ -254,7 +254,7 @@ export default function ViceChancellorPage() {
                   <p
                     key={para.slice(0, 40)}
                     className="typo-body-lg italic mb-5 last:mb-0"
-                    style={{ color: "#0006B1", fontStyle: "italic" }}
+                    style={{ color: "#101D6B", fontStyle: "italic" }}
                   >
                     {para}
                   </p>
@@ -341,7 +341,7 @@ export default function ViceChancellorPage() {
                         />
                         <p
                           className="typo-body text-sm leading-snug"
-                          style={{ color: "#0006B1" }}
+                          style={{ color: "#101D6B" }}
                         >
                           {edu}
                         </p>
@@ -380,7 +380,7 @@ export default function ViceChancellorPage() {
                         >
                           <p
                             className="typo-body text-sm"
-                            style={{ color: "#0006B1" }}
+                            style={{ color: "#101D6B" }}
                           >
                             {exp}
                           </p>
@@ -416,7 +416,7 @@ export default function ViceChancellorPage() {
                         </div>
                         <p
                           className="typo-body text-sm"
-                          style={{ color: "#0006B1" }}
+                          style={{ color: "#101D6B" }}
                         >
                           {achievement}
                         </p>

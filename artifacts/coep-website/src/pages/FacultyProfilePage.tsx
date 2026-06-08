@@ -275,7 +275,7 @@ export function FacultyProfilePage() {
               {faculty.bio && (
                 <p
                   className="typo-body leading-relaxed mb-8"
-                  style={{ color: "#0006B1" }}
+                  style={{ color: "#101D6B" }}
                 >
                   {faculty.bio}
                 </p>
@@ -408,7 +408,7 @@ export function FacultyProfilePage() {
                             <div>
                               <p
                                 className="typo-body leading-snug"
-                                style={{ color: "#0006B1" }}
+                                style={{ color: "#101D6B" }}
                               >
                                 {edu.degree}
                               </p>
@@ -459,7 +459,7 @@ export function FacultyProfilePage() {
                             >
                               <p
                                 className="typo-support leading-relaxed"
-                                style={{ color: "#0006B1" }}
+                                style={{ color: "#101D6B" }}
                               >
                                 {exp}
                               </p>
@@ -502,7 +502,7 @@ export function FacultyProfilePage() {
                             </div>
                             <p
                               className="typo-body leading-relaxed"
-                              style={{ color: "#0006B1" }}
+                              style={{ color: "#101D6B" }}
                             >
                               {achievement}
                             </p>
@@ -533,7 +533,7 @@ export function FacultyProfilePage() {
                       </h3>
                       <p
                         className="typo-body leading-relaxed"
-                        style={{ color: "#0006B1" }}
+                        style={{ color: "#101D6B" }}
                       >
                         {faculty.bio ||
                           "Detailed profile information for this faculty member is being updated. Please contact the department for more information."}

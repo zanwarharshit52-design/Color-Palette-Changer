@@ -18,13 +18,13 @@ import { useEffect, useRef, useState } from "react";
 const GOLD = "#EAB308";
 const GOLD_LIGHT = "#FACC15";
 const RED = "#741513";
-const BLUE_DARK = "#0006B1";
-const BLUE_BRIGHT = "#0013DE";
-const BLACK = "#0006B1";
+const BLUE_DARK = "#101D6B";
+const BLUE_BRIGHT = "#1A2FC9";
+const BLACK = "#101D6B";
 const WHITE = "#FFFFFF";
-const NAV_TEXT = "#0006B1";      /* Deep blue nav text on white bg */
+const NAV_TEXT = "#101D6B";      /* Deep blue nav text on white bg */
 const DARK_GREY = "#4B5563";
-const SUB_RIBBON_BG = "#0013DE"; /* Bright blue sub-ribbon */
+const SUB_RIBBON_BG = "#1A2FC9"; /* Bright blue sub-ribbon */
 const NAV_BG = "#FFFFFF";        /* White nav */
 
 /* ─── Quick Links Ribbon (very top, white) ──────────────────────── */
@@ -407,9 +407,9 @@ function FlatDropdown({
                       <Link
                         to={link.href as "/"}
                         className="typo-footer-body flex items-center gap-2 py-1.5 transition-colors group"
-                        style={{ color: "#0006B1" }}
+                        style={{ color: "#101D6B" }}
                         onMouseEnter={(e) => { e.currentTarget.style.color = RED; }}
-                        onMouseLeave={(e) => { e.currentTarget.style.color = "#0006B1"; }}
+                        onMouseLeave={(e) => { e.currentTarget.style.color = "#101D6B"; }}
                         onClick={onClose}
                       >
                         <span
@@ -422,9 +422,9 @@ function FlatDropdown({
                       <a
                         href={link.href}
                         className="typo-footer-body flex items-center gap-2 py-1.5 transition-colors group"
-                        style={{ color: "#0006B1" }}
+                        style={{ color: "#101D6B" }}
                         onMouseEnter={(e) => { e.currentTarget.style.color = RED; }}
-                        onMouseLeave={(e) => { e.currentTarget.style.color = "#0006B1"; }}
+                        onMouseLeave={(e) => { e.currentTarget.style.color = "#101D6B"; }}
                         onClick={onClose}
                       >
                         <span

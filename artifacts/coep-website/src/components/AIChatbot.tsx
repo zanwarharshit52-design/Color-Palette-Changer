@@ -193,7 +193,7 @@ export function AIChatbot() {
               onKeyDown={(e) => e.key === "Enter" && handleSend()}
               placeholder="Type a question…"
               className="flex-1 text-xs outline-none bg-transparent font-source"
-              style={{ color: "#0006B1" }}
+              style={{ color: "#101D6B" }}
               data-ocid="chatbot.input"
             />
             <button

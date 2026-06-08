@@ -16,7 +16,7 @@ import {
 
 const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#0006B1";
+const MIDNIGHT = "#101D6B";
 const GOLD = "#EAB308";
 
 const ADMIN_TABS: SubTab[] = [
@@ -152,7 +152,7 @@ function DirectorModal({
               className="h-px mb-5"
               style={{ background: "rgba(193, 18, 31, 0.1)" }}
             />
-            <p className="typo-body mb-5" style={{ color: "#0006B1" }}>
+            <p className="typo-body mb-5" style={{ color: "#101D6B" }}>
               {director.brief}
             </p>
             {director.specialization && (
@@ -498,7 +498,7 @@ function DeanModal({
               className="h-px mb-5"
               style={{ background: "rgba(193, 18, 31, 0.1)" }}
             />
-            <p className="typo-body mb-5" style={{ color: "#0006B1" }}>
+            <p className="typo-body mb-5" style={{ color: "#101D6B" }}>
               {dean.brief}
             </p>
             {dean.specialization && (
@@ -788,7 +788,7 @@ export default function AdministrationPage() {
               >
                 {CHANCELLOR.designation}
               </p>
-              <p className="typo-body mb-8" style={{ color: "#0006B1" }}>
+              <p className="typo-body mb-8" style={{ color: "#101D6B" }}>
                 {CHANCELLOR.brief}
               </p>
               <div className="flex flex-col gap-2 mb-8">
@@ -965,7 +965,7 @@ export default function AdministrationPage() {
               >
                 {CHAIRMAN.designation}
               </p>
-              <p className="typo-body mb-8" style={{ color: "#0006B1" }}>
+              <p className="typo-body mb-8" style={{ color: "#101D6B" }}>
                 {CHAIRMAN.brief}
               </p>
               <div className="flex flex-col gap-2 mb-8">
@@ -1036,7 +1036,7 @@ export default function AdministrationPage() {
               >
                 {VICE_CHANCELLOR.designation}
               </p>
-              <p className="typo-body mb-8" style={{ color: "#0006B1" }}>
+              <p className="typo-body mb-8" style={{ color: "#101D6B" }}>
                 {VICE_CHANCELLOR.brief}
               </p>
               <div className="flex flex-col gap-2 mb-8">
@@ -1184,7 +1184,7 @@ export default function AdministrationPage() {
               >
                 {REGISTRAR.designation}
               </p>
-              <p className="typo-body mb-8" style={{ color: "#0006B1" }}>
+              <p className="typo-body mb-8" style={{ color: "#101D6B" }}>
                 {REGISTRAR.brief}
               </p>
               <div className="flex flex-col gap-2 mb-8">
@@ -1335,7 +1335,7 @@ export default function AdministrationPage() {
               >
                 Finance &amp; Accounts Officer
               </h2>
-              <p className="typo-body mb-8" style={{ color: "#0006B1" }}>
+              <p className="typo-body mb-8" style={{ color: "#101D6B" }}>
                 The Finance &amp; Accounts Office oversees all financial
                 operations of COEP Technological University — ensuring
                 transparent resource allocation, budget management, and
@@ -1379,7 +1379,7 @@ export default function AdministrationPage() {
                   >
                     {i + 1}
                   </span>
-                  <p className="typo-body" style={{ color: "#0006B1" }}>
+                  <p className="typo-body" style={{ color: "#101D6B" }}>
                     {item}
                   </p>
                 </div>
@@ -1413,7 +1413,7 @@ export default function AdministrationPage() {
               >
                 Ombudsperson for Students
               </h2>
-              <p className="typo-body mb-6" style={{ color: "#0006B1" }}>
+              <p className="typo-body mb-6" style={{ color: "#101D6B" }}>
                 The Ombudsperson for Students is an independent authority
                 appointed under UGC guidelines to address grievances related to
                 admissions, examinations, fee refunds, and student welfare. The
@@ -1458,7 +1458,7 @@ export default function AdministrationPage() {
                   >
                     {step}
                   </span>
-                  <p className="typo-body pt-1" style={{ color: "#0006B1" }}>
+                  <p className="typo-body pt-1" style={{ color: "#101D6B" }}>
                     {text}
                   </p>
                 </div>

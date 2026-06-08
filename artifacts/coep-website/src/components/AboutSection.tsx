@@ -118,7 +118,7 @@ export function AboutSection() {
           </Badge>
           <h2
             className="typo-section-heading font-cinzel font-bold"
-            style={{ color: "#0006B1" }}
+            style={{ color: "#101D6B" }}
           >
             Shaping Future Business Leaders
           </h2>
@@ -219,7 +219,7 @@ export function AboutSection() {
                   style={{
                     background: "rgba(201,162,39,0.08)",
                     border: "1px solid rgba(201,162,39,0.35)",
-                    color: "#0006B1",
+                    color: "#101D6B",
                   }}
                 >
                   <badge.icon
@@ -295,7 +295,7 @@ export function AboutSection() {
               </p>
               <p
                 className="typo-stat-label font-inter font-semibold mt-1"
-                style={{ color: "#0006B1" }}
+                style={{ color: "#101D6B" }}
               >
                 {stat.label}
               </p>
@@ -341,7 +341,7 @@ export function AboutSection() {
               <div>
                 <h4
                   className="typo-section-heading font-cinzel font-bold text-lg mb-2"
-                  style={{ color: "#0006B1", fontSize: "1.1rem" }}
+                  style={{ color: "#101D6B", fontSize: "1.1rem" }}
                 >
                   {item.title}
                 </h4>

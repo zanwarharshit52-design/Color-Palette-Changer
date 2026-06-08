@@ -12,7 +12,7 @@ import { useEffect, useRef, useState } from "react";
 const GOLD = "#EAB308";
 const RED = "#741513";
 const COBALT = "#741513";
-const DARK = "#0006B1";
+const DARK = "#101D6B";
 
 const DMS_BREADCRUMBS = [
   { label: "Home", to: "/" },
@@ -40,7 +40,7 @@ const DMS_SLIDES: DmsSlide[] = [
   },
   {
     image: "/assets/coep-campus-hd.jpg",
-    fallbackGradient: "linear-gradient(135deg, #0006B1 0%, #741513 100%)",
+    fallbackGradient: "linear-gradient(135deg, #101D6B 0%, #741513 100%)",
     subtitle: "A premier MBA program with deep industry connections and a 95%+ placement record.",
   },
   {
@@ -89,7 +89,7 @@ function DmsHeroSlider() {
             style={{
               objectFit: s.image.includes("dms-mba-journey") ? "contain" : "cover",
               objectPosition: "center",
-              background: s.image.includes("dms-mba-journey") ? '#0006B1' : undefined,
+              background: s.image.includes("dms-mba-journey") ? '#101D6B' : undefined,
               filter: "contrast(1.08) saturate(1.05) brightness(1.02)",
               imageRendering: "auto",
             }}
@@ -159,7 +159,7 @@ function DmsHeroSlider() {
             type="button"
             onClick={() => document.getElementById("programs")?.scrollIntoView({ behavior: "smooth" })}
             className="typo-btn px-6 py-2.5 rounded-full transition-all duration-200"
-            style={{ background: GOLD, color: '#0006B1' }}
+            style={{ background: GOLD, color: '#101D6B' }}
             onMouseEnter={(e) => { (e.currentTarget as HTMLButtonElement).style.background = "#b8960c"; }}
             onMouseLeave={(e) => { (e.currentTarget as HTMLButtonElement).style.background = GOLD; }}
           >

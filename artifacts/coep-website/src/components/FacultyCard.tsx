@@ -66,7 +66,7 @@ export function FacultyCard({ faculty, index }: FacultyCardProps) {
         {faculty.isSpecial && (
           <div
             className="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-inter font-bold uppercase tracking-wider"
-            style={{ background: "#EAB308", color: "#0006B1" }}
+            style={{ background: "#EAB308", color: "#101D6B" }}
           >
             Featured
           </div>
@@ -95,7 +95,7 @@ export function FacultyCard({ faculty, index }: FacultyCardProps) {
         <div>
           <h3
             className="typo-card-title line-clamp-2"
-            style={{ color: "#0006B1" }}
+            style={{ color: "#101D6B" }}
           >
             {faculty.name}
           </h3>

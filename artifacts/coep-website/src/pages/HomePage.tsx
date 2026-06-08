@@ -19,8 +19,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 /* ─── Brand palette — Blue 60% · Red 30% · Gold 10% ─────────────────── */
 const GOLD = "#EAB308";
 const RED = "#741513";
-const NAVY = "#0006B1";
-const BLUE_BRIGHT = "#0013DE";
+const NAVY = "#101D6B";
+const BLUE_BRIGHT = "#1A2FC9";
 const DARK = NAVY; /* deep blue for headings & dark backgrounds */
 
 /* ─── Scroll-reveal hook ─────────────────────────────────────────────── */
@@ -60,24 +60,24 @@ interface EventItem {
   title: string; date: string; description: string; category: string; gradient: string;
 }
 const EVENTS: EventItem[] = [
-  { title: "ZEST '26 — Annual Technical Festival", date: "Jan 23–25, 2026", description: "COEP Tech's flagship technical extravaganza featuring robotics, hackathons, and innovation challenges drawing participants from 200+ colleges.", category: "Festival", gradient: "linear-gradient(135deg, #741513 0%, #0006B1 100%)" },
-  { title: "98th Regatta Rowing Championships", date: "March 22, 2026", description: "Witness the spectacular 98th edition of COEP's legendary Regatta on the Mula river — Asia's oldest collegiate rowing event.", category: "Sports", gradient: "linear-gradient(135deg, #0006B1 0%, #0013DE 100%)" },
+  { title: "ZEST '26 — Annual Technical Festival", date: "Jan 23–25, 2026", description: "COEP Tech's flagship technical extravaganza featuring robotics, hackathons, and innovation challenges drawing participants from 200+ colleges.", category: "Festival", gradient: "linear-gradient(135deg, #741513 0%, #101D6B 100%)" },
+  { title: "98th Regatta Rowing Championships", date: "March 22, 2026", description: "Witness the spectacular 98th edition of COEP's legendary Regatta on the Mula river — Asia's oldest collegiate rowing event.", category: "Sports", gradient: "linear-gradient(135deg, #101D6B 0%, #1A2FC9 100%)" },
   { title: "Impressions — Cultural Fest", date: "February 14–16, 2026", description: "Annual cultural festival celebrating music, dance, drama and fine arts with performances by renowned national artists.", category: "Culture", gradient: "linear-gradient(135deg, #EAB308 0%, #741513 100%)" },
-  { title: "Industry Connect Summit 2026", date: "April 10, 2026", description: "Annual conclave bringing industry leaders and COEP faculty together for panel discussions on emerging technology trends.", category: "Academic", gradient: "linear-gradient(135deg, #0013DE 0%, #741513 100%)" },
-  { title: "Research Paper Presentation Day", date: "March 28, 2026", description: "Showcase your research to faculty, industry experts, and peers. Best papers win publication support and cash awards.", category: "Research", gradient: "linear-gradient(135deg, #0006B1 0%, #741513 100%)" },
-  { title: "VIVEKMALA '26", date: "April 5–6, 2026", description: "From Vision to Victory — inter-college management and entrepreneurship conclave with case competitions and guest speakers.", category: "Management", gradient: "linear-gradient(135deg, #741513 0%, #0013DE 100%)" },
+  { title: "Industry Connect Summit 2026", date: "April 10, 2026", description: "Annual conclave bringing industry leaders and COEP faculty together for panel discussions on emerging technology trends.", category: "Academic", gradient: "linear-gradient(135deg, #1A2FC9 0%, #741513 100%)" },
+  { title: "Research Paper Presentation Day", date: "March 28, 2026", description: "Showcase your research to faculty, industry experts, and peers. Best papers win publication support and cash awards.", category: "Research", gradient: "linear-gradient(135deg, #101D6B 0%, #741513 100%)" },
+  { title: "VIVEKMALA '26", date: "April 5–6, 2026", description: "From Vision to Victory — inter-college management and entrepreneurship conclave with case competitions and guest speakers.", category: "Management", gradient: "linear-gradient(135deg, #741513 0%, #1A2FC9 100%)" },
 ];
 
 interface NoticeItem {
   title: string; date: string; description: string; tag: string; gradient: string;
 }
 const NOTICES: NoticeItem[] = [
-  { title: "Examination Schedule 2024–25", date: "Issued: Dec 10, 2025", description: "End semester examinations for all UG and PG programs. Download hall tickets and report to exam halls 30 minutes early.", tag: "Examination", gradient: "linear-gradient(135deg, #741513 0%, #0006B1 100%)" },
+  { title: "Examination Schedule 2024–25", date: "Issued: Dec 10, 2025", description: "End semester examinations for all UG and PG programs. Download hall tickets and report to exam halls 30 minutes early.", tag: "Examination", gradient: "linear-gradient(135deg, #741513 0%, #101D6B 100%)" },
   { title: "Scholarship Application Deadline", date: "Last date: Jan 15, 2026", description: "Applications open for Government of Maharashtra merit and means-based scholarships. Submit required documents to the scholarship office.", tag: "Scholarship", gradient: "linear-gradient(135deg, #EAB308 0%, #741513 100%)" },
-  { title: "Fee Payment — Last Date Notice", date: "Due: Jan 31, 2026", description: "Semester fee payment deadline for all enrolled students. Late submissions attract a penalty of ₹500 per day. Pay via SBI portal.", tag: "Finance", gradient: "linear-gradient(135deg, #0006B1 0%, #0013DE 100%)" },
-  { title: "Academic Calendar 2025–26 Released", date: "Published: Nov 1, 2025", description: "The official academic calendar for AY 2025–26 is now available. Review semester dates, holiday list, and examination windows.", tag: "Academic", gradient: "linear-gradient(135deg, #0013DE 0%, #741513 100%)" },
-  { title: "Holiday List 2024–25", date: "Updated: Jan 2025", description: "List of public holidays and university holidays for the academic year 2024–25 as approved by the Board of Governance.", tag: "General", gradient: "linear-gradient(135deg, #0006B1 0%, #741513 100%)" },
-  { title: "PhD Viva-Voce Schedule", date: "February 2026", description: "Open defense schedule for all registered PhD scholars for the February 2026 cycle. Candidates should contact their guides.", tag: "PhD", gradient: "linear-gradient(135deg, #741513 0%, #0013DE 100%)" },
+  { title: "Fee Payment — Last Date Notice", date: "Due: Jan 31, 2026", description: "Semester fee payment deadline for all enrolled students. Late submissions attract a penalty of ₹500 per day. Pay via SBI portal.", tag: "Finance", gradient: "linear-gradient(135deg, #101D6B 0%, #1A2FC9 100%)" },
+  { title: "Academic Calendar 2025–26 Released", date: "Published: Nov 1, 2025", description: "The official academic calendar for AY 2025–26 is now available. Review semester dates, holiday list, and examination windows.", tag: "Academic", gradient: "linear-gradient(135deg, #1A2FC9 0%, #741513 100%)" },
+  { title: "Holiday List 2024–25", date: "Updated: Jan 2025", description: "List of public holidays and university holidays for the academic year 2024–25 as approved by the Board of Governance.", tag: "General", gradient: "linear-gradient(135deg, #101D6B 0%, #741513 100%)" },
+  { title: "PhD Viva-Voce Schedule", date: "February 2026", description: "Open defense schedule for all registered PhD scholars for the February 2026 cycle. Candidates should contact their guides.", tag: "PhD", gradient: "linear-gradient(135deg, #741513 0%, #1A2FC9 100%)" },
 ];
 
 interface NewsItem { num: number; title: string; date: string; excerpt: string; }
@@ -122,11 +122,11 @@ const TIMELINE_PREVIEW = [
 ];
 
 const LIFE_IMAGES = [
-  { label: "Historic Campus", gradient: "linear-gradient(135deg, #0006B1 20%, #741513 100%)" },
-  { label: "Sports & Athletics", gradient: "linear-gradient(135deg, #0013DE 0%, #0006B1 100%)" },
+  { label: "Historic Campus", gradient: "linear-gradient(135deg, #101D6B 20%, #741513 100%)" },
+  { label: "Sports & Athletics", gradient: "linear-gradient(135deg, #1A2FC9 0%, #101D6B 100%)" },
   { label: "Cultural Fests", gradient: "linear-gradient(135deg, #741513 0%, #EAB308 100%)" },
-  { label: "Research Labs", gradient: "linear-gradient(135deg, #0006B1 0%, #0013DE 100%)" },
-  { label: "Library", gradient: "linear-gradient(135deg, #0013DE 0%, #741513 100%)" },
+  { label: "Research Labs", gradient: "linear-gradient(135deg, #101D6B 0%, #1A2FC9 100%)" },
+  { label: "Library", gradient: "linear-gradient(135deg, #1A2FC9 0%, #741513 100%)" },
 ];
 
 /* ─── Hero slides ────────────────────────────────────────────────────── */
@@ -140,28 +140,28 @@ interface HeroSlide {
 const HERO_SLIDES: HeroSlide[] = [
   {
     image: "/assets/coep-campus-hd.jpg",
-    fallbackGradient: "linear-gradient(135deg, #0006B1 0%, #741513 100%)",
+    fallbackGradient: "linear-gradient(135deg, #101D6B 0%, #741513 100%)",
     quote: "Big on Heritage. Bold on Technology.",
     attribution: "COEP Technological University · Since 1854",
     tag: "Since 1854",
   },
   {
     image: "/assets/hero-coep-building.png",
-    fallbackGradient: "linear-gradient(135deg, #0006B1 0%, #0013DE 100%)",
+    fallbackGradient: "linear-gradient(135deg, #101D6B 0%, #1A2FC9 100%)",
     quote: "Legacy of Excellence. Future of Innovation.",
     attribution: "Asia's First Engineering College",
     tag: "Heritage",
   },
   {
     image: "/assets/hero-fireworks.png",
-    fallbackGradient: "linear-gradient(135deg, #741513 0%, #0006B1 100%)",
+    fallbackGradient: "linear-gradient(135deg, #741513 0%, #101D6B 100%)",
     quote: "Shaping Minds. Building Nations.",
     attribution: "COEP Research & Innovation Park",
     tag: "Legacy",
   },
   {
     image: "/assets/engineering-ai-hero.png",
-    fallbackGradient: "linear-gradient(135deg, #0013DE 0%, #741513 100%)",
+    fallbackGradient: "linear-gradient(135deg, #1A2FC9 0%, #741513 100%)",
     quote: "Empowering Students to Shape the Future with Knowledge & Purpose.",
     attribution: "NIRF Ranked · NAAC Accredited",
     tag: "Excellence",
@@ -231,7 +231,7 @@ function HeroSlider() {
       <div
         className="absolute inset-0"
         style={{
-          background: "linear-gradient(105deg, rgba(0,6,177,0.62) 0%, rgba(0,0,0,0.38) 40%, rgba(0,0,0,0.10) 70%, rgba(0,0,0,0.02) 100%)",
+          background: "linear-gradient(105deg, rgba(16,29,107,0.62) 0%, rgba(0,0,0,0.38) 40%, rgba(0,0,0,0.10) 70%, rgba(0,0,0,0.02) 100%)",
           zIndex: 1,
         }}
       />
@@ -252,7 +252,7 @@ function HeroSlider() {
             className="inline-flex items-center gap-2 px-3 py-1 mb-5 text-xs font-bold uppercase tracking-widest"
             style={{
               background: GOLD,
-              color: "#0006B1",
+              color: "#101D6B",
               opacity: animating ? 0 : 1,
               transform: animating ? "translateY(8px)" : "translateY(0)",
               transition: "opacity 0.5s ease 0.1s, transform 0.5s ease 0.1s",
@@ -260,7 +260,7 @@ function HeroSlider() {
           >
             <span
               className="w-1.5 h-1.5 rounded-full"
-              style={{ background: "#0006B1" }}
+              style={{ background: "#101D6B" }}
             />
             {slide.tag}
           </div>
@@ -614,7 +614,7 @@ function EventsSection() {
         <PortraitCarousel items={EVENTS} sectionId="events" />
         <div className="flex gap-2 justify-center mt-8">
           {EVENTS.map((ev) => (
-            <div key={ev.title} className="rounded-full" style={{ width: 8, height: 8, background: "rgba(0,6,177,0.40)" }} />
+            <div key={ev.title} className="rounded-full" style={{ width: 8, height: 8, background: "rgba(16,29,107,0.40)" }} />
           ))}
         </div>
       </div>
@@ -663,7 +663,7 @@ function CollabLogoTicker({ partners, reverse }: { partners: CollabPartner[]; re
       >
         {items.map((p, i) => (
           <div key={`collab-${i}-${p.name}`} className="flex-shrink-0 flex items-center justify-center px-4 py-2 border font-semibold text-xs uppercase tracking-wider"
-            style={{ background: "#fff", borderColor: "rgba(0,6,177,0.30)", color: "#0006B1", minWidth: 120 }}
+            style={{ background: "#fff", borderColor: "rgba(16,29,107,0.30)", color: "#101D6B", minWidth: 120 }}
           >
             {p.name}
             {p.country && <span className="ml-1.5 opacity-55 text-[10px] normal-case font-normal">{p.country}</span>}
@@ -710,7 +710,7 @@ function CollaborationsSection() {
               <div className="flex flex-wrap gap-2">
                 {INTL_PARTNERS.map((p) => (
                   <span key={p.name} className="px-3 py-1.5 text-xs font-semibold border"
-                    style={{ borderColor: "rgba(0,6,177,0.25)", color: NAVY, background: "rgba(0,6,177,0.05)" }}>
+                    style={{ borderColor: "rgba(16,29,107,0.25)", color: NAVY, background: "rgba(16,29,107,0.05)" }}>
                     {p.name}
                     {p.country && <span className="ml-1.5 opacity-55 text-[10px] font-normal">{p.country}</span>}
                   </span>
@@ -757,7 +757,7 @@ function LatestNews() {
                 {String(item.num).padStart(2, "0")}
               </div>
               <div className="flex-1 min-w-0 flex flex-col justify-center">
-                <span className="text-xs font-semibold px-2 py-0.5 inline-block w-fit mb-2" style={{ background: "rgba(0,6,177,0.08)", color: "#0006B1" }}>{item.date}</span>
+                <span className="text-xs font-semibold px-2 py-0.5 inline-block w-fit mb-2" style={{ background: "rgba(16,29,107,0.08)", color: "#101D6B" }}>{item.date}</span>
                 <h3 className="font-baskerville font-bold leading-snug mb-1.5 text-base" style={{ color: DARK }}>{item.title}</h3>
                 <p className="typo-footer-body text-gray-500 line-clamp-2">{item.excerpt}</p>
               </div>
@@ -868,7 +868,7 @@ function HistorySection() {
           {/* Centre spine + year nodes */}
           <div className="relative flex items-center" style={{ height: 48 }}>
             {/* Full-width horizontal line */}
-            <div className="absolute left-0 right-0 top-1/2 -translate-y-1/2 h-px" style={{ background: "linear-gradient(90deg, #0006B1, #741513, #0013DE)" }} />
+            <div className="absolute left-0 right-0 top-1/2 -translate-y-1/2 h-px" style={{ background: "linear-gradient(90deg, #101D6B, #741513, #1A2FC9)" }} />
             {/* Year nodes */}
             {TIMELINE_PREVIEW.map((entry, index) => (
               <div key={`node-${entry.year}`} className="flex-1 flex justify-center relative z-10"
@@ -980,7 +980,7 @@ function StatCountCard({ stat, index }: { stat: StatDef; index: number }) {
 function WhyCoepTech() {
   const { ref, visible } = useScrollReveal<HTMLDivElement>();
   return (
-    <section className="py-20" style={{ background: `linear-gradient(135deg, #0006B1 0%, #0013DE 60%, #0006B1 100%)` }}>
+    <section className="py-20" style={{ background: `linear-gradient(135deg, #101D6B 0%, #1A2FC9 60%, #101D6B 100%)` }}>
       {/* Top gold accent */}
       <div style={{ height: 3, background: `linear-gradient(90deg, transparent, ${GOLD}, transparent)` }} />
       <div className="container px-4 md:px-8 pt-16">
@@ -1112,7 +1112,7 @@ function ResearchCard({ paper, index }: { paper: ResearchPaper; index: number })
 
 function ResearchSection() {
   return (
-    <section className="py-20" style={{ background: `linear-gradient(135deg, #0013DE 0%, #0006B1 50%, #741513 100%)` }}>
+    <section className="py-20" style={{ background: `linear-gradient(135deg, #1A2FC9 0%, #101D6B 50%, #741513 100%)` }}>
       <div className="container px-4 md:px-8">
         <SectionHead label="Knowledge Creation" title="Research & Innovation" desc="Pioneering discoveries at COEP Technological University" light />
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

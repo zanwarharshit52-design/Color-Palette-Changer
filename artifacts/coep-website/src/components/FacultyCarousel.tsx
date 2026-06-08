@@ -104,7 +104,7 @@ export function FacultyCarousel() {
           </p>
           <h2
             className="typo-section-heading font-cinzel font-bold"
-            style={{ color: "#0006B1" }}
+            style={{ color: "#101D6B" }}
           >
             Meet Our Distinguished Faculty
           </h2>
@@ -217,7 +217,7 @@ export function FacultyCarousel() {
                         >
                           <h3
                             className="typo-card-title leading-snug"
-                            style={{ color: "#0006B1" }}
+                            style={{ color: "#101D6B" }}
                           >
                             {faculty.name}
                           </h3>
@@ -273,7 +273,7 @@ export function FacultyCarousel() {
                       <div className="p-3 text-center">
                         <p
                           className="font-baskerville font-semibold text-xs truncate"
-                          style={{ color: "#0006B1" }}
+                          style={{ color: "#101D6B" }}
                         >
                           {faculty.name}
                         </p>
