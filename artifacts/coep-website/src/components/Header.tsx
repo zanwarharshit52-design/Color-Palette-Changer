@@ -46,9 +46,8 @@ function QuickLinksRibbon() {
     <div
       className="hidden md:flex items-center justify-between w-full"
       style={{
-        background: `linear-gradient(90deg, ${BLUE_DARK} 0%, ${BLUE_BRIGHT} 100%)`,
-        borderBottom: "1px solid rgba(255,255,255,0.12)",
-        height: "32px",
+        background: `linear-gradient(180deg, ${BLUE_DARK} 0%, #1E2D9A 100%)`,
+        height: "34px",
         fontSize: "0.68rem",
       }}
     >
@@ -187,12 +186,12 @@ function SubRibbon() {
     <div
       className="hidden md:block"
       style={{
-        backgroundColor: SUB_RIBBON_BG,
+        background: "linear-gradient(180deg, #1E2D9A 0%, #741513 100%)",
         color: "rgba(255,255,255,0.7)",
-        fontSize: "0.7rem",
+        fontSize: "0.75rem",
       }}
     >
-      <div className="max-w-[1280px] mx-auto px-4 xl:px-8 flex items-center justify-between h-8">
+      <div className="max-w-[1280px] mx-auto px-4 xl:px-8 flex items-center justify-between h-9">
         <div className="flex items-center gap-4">
           {[
             { label: "Students", href: "#" },
@@ -272,18 +271,18 @@ function LogoBar({ collapsed }: { collapsed: boolean }) {
         boxShadow: collapsed ? "none" : "0 2px 8px rgba(0,0,0,0.06)",
       }}
     >
-      <div className="max-w-[1280px] mx-auto px-4 xl:px-8 h-[80px] flex items-center justify-between">
+      <div className="max-w-[1280px] mx-auto px-4 xl:px-8 h-[112px] flex items-center justify-between">
         {/* Logo */}
         <Link
           to="/"
-          className="flex items-center gap-4 group min-w-0"
+          className="flex items-center gap-5 group min-w-0"
           data-testid="header-logo-link"
         >
           <img
             src="/coep-logo.png"
             alt="COEP Technological University crest"
-            className="h-14 w-auto flex-shrink-0 object-contain"
-            style={{ filter: "drop-shadow(0 1px 2px rgba(0,0,0,0.15))" }}
+            className="h-24 w-auto flex-shrink-0 object-contain"
+            style={{ filter: "drop-shadow(0 2px 4px rgba(0,0,0,0.18))" }}
             onError={(e) => {
               const img = e.currentTarget;
               img.style.display = "none";
@@ -293,7 +292,7 @@ function LogoBar({ collapsed }: { collapsed: boolean }) {
           />
           {/* Fallback crest */}
           <div
-            className="w-14 h-14 flex-shrink-0 rounded-full flex items-center justify-center font-bold text-xl select-none hidden font-cinzel"
+            className="w-24 h-24 flex-shrink-0 rounded-full flex items-center justify-center font-bold text-2xl select-none hidden font-cinzel"
             style={{ background: GOLD, color: "#fff" }}
           >
             C
@@ -302,7 +301,7 @@ function LogoBar({ collapsed }: { collapsed: boolean }) {
           <div className="min-w-0">
             <p
               className="font-cinzel leading-tight tracking-tight"
-              style={{ fontSize: "1.45rem", fontWeight: 700 }}
+              style={{ fontSize: "1.75rem", fontWeight: 700 }}
             >
               <span style={{ color: RED }}>COEP</span>{" "}
               <span style={{ color: BLACK }}>Technological</span>
@@ -310,8 +309,8 @@ function LogoBar({ collapsed }: { collapsed: boolean }) {
               <span style={{ color: BLACK }}>University</span>
             </p>
             <p
-              className="text-[0.62rem] leading-tight mt-0.5 font-source"
-              style={{ color: "#777" }}
+              className="leading-tight mt-1 font-source"
+              style={{ color: "#777", fontSize: "0.78rem" }}
             >
               A Unitary Public University · Est. 1854
             </p>
