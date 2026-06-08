@@ -194,9 +194,9 @@ const PHASE_STYLES: Record<
   },
   Dissertation: {
     bg: "rgba(201, 162, 39, 0.1)",
-    border: "#EAB308",
-    nodeGrad: "linear-gradient(135deg, #EAB308 0%, #b89a18 100%)",
-    text: "#7a5f00",
+    border: "#B8860B",
+    nodeGrad: "linear-gradient(135deg, #B8860B 0%, #b89a18 100%)",
+    text: "#7A5C09",
     glowColor: "rgba(201, 162, 39, 0.5)",
     label: "Year 2 · Semester 4",
   },
@@ -693,14 +693,14 @@ export function AcademicRoadmap() {
           <div
             className="inline-flex items-center gap-5 px-10 py-5 rounded-2xl"
             style={{
-              border: "2px solid #EAB308",
+              border: "2px solid #B8860B",
               background: "rgba(232, 196, 42, 0.08)",
               boxShadow: "0 8px 32px rgba(232, 196, 42, 0.15)",
             }}
           >
             <Briefcase
               className="w-8 h-8 flex-shrink-0"
-              style={{ color: "#EAB308" }}
+              style={{ color: "#B8860B" }}
             />
             <div>
               <p

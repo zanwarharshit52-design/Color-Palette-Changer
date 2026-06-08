@@ -12,7 +12,7 @@ import {
 import type { MouseEvent } from "react";
 
 const FOOTER_BG = "linear-gradient(160deg, #101D6B 0%, #1A2FC9 45%, #101D6B 100%)";
-const GOLD = "#EAB308";
+const GOLD = "#B8860B";
 const MUTED_WHITE = "rgba(255,255,255,0.72)";
 const DIM_WHITE = "rgba(255,255,255,0.42)";
 

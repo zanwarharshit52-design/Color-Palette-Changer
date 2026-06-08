@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
 const MIDNIGHT = "#101D6B";
-const GOLD = "#EAB308";
+const GOLD = "#B8860B";
 
 const PLACEMENT_STATS = [
   { value: 12.5, suffix: " LPA", label: "Average Package", prefix: "₹" },
@@ -21,7 +21,7 @@ const COMPANIES = [
   { name: "Cognizant", color: "#4B5563" },
   { name: "KPMG", color: "#741513" },
   { name: "Deloitte", color: "#4B5563" },
-  { name: "EY", color: "#EAB308" },
+  { name: "EY", color: "#B8860B" },
   { name: "PwC", color: "#741513" },
   { name: "HDFC Bank", color: "#4B5563" },
   { name: "ICICI Bank", color: "#741513" },
@@ -32,13 +32,13 @@ const COMPANIES = [
   { name: "L&T", color: "#4B5563" },
   { name: "Bosch", color: "#741513" },
   { name: "Emerson", color: "#4B5563" },
-  { name: "Forbes Marshall", color: "#EAB308" },
+  { name: "Forbes Marshall", color: "#B8860B" },
   { name: "Thermax", color: "#4B5563" },
   { name: "Cummins", color: "#741513" },
   { name: "IBM", color: "#4B5563" },
   { name: "Accenture", color: "#741513" },
   { name: "Capgemini", color: "#4B5563" },
-  { name: "HCL", color: "#EAB308" },
+  { name: "HCL", color: "#B8860B" },
   { name: "Godrej", color: "#4B5563" },
 ];
 

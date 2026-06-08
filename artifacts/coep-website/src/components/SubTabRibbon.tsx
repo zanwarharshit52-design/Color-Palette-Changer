@@ -3,7 +3,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 const COBALT = "#741513";
-const GOLD = "#EAB308";
+const GOLD = "#B8860B";
 const MIDNIGHT = "#101D6B";
 
 export interface SubTab {

@@ -9,7 +9,7 @@ import { ChevronLeft, ChevronRight, ChevronRight as CrumbChevron, GraduationCap 
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 
-const GOLD = "#EAB308";
+const GOLD = "#B8860B";
 const RED = "#741513";
 const COBALT = "#741513";
 const DARK = "#101D6B";

@@ -15,8 +15,8 @@ import {
 import { useEffect, useRef, useState } from "react";
 
 /* ─── Brand colors — Blue dominant + Red accent + Gold minimal ──── */
-const GOLD = "#EAB308";
-const GOLD_LIGHT = "#FACC15";
+const GOLD = "#B8860B";
+const GOLD_LIGHT = "#D4A017";
 const RED = "#741513";
 const BLUE_DARK = "#101D6B";
 const BLUE_BRIGHT = "#1A2FC9";
@@ -280,7 +280,7 @@ function LogoBar({ collapsed }: { collapsed: boolean }) {
           data-testid="header-logo-link"
         >
           <img
-            src="/assets/coep-logo-golden.jpg"
+            src="/coep-logo.png"
             alt="COEP Technological University crest"
             className="h-14 w-auto flex-shrink-0 object-contain"
             style={{ filter: "drop-shadow(0 1px 2px rgba(0,0,0,0.15))" }}
@@ -691,7 +691,7 @@ export function Header() {
         >
           <Link to="/" className="flex items-center gap-3" onClick={() => setMobileOpen(false)}>
             <img
-              src="/assets/coep-logo-golden.jpg"
+              src="/coep-logo.png"
               alt="COEP"
               className="h-9 w-auto object-contain"
               onError={(e) => { e.currentTarget.style.display = "none"; }}

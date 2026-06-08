@@ -153,7 +153,7 @@ export function FacultyModal({ faculty, open, onClose }: FacultyModalProps) {
               params={{ facultyId: faculty.id }}
               onClick={onClose}
               className="typo-btn text-sm px-5 py-2 rounded-lg transition-all duration-200 hover:opacity-90"
-              style={{ background: "#EAB308", color: "#101D6B" }}
+              style={{ background: "#B8860B", color: "#101D6B" }}
               data-ocid="faculty.read_more_button"
             >
               View Full Profile →

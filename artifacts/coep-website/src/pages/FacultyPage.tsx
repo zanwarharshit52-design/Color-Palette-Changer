@@ -150,7 +150,7 @@ export function FacultyPage() {
               className="w-16 h-16 rounded-2xl flex items-center justify-center flex-shrink-0 border border-white/20"
               style={{ background: "rgba(232,196,42,0.18)" }}
             >
-              <Users className="w-8 h-8" style={{ color: "#EAB308" }} />
+              <Users className="w-8 h-8" style={{ color: "#B8860B" }} />
             </motion.div>
             <div>
               <motion.p
@@ -167,7 +167,7 @@ export function FacultyPage() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.25 }}
               >
-                Our <span style={{ color: "#EAB308" }}>Faculty</span>
+                Our <span style={{ color: "#B8860B" }}>Faculty</span>
               </motion.h1>
               <motion.p
                 className="typo-hero-desc text-white/65 mt-2 max-w-xl"
@@ -196,7 +196,7 @@ export function FacultyPage() {
                   <stat.icon className="w-4 h-4 text-white/70" />
                 </div>
                 <div>
-                  <p className="typo-stat-number" style={{ color: "#EAB308" }}>
+                  <p className="typo-stat-number" style={{ color: "#B8860B" }}>
                     {stat.value}
                   </p>
                   <p className="typo-stat-label text-white/50 leading-tight">
@@ -380,7 +380,7 @@ export function FacultyPage() {
           <Link
             to={DMS_ROUTE}
             className="inline-flex items-center gap-2 px-7 py-3 rounded-xl font-body font-bold text-sm transition-all hover:scale-105 hover:brightness-110 shrink-0"
-            style={{ background: "#EAB308", color: "#4B5563" }}
+            style={{ background: "#B8860B", color: "#4B5563" }}
           >
             Explore DMS
             <ArrowRight className="w-4 h-4" />
@@ -429,7 +429,7 @@ function FacultyGridCard({ faculty, index }: CardProps) {
       {/* Gold top border — reveals on hover */}
       <motion.div
         className="absolute top-0 left-0 right-0 h-[3px] z-10"
-        style={{ background: "linear-gradient(to right, #EAB308, #f5d94d)" }}
+        style={{ background: "linear-gradient(to right, #B8860B, #f5d94d)" }}
         initial={{ scaleX: 0, originX: 0 }}
         animate={{ scaleX: hovered ? 1 : 0 }}
         transition={{ duration: 0.3 }}
@@ -462,7 +462,7 @@ function FacultyGridCard({ faculty, index }: CardProps) {
         {faculty.isSpecial && (
           <div
             className="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-body font-bold uppercase tracking-wider"
-            style={{ background: "#EAB308", color: "#4B5563" }}
+            style={{ background: "#B8860B", color: "#4B5563" }}
           >
             Featured
           </div>

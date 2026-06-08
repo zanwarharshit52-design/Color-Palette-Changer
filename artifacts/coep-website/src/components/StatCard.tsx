@@ -13,7 +13,7 @@ export function StatCard({ value, label, sublabel, delay = 0 }: StatCardProps) {
     >
       <span
         className="typo-stat-number leading-tight mb-1"
-        style={{ color: "#EAB308" }}
+        style={{ color: "#B8860B" }}
       >
         {value}
       </span>

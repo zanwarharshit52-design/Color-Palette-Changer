@@ -36,7 +36,7 @@ export function FacultyCard({ faculty, index }: FacultyCardProps) {
       {/* Gold top border — reveals on hover */}
       <motion.div
         className="absolute top-0 left-0 right-0 h-[3px] z-10"
-        style={{ background: "linear-gradient(to right, #EAB308, #f5d94d)" }}
+        style={{ background: "linear-gradient(to right, #B8860B, #f5d94d)" }}
         initial={{ scaleX: 0, originX: 0 }}
         animate={{ scaleX: hovered ? 1 : 0 }}
         transition={{ duration: 0.3 }}
@@ -66,7 +66,7 @@ export function FacultyCard({ faculty, index }: FacultyCardProps) {
         {faculty.isSpecial && (
           <div
             className="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-inter font-bold uppercase tracking-wider"
-            style={{ background: "#EAB308", color: "#101D6B" }}
+            style={{ background: "#B8860B", color: "#101D6B" }}
           >
             Featured
           </div>

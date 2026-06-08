@@ -173,7 +173,7 @@ export default function AuthoritiesPage() {
         <div
           className="absolute -top-20 -right-20 w-80 h-80 rounded-full opacity-10"
           style={{
-            background: "radial-gradient(circle, #EAB308 0%, transparent 70%)",
+            background: "radial-gradient(circle, #B8860B 0%, transparent 70%)",
           }}
           aria-hidden="true"
         />

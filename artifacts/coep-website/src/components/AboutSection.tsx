@@ -110,7 +110,7 @@ export function AboutSection() {
             className="px-4 py-1 mb-4 typo-section-label"
             style={{
               borderColor: "rgba(201,162,39,0.5)",
-              color: "#EAB308",
+              color: "#B8860B",
               background: "rgba(201,162,39,0.06)",
             }}
           >
@@ -143,7 +143,7 @@ export function AboutSection() {
               style={{ color: "#741513", fontSize: "1.6rem" }}
             >
               Department of Management Studies,{" "}
-              <span style={{ color: "#EAB308" }}>COEP Tech</span>
+              <span style={{ color: "#B8860B" }}>COEP Tech</span>
             </h3>
             <p className="typo-body font-source text-muted-foreground leading-relaxed">
               Established in academic year 2020-21, The department has grown by
@@ -192,7 +192,7 @@ export function AboutSection() {
                   >
                     <item.icon
                       className="w-4 h-4"
-                      style={{ color: "#EAB308" }}
+                      style={{ color: "#B8860B" }}
                     />
                   </div>
                   <span className="typo-body font-source text-sm text-muted-foreground">
@@ -224,7 +224,7 @@ export function AboutSection() {
                 >
                   <badge.icon
                     className="w-3.5 h-3.5"
-                    style={{ color: "#EAB308" }}
+                    style={{ color: "#B8860B" }}
                   />
                   {badge.label}
                 </motion.div>
@@ -263,7 +263,7 @@ export function AboutSection() {
               className="absolute -top-3 -right-3 w-16 h-16 rounded-full opacity-30 pointer-events-none"
               style={{
                 background:
-                  "radial-gradient(circle, #EAB308 0%, transparent 70%)",
+                  "radial-gradient(circle, #B8860B 0%, transparent 70%)",
               }}
             />
           </motion.div>
@@ -290,7 +290,7 @@ export function AboutSection() {
               }}
               data-ocid={`dms.about.stat.${i + 1}`}
             >
-              <p className="typo-stat-number" style={{ color: "#EAB308" }}>
+              <p className="typo-stat-number" style={{ color: "#B8860B" }}>
                 <AnimatedCounter value={stat.value} suffix={stat.suffix} />
               </p>
               <p
@@ -330,7 +330,7 @@ export function AboutSection() {
                   background:
                     i === 0
                       ? "linear-gradient(135deg, #741513 0%, #4B5563 100%)"
-                      : "linear-gradient(135deg, #EAB308 0%, #b89a18 100%)",
+                      : "linear-gradient(135deg, #B8860B 0%, #b89a18 100%)",
                 }}
               >
                 <item.icon

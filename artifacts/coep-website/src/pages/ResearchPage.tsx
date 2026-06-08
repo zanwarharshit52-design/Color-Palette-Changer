@@ -25,7 +25,7 @@ import { useEffect, useRef, useState } from "react";
 const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
 const MIDNIGHT = "#101D6B";
-const GOLD = "#EAB308";
+const GOLD = "#B8860B";
 
 // ─── Sub-tab definitions ─────────────────────────────────────────────────────
 const TABS = [

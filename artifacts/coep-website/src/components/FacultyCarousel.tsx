@@ -54,7 +54,7 @@ export function FacultyCarousel() {
         blur: 0,
         width: "320px",
         shadow: "0 20px 60px rgba(116,21,19,0.30)",
-        border: "2px solid #EAB308",
+        border: "2px solid #B8860B",
       };
     }
     if (absOffset === 1) {
@@ -112,7 +112,7 @@ export function FacultyCarousel() {
             Experienced academics and industry practitioners bringing diverse
             expertise and mentorship to every classroom.
           </p>
-          <div style={{ marginTop: "0.75rem", height: 3, width: 56, background: "#EAB308", borderRadius: 2, margin: "0.75rem auto 0" }} />
+          <div style={{ marginTop: "0.75rem", height: 3, width: 56, background: "#B8860B", borderRadius: 2, margin: "0.75rem auto 0" }} />
         </motion.div>
 
         {/* Spotlight Carousel */}
@@ -200,7 +200,7 @@ export function FacultyCarousel() {
                         className="h-1 w-full"
                         style={{
                           background:
-                            "linear-gradient(to right, #EAB308, #741513)",
+                            "linear-gradient(to right, #B8860B, #741513)",
                         }}
                       />
                     )}

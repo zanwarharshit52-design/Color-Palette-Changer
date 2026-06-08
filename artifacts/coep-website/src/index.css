@@ -36,8 +36,8 @@
   /* Primary palette */
   --coep-crimson: #741513;
   --coep-crimson-dark: #5A0F0E;
-  --coep-gold: #EAB308;
-  --coep-gold-light: #FACC15;
+  --coep-gold: #B8860B;
+  --coep-gold-light: #D4A017;
   --coep-obsidian: #101D6B;
   --coep-midnight: #101D6B;
   --coep-charcoal: #4B5563;
@@ -101,7 +101,7 @@
   --color-cobalt: #4B5563;
   --color-deep-blue: #101D6B;
   --color-midnight: #101D6B;
-  --color-gold: #EAB308;
+  --color-gold: #B8860B;
 
   --elevate-1: rgba(0,0,0,.03);
   --elevate-2: rgba(0,0,0,.08);
@@ -239,11 +239,11 @@
 .section-dark { background-color: #101D6B; }
 
 /* ── Yellow accent line utility ── */
-.gold-accent-top { border-top: 3px solid #EAB308; }
-.gold-accent-bottom { border-bottom: 2px solid rgba(234,179,8,0.35); }
+.gold-accent-top { border-top: 3px solid #B8860B; }
+.gold-accent-bottom { border-bottom: 2px solid rgba(184,134,11,0.35); }
 .gold-underline {
   display: inline-block;
-  border-bottom: 2px solid #EAB308;
+  border-bottom: 2px solid #B8860B;
   padding-bottom: 2px;
 }
 
@@ -263,7 +263,7 @@
 /* ── Premium section divider ── */
 .section-divider {
   height: 2px;
-  background: linear-gradient(90deg, transparent, #EAB308, transparent);
+  background: linear-gradient(90deg, transparent, #B8860B, transparent);
   opacity: 0.6;
 }
 

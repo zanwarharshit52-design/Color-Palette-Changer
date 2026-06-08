@@ -361,7 +361,7 @@ function PageLoader() {
       <div className="flex flex-col items-center gap-3">
         <div
           className="w-10 h-10 rounded-full border-2 border-t-transparent animate-spin"
-          style={{ borderColor: "#EAB308 transparent #741513 transparent" }}
+          style={{ borderColor: "#B8860B transparent #741513 transparent" }}
         />
         <p className="text-sm text-gray-500 font-inter">Loading…</p>
       </div>

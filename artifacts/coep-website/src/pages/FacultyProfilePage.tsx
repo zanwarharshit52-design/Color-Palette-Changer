@@ -16,7 +16,7 @@ import { useEffect, useRef } from "react";
 const NAVY = "#741513";
 const DARK_NAVY = "#4B5563";
 const LIGHT_NAVY = "#4B5563";
-const GOLD = "#EAB308";
+const GOLD = "#B8860B";
 
 const DMS_ROUTE =
   "/academics/schools/school-of-multidisciplinary-sciences/department-of-management-studies";
