@@ -41,7 +41,7 @@ export function FacultyModal({ faculty, open, onClose }: FacultyModalProps) {
         <div
           className="relative h-44 overflow-hidden"
           style={{
-            background: "linear-gradient(135deg, #374151, #DC2626, #4B5563)",
+            background: "linear-gradient(135deg, #0006B1, #741513, #4B5563)",
           }}
         >
           <div className="absolute inset-0 opacity-10">
@@ -64,7 +64,7 @@ export function FacultyModal({ faculty, open, onClose }: FacultyModalProps) {
           </div>
           {faculty.isSpecial && (
             <div className="absolute top-4 left-4">
-              <span className="typo-support text-[11px] uppercase tracking-wider px-3 py-1 rounded-full bg-[#DC2626] text-white">
+              <span className="typo-support text-[11px] uppercase tracking-wider px-3 py-1 rounded-full bg-[#741513] text-white">
                 Featured Faculty
               </span>
             </div>
@@ -75,13 +75,13 @@ export function FacultyModal({ faculty, open, onClose }: FacultyModalProps) {
         <div className="pt-14 px-8 pb-6 space-y-4 max-h-[70vh] overflow-y-auto">
           <DialogTitle
             className="font-baskerville font-semibold text-2xl leading-tight"
-            style={{ color: "#374151" }}
+            style={{ color: "#0006B1" }}
           >
             {faculty.name}
           </DialogTitle>
           <DialogDescription
             className="typo-section-label font-manrope text-base font-semibold -mt-3"
-            style={{ color: "#DC2626" }}
+            style={{ color: "#741513" }}
           >
             {faculty.designation}
           </DialogDescription>
@@ -92,7 +92,7 @@ export function FacultyModal({ faculty, open, onClose }: FacultyModalProps) {
               {faculty.email && (
                 <a
                   href={`mailto:${faculty.email}`}
-                  className="flex items-center gap-2 typo-support text-sm text-muted-foreground hover:text-[#DC2626] transition-colors"
+                  className="flex items-center gap-2 typo-support text-sm text-muted-foreground hover:text-[#741513] transition-colors"
                 >
                   <Mail className="w-4 h-4 flex-shrink-0" />
                   <span>{faculty.email}</span>
@@ -115,7 +115,7 @@ export function FacultyModal({ faculty, open, onClose }: FacultyModalProps) {
           {/* Bio */}
           <div className="space-y-2">
             <div className="flex items-center gap-2">
-              <BookOpen className="w-4 h-4" style={{ color: "#DC2626" }} />
+              <BookOpen className="w-4 h-4" style={{ color: "#741513" }} />
               <h4 className="typo-section-label font-cinzel font-semibold text-sm uppercase tracking-wider text-foreground">
                 About
               </h4>
@@ -128,7 +128,7 @@ export function FacultyModal({ faculty, open, onClose }: FacultyModalProps) {
           {/* Expertise */}
           <div className="space-y-2">
             <div className="flex items-center gap-2">
-              <Award className="w-4 h-4" style={{ color: "#DC2626" }} />
+              <Award className="w-4 h-4" style={{ color: "#741513" }} />
               <h4 className="typo-section-label font-cinzel font-semibold text-sm uppercase tracking-wider text-foreground">
                 Areas of Expertise
               </h4>
@@ -153,7 +153,7 @@ export function FacultyModal({ faculty, open, onClose }: FacultyModalProps) {
               params={{ facultyId: faculty.id }}
               onClick={onClose}
               className="typo-btn text-sm px-5 py-2 rounded-lg transition-all duration-200 hover:opacity-90"
-              style={{ background: "#EAB308", color: "#374151" }}
+              style={{ background: "#EAB308", color: "#0006B1" }}
               data-ocid="faculty.read_more_button"
             >
               View Full Profile →

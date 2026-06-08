@@ -63,7 +63,7 @@ export function FacultyPage() {
         className="relative overflow-hidden"
         style={{
           background:
-            "linear-gradient(135deg, #4B5563 0%, #DC2626 55%, #4B5563 100%)",
+            "linear-gradient(135deg, #4B5563 0%, #741513 55%, #4B5563 100%)",
           minHeight: "340px",
         }}
       >
@@ -235,7 +235,7 @@ export function FacultyPage() {
           <div className="relative flex-1 max-w-sm w-full">
             <Search
               className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 pointer-events-none"
-              style={{ color: "#DC2626" }}
+              style={{ color: "#741513" }}
             />
             <Input
               type="text"
@@ -244,7 +244,7 @@ export function FacultyPage() {
               onChange={(e) => setSearch(e.target.value)}
               className="pl-9 h-9 font-body text-sm border-2 focus-visible:ring-0"
               style={{
-                borderColor: search ? "#DC2626" : "#e2e8f0",
+                borderColor: search ? "#741513" : "#e2e8f0",
                 transition: "border-color 0.2s ease",
               }}
               data-ocid="faculty.search_input"
@@ -260,9 +260,9 @@ export function FacultyPage() {
                 onClick={() => setActiveSpec(spec)}
                 className="font-body text-xs font-semibold px-3 py-1.5 rounded-full border transition-all"
                 style={{
-                  background: activeSpec === spec ? "#DC2626" : "transparent",
-                  color: activeSpec === spec ? "#fff" : "#DC2626",
-                  borderColor: "#DC2626",
+                  background: activeSpec === spec ? "#741513" : "transparent",
+                  color: activeSpec === spec ? "#fff" : "#741513",
+                  borderColor: "#741513",
                 }}
                 whileTap={{ scale: 0.95 }}
                 data-ocid={`faculty.filter.${spec.toLowerCase()}`}
@@ -276,7 +276,7 @@ export function FacultyPage() {
             className="font-body text-xs hidden sm:block ml-auto"
             style={{ color: "#6b7280" }}
           >
-            <span style={{ color: "#DC2626", fontWeight: 700 }}>
+            <span style={{ color: "#741513", fontWeight: 700 }}>
               {filtered.length}
             </span>{" "}
             of {FACULTY_DATA.length} faculty
@@ -326,9 +326,9 @@ export function FacultyPage() {
               >
                 <div
                   className="w-20 h-20 rounded-full flex items-center justify-center mb-5"
-                  style={{ background: "rgba(200,16,46,0.08)" }}
+                  style={{ background: "rgba(116,21,19,0.08)" }}
                 >
-                  <Users className="w-9 h-9" style={{ color: "#DC2626" }} />
+                  <Users className="w-9 h-9" style={{ color: "#741513" }} />
                 </div>
                 <h3
                   className="typo-card-title font-semibold mb-2"
@@ -343,7 +343,7 @@ export function FacultyPage() {
                 <button
                   type="button"
                   className="typo-btn hover:underline"
-                  style={{ color: "#DC2626" }}
+                  style={{ color: "#741513" }}
                   onClick={() => {
                     setSearch("");
                     setActiveSpec("All");
@@ -361,7 +361,7 @@ export function FacultyPage() {
       <motion.section
         className="py-12 md:py-16"
         style={{
-          background: "linear-gradient(135deg, #4B5563 0%, #DC2626 100%)",
+          background: "linear-gradient(135deg, #4B5563 0%, #741513 100%)",
         }}
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
@@ -410,7 +410,7 @@ function FacultyGridCard({ faculty, index }: CardProps) {
       className="relative bg-white rounded-2xl overflow-hidden flex flex-col cursor-pointer"
       style={{
         boxShadow: hovered
-          ? "0 20px 48px rgba(200,16,46,0.18), 0 4px 12px rgba(0,0,0,0.08)"
+          ? "0 20px 48px rgba(116,21,19,0.18), 0 4px 12px rgba(0,0,0,0.08)"
           : "0 4px 20px rgba(0,0,0,0.07)",
         transition: "box-shadow 0.35s ease",
       }}
@@ -473,7 +473,7 @@ function FacultyGridCard({ faculty, index }: CardProps) {
           {hovered && (
             <motion.div
               className="absolute bottom-3 right-3 flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-body font-semibold"
-              style={{ background: "rgba(255,255,255,0.92)", color: "#DC2626" }}
+              style={{ background: "rgba(255,255,255,0.92)", color: "#741513" }}
               initial={{ opacity: 0, scale: 0.85 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.85 }}
@@ -497,7 +497,7 @@ function FacultyGridCard({ faculty, index }: CardProps) {
           </h3>
           <p
             className="typo-support mt-1 leading-snug line-clamp-2"
-            style={{ color: "#DC2626" }}
+            style={{ color: "#741513" }}
           >
             {faculty.designation}
           </p>
@@ -517,7 +517,7 @@ function FacultyGridCard({ faculty, index }: CardProps) {
             <span
               key={tag}
               className="font-body text-[10px] font-semibold px-2.5 py-0.5 rounded-full"
-              style={{ background: "rgba(200,16,46,0.08)", color: "#DC2626" }}
+              style={{ background: "rgba(116,21,19,0.08)", color: "#741513" }}
             >
               {tag}
             </span>
@@ -542,8 +542,8 @@ function FacultyGridCard({ faculty, index }: CardProps) {
           onClick={(e) => e.stopPropagation()}
           className="flex items-center justify-between px-4 py-2.5 rounded-xl font-body font-semibold text-sm mt-1 transition-all duration-300"
           style={{
-            background: hovered ? "#DC2626" : "#f0f4ff",
-            color: hovered ? "#fff" : "#DC2626",
+            background: hovered ? "#741513" : "#f0f4ff",
+            color: hovered ? "#fff" : "#741513",
           }}
           data-ocid={`faculty.view_profile.${index + 1}`}
           aria-label={`View profile of ${faculty.name}`}

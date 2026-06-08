@@ -53,7 +53,7 @@ export function FacultyCarousel() {
         opacity: 1,
         blur: 0,
         width: "320px",
-        shadow: "0 20px 60px rgba(200,16,46,0.30)",
+        shadow: "0 20px 60px rgba(116,21,19,0.30)",
         border: "2px solid #EAB308",
       };
     }
@@ -65,7 +65,7 @@ export function FacultyCarousel() {
         blur: 2,
         width: "220px",
         shadow: "0 6px 20px rgba(0,0,0,0.12)",
-        border: "1.5px solid rgba(200,16,46,0.25)",
+        border: "1.5px solid rgba(116,21,19,0.25)",
       };
     }
     return {
@@ -75,7 +75,7 @@ export function FacultyCarousel() {
       blur: 4,
       width: "170px",
       shadow: "0 4px 12px rgba(0,0,0,0.08)",
-      border: "1px solid rgba(200,16,46,0.12)",
+      border: "1px solid rgba(116,21,19,0.12)",
     };
   };
 
@@ -98,13 +98,13 @@ export function FacultyCarousel() {
         >
           <p
             className="typo-section-label mb-3 font-semibold"
-            style={{ color: "#DC2626" }}
+            style={{ color: "#741513" }}
           >
             Our Faculty
           </p>
           <h2
             className="typo-section-heading font-cinzel font-bold"
-            style={{ color: "#374151" }}
+            style={{ color: "#0006B1" }}
           >
             Meet Our Distinguished Faculty
           </h2>
@@ -134,9 +134,9 @@ export function FacultyCarousel() {
               data-ocid="dms.faculty.carousel.prev_button"
               className="absolute left-0 md:left-4 z-20 w-12 h-12 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-md"
               style={{
-                border: "2px solid #DC2626",
+                border: "2px solid #741513",
                 background: "white",
-                color: "#DC2626",
+                color: "#741513",
               }}
             >
               <ChevronLeft className="w-5 h-5" />
@@ -200,7 +200,7 @@ export function FacultyCarousel() {
                         className="h-1 w-full"
                         style={{
                           background:
-                            "linear-gradient(to right, #EAB308, #DC2626)",
+                            "linear-gradient(to right, #EAB308, #741513)",
                         }}
                       />
                     )}
@@ -217,13 +217,13 @@ export function FacultyCarousel() {
                         >
                           <h3
                             className="typo-card-title leading-snug"
-                            style={{ color: "#374151" }}
+                            style={{ color: "#0006B1" }}
                           >
                             {faculty.name}
                           </h3>
                           <p
                             className="typo-support mt-1"
-                            style={{ color: "#DC2626" }}
+                            style={{ color: "#741513" }}
                           >
                             {faculty.title}
                           </p>
@@ -239,9 +239,9 @@ export function FacultyCarousel() {
                                 variant="secondary"
                                 className="typo-support text-[10px] px-2 py-0.5"
                                 style={{
-                                  background: "rgba(200,16,46,0.07)",
-                                  color: "#DC2626",
-                                  border: "1px solid rgba(200,16,46,0.18)",
+                                  background: "rgba(116,21,19,0.07)",
+                                  color: "#741513",
+                                  border: "1px solid rgba(116,21,19,0.18)",
                                 }}
                               >
                                 {exp}
@@ -256,7 +256,7 @@ export function FacultyCarousel() {
                             onClick={(e) => e.stopPropagation()}
                             className="typo-btn mt-4 inline-flex items-center gap-1.5 text-xs px-4 py-2 rounded-lg transition-all duration-200 hover:opacity-90"
                             style={{
-                              background: "#DC2626",
+                              background: "#741513",
                               color: "white",
                             }}
                             data-ocid={`dms.faculty.view_profile.${index + 1}`}
@@ -273,13 +273,13 @@ export function FacultyCarousel() {
                       <div className="p-3 text-center">
                         <p
                           className="font-baskerville font-semibold text-xs truncate"
-                          style={{ color: "#374151" }}
+                          style={{ color: "#0006B1" }}
                         >
                           {faculty.name}
                         </p>
                         <p
                           className="typo-support font-inter text-[10px] truncate"
-                          style={{ color: "#DC2626" }}
+                          style={{ color: "#741513" }}
                         >
                           {faculty.title}
                         </p>
@@ -298,9 +298,9 @@ export function FacultyCarousel() {
               data-ocid="dms.faculty.carousel.next_button"
               className="absolute right-0 md:right-4 z-20 w-12 h-12 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-110 shadow-md"
               style={{
-                border: "2px solid #DC2626",
+                border: "2px solid #741513",
                 background: "white",
-                color: "#DC2626",
+                color: "#741513",
               }}
             >
               <ChevronRight className="w-5 h-5" />
@@ -322,7 +322,7 @@ export function FacultyCarousel() {
                 style={{
                   width: i === activeIndex ? "28px" : "8px",
                   height: "8px",
-                  background: i === activeIndex ? "#DC2626" : "#CBD5E0",
+                  background: i === activeIndex ? "#741513" : "#CBD5E0",
                 }}
               />
             ))}
@@ -339,7 +339,7 @@ export function FacultyCarousel() {
             <Button
               asChild
               className="typo-btn gap-2 px-8 py-3 rounded-full text-sm shadow-md hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
-              style={{ background: "#DC2626", color: "white" }}
+              style={{ background: "#741513", color: "white" }}
               data-ocid="dms.faculty.view_all_button"
             >
               <Link to={FACULTY_ROUTE}>

@@ -75,7 +75,7 @@ const SPECIALIZATIONS: Specialization[] = [
     id: "operations",
     label: "Operations",
     icon: Settings,
-    accentColor: "#DC2626",
+    accentColor: "#741513",
     cards: [
       {
         title: "Supply Chain Management",
@@ -113,7 +113,7 @@ const SPECIALIZATIONS: Specialization[] = [
     id: "marketing",
     label: "Marketing",
     icon: Megaphone,
-    accentColor: "#DC2626",
+    accentColor: "#741513",
     cards: [
       {
         title: "Brand Management",
@@ -189,7 +189,7 @@ const SPECIALIZATIONS: Specialization[] = [
     id: "analytics",
     label: "Business Analytics",
     icon: BarChart2,
-    accentColor: "#DC2626",
+    accentColor: "#741513",
     cards: [
       {
         title: "Data Science",
@@ -238,7 +238,7 @@ const MAIN_PROGRAMS = [
       "100% placement assistance",
       "Specializations in Finance, Marketing, Operations, HR",
     ],
-    gradient: "linear-gradient(135deg, #4B5563 0%, #DC2626 60%, #4B5563 100%)",
+    gradient: "linear-gradient(135deg, #4B5563 0%, #741513 60%, #4B5563 100%)",
   },
   {
     id: "mba-ba",
@@ -252,7 +252,7 @@ const MAIN_PROGRAMS = [
       "Tableau, Power BI & Python certifications",
       "Top analytics & consulting placements",
     ],
-    gradient: "linear-gradient(135deg, #DC2626 0%, #4B5563 50%, #444444 100%)",
+    gradient: "linear-gradient(135deg, #741513 0%, #4B5563 50%, #444444 100%)",
   },
 ];
 

@@ -12,9 +12,9 @@ import {
 import { useEffect, useRef } from "react";
 import { getAdminBySlug } from "../data/administration";
 
-const COBALT = "#DC2626";
+const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#374151";
+const MIDNIGHT = "#0006B1";
 const GOLD = "#EAB308";
 
 function AnimatedSection({
@@ -249,7 +249,7 @@ export default function AdminProfilePage() {
                 </p>
               )}
               {!profile.department && <div className="mb-6" />}
-              <p className="typo-body mb-8" style={{ color: "#374151" }}>
+              <p className="typo-body mb-8" style={{ color: "#0006B1" }}>
                 {profile.brief}
               </p>
               <div className="flex flex-col gap-2">
@@ -300,7 +300,7 @@ export default function AdminProfilePage() {
                 >
                   Overview
                 </h3>
-                <p className="typo-body" style={{ color: "#374151" }}>
+                <p className="typo-body" style={{ color: "#0006B1" }}>
                   {profile.brief}
                 </p>
                 {profile.specialization && (
@@ -374,7 +374,7 @@ export default function AdminProfilePage() {
                     <p
                       key={para.slice(0, 40)}
                       className="typo-body-lg italic mb-5 last:mb-0"
-                      style={{ color: "#374151", fontStyle: "italic" }}
+                      style={{ color: "#0006B1", fontStyle: "italic" }}
                     >
                       {para}
                     </p>
@@ -480,7 +480,7 @@ export default function AdminProfilePage() {
                             />
                             <p
                               className="typo-body text-sm leading-snug"
-                              style={{ color: "#374151" }}
+                              style={{ color: "#0006B1" }}
                             >
                               {edu}
                             </p>
@@ -524,7 +524,7 @@ export default function AdminProfilePage() {
                             >
                               <p
                                 className="typo-body text-sm"
-                                style={{ color: "#374151" }}
+                                style={{ color: "#0006B1" }}
                               >
                                 {exp}
                               </p>
@@ -562,7 +562,7 @@ export default function AdminProfilePage() {
                             </div>
                             <p
                               className="typo-body text-sm"
-                              style={{ color: "#374151" }}
+                              style={{ color: "#0006B1" }}
                             >
                               {achievement}
                             </p>

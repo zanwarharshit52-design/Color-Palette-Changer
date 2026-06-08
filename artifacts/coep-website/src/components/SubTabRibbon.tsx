@@ -2,9 +2,9 @@ import { cn } from "@/lib/utils";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
-const COBALT = "#DC2626";
+const COBALT = "#741513";
 const GOLD = "#EAB308";
-const MIDNIGHT = "#374151";
+const MIDNIGHT = "#0006B1";
 
 export interface SubTab {
   id: string;

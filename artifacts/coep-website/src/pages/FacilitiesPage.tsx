@@ -29,9 +29,9 @@ import {
 import { useEffect, useRef, useState } from "react";
 
 // ─── Brand Tokens ─────────────────────────────────────────────────────────────
-const COBALT = "#DC2626";
+const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#374151";
+const MIDNIGHT = "#0006B1";
 const GOLD = "#EAB308";
 
 // ─── Sub-tabs ─────────────────────────────────────────────────────────────────
@@ -355,7 +355,7 @@ function OverviewTab() {
           >
             <div
               className="w-11 h-11 rounded-lg flex items-center justify-center mb-4"
-              style={{ backgroundColor: "rgba(200,16,46,0.09)" }}
+              style={{ backgroundColor: "rgba(116,21,19,0.09)" }}
             >
               <card.icon className="w-5 h-5" style={{ color: COBALT }} />
             </div>
@@ -550,7 +550,7 @@ const LAB_CATEGORIES = [
   {
     icon: Wrench,
     category: "Mechanical Labs",
-    color: "#DC2626",
+    color: "#741513",
     labs: [
       "CAD/CAM Lab",
       "Manufacturing Lab",
@@ -769,7 +769,7 @@ function SportsTab() {
           >
             <div
               className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-3"
-              style={{ backgroundColor: "rgba(200,16,46,0.08)" }}
+              style={{ backgroundColor: "rgba(116,21,19,0.08)" }}
             >
               <sport.icon className="w-5 h-5" style={{ color: COBALT }} />
             </div>
@@ -1034,7 +1034,7 @@ function HostelsTab() {
         {/* Large hero card for boys' hostels */}
         <div
           className="rounded-2xl overflow-hidden shadow-premium mb-5"
-          style={{ border: "1px solid rgba(200,16,46,0.14)" }}
+          style={{ border: "1px solid rgba(116,21,19,0.14)" }}
           data-ocid="facilities.hostels.boys_hero"
         >
           <div className="grid md:grid-cols-5">
@@ -1082,7 +1082,7 @@ function HostelsTab() {
                     className="rounded-xl p-3 text-center transition-smooth hover:shadow-premium fade-in-up"
                     style={{
                       border: "1px solid rgba(193, 18, 31, 0.14)",
-                      background: "rgba(200,16,46,0.03)",
+                      background: "rgba(116,21,19,0.03)",
                       animationDelay: `${i * 60}ms`,
                     }}
                     data-ocid={`facilities.hostels.boys.${i + 1}`}
@@ -1167,7 +1167,7 @@ function HostelsTab() {
           <div className="flex flex-col gap-5">
             <div
               className="rounded-2xl overflow-hidden shadow-premium transition-smooth hover:shadow-premium-hover hover:-translate-y-1"
-              style={{ border: "1px solid rgba(200,16,46,0.14)" }}
+              style={{ border: "1px solid rgba(116,21,19,0.14)" }}
               data-ocid="facilities.hostels.girls.2"
             >
               <div className="relative">
@@ -1562,7 +1562,7 @@ function AuditoriumsTab() {
         className="rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center gap-6"
         style={{
           background: "#f5f8ff",
-          border: "1px solid rgba(200,16,46,0.14)",
+          border: "1px solid rgba(116,21,19,0.14)",
         }}
         data-ocid="facilities.auditoriums.booking_info"
       >

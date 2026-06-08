@@ -22,9 +22,9 @@ import {
 import { useNavigate, useParams } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 
-const COBALT = "#DC2626";
+const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#374151";
+const MIDNIGHT = "#0006B1";
 const GOLD = "#EAB308";
 
 const TABS = [
@@ -1197,13 +1197,13 @@ function FeeStructureContent() {
                   </td>
                   <td
                     className="py-3.5 px-5 tabular-nums"
-                    style={{ color: "#374151" }}
+                    style={{ color: "#0006B1" }}
                   >
                     {f.tuitionFee}
                   </td>
                   <td
                     className="py-3.5 px-5 tabular-nums"
-                    style={{ color: "#374151" }}
+                    style={{ color: "#0006B1" }}
                   >
                     {f.otherFees}
                   </td>

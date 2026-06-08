@@ -158,7 +158,7 @@ export default function AuthoritiesPage() {
         data-ocid="authorities.hero"
         className="relative overflow-hidden"
         style={{
-          background: "linear-gradient(135deg, #4B5563 0%, #DC2626 100%)",
+          background: "linear-gradient(135deg, #4B5563 0%, #741513 100%)",
           minHeight: "340px",
         }}
       >
@@ -215,7 +215,7 @@ export default function AuthoritiesPage() {
           </p>
           <div
             className="h-1 w-24 rounded-full fade-in-up"
-            style={{ background: "#DC2626", animationDelay: "340ms" }}
+            style={{ background: "#741513", animationDelay: "340ms" }}
             aria-hidden="true"
           />
         </div>
@@ -249,12 +249,12 @@ export default function AuthoritiesPage() {
               Governance Structure
             </span>
           </div>
-          <p className="typo-body-lg mb-5" style={{ color: "#374151" }}>
+          <p className="typo-body-lg mb-5" style={{ color: "#0006B1" }}>
             {AUTHORITIES_DATA.intro}
           </p>
           <div
             className="bg-cobalt-subtle border-l-4 border-cobalt rounded-lg px-6 py-4 typo-body"
-            style={{ color: "#374151" }}
+            style={{ color: "#0006B1" }}
           >
             <span className="font-inter font-bold text-cobalt">
               Legal Basis:{" "}
@@ -371,13 +371,13 @@ export default function AuthoritiesPage() {
       >
         <div
           className="absolute top-0 left-0 w-full h-1"
-          style={{ background: "#DC2626" }}
+          style={{ background: "#741513" }}
           aria-hidden="true"
         />
         <div
           className="absolute -right-24 top-1/2 -translate-y-1/2 w-72 h-72 rounded-full opacity-5"
           style={{
-            background: "radial-gradient(circle, #DC2626 0%, transparent 70%)",
+            background: "radial-gradient(circle, #741513 0%, transparent 70%)",
           }}
           aria-hidden="true"
         />

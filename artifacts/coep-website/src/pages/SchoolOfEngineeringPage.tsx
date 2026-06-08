@@ -10,9 +10,9 @@ import {
 } from "lucide-react";
 import { motion } from "motion/react";
 
-const COBALT = "#DC2626";
+const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#374151";
+const MIDNIGHT = "#0006B1";
 const GOLD = "#EAB308";
 
 const DEPARTMENTS = [

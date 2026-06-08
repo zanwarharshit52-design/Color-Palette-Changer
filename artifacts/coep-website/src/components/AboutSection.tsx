@@ -118,7 +118,7 @@ export function AboutSection() {
           </Badge>
           <h2
             className="typo-section-heading font-cinzel font-bold"
-            style={{ color: "#374151" }}
+            style={{ color: "#0006B1" }}
           >
             Shaping Future Business Leaders
           </h2>
@@ -140,7 +140,7 @@ export function AboutSection() {
           >
             <h3
               className="typo-section-heading font-cinzel font-bold leading-snug"
-              style={{ color: "#DC2626", fontSize: "1.6rem" }}
+              style={{ color: "#741513", fontSize: "1.6rem" }}
             >
               Department of Management Studies,{" "}
               <span style={{ color: "#EAB308" }}>COEP Tech</span>
@@ -219,7 +219,7 @@ export function AboutSection() {
                   style={{
                     background: "rgba(201,162,39,0.08)",
                     border: "1px solid rgba(201,162,39,0.35)",
-                    color: "#374151",
+                    color: "#0006B1",
                   }}
                 >
                   <badge.icon
@@ -295,7 +295,7 @@ export function AboutSection() {
               </p>
               <p
                 className="typo-stat-label font-inter font-semibold mt-1"
-                style={{ color: "#374151" }}
+                style={{ color: "#0006B1" }}
               >
                 {stat.label}
               </p>
@@ -319,9 +319,9 @@ export function AboutSection() {
               style={{
                 background:
                   i === 0
-                    ? "linear-gradient(135deg, rgba(200,16,46,0.06) 0%, rgba(200,16,46,0.03) 100%)"
+                    ? "linear-gradient(135deg, rgba(116,21,19,0.06) 0%, rgba(116,21,19,0.03) 100%)"
                     : "linear-gradient(135deg, rgba(201,162,39,0.08) 0%, rgba(201,162,39,0.03) 100%)",
-                border: `1.5px solid ${i === 0 ? "rgba(200,16,46,0.2)" : "rgba(201,162,39,0.35)"}`,
+                border: `1.5px solid ${i === 0 ? "rgba(116,21,19,0.2)" : "rgba(201,162,39,0.35)"}`,
               }}
             >
               <div
@@ -329,7 +329,7 @@ export function AboutSection() {
                 style={{
                   background:
                     i === 0
-                      ? "linear-gradient(135deg, #DC2626 0%, #4B5563 100%)"
+                      ? "linear-gradient(135deg, #741513 0%, #4B5563 100%)"
                       : "linear-gradient(135deg, #EAB308 0%, #b89a18 100%)",
                 }}
               >
@@ -341,7 +341,7 @@ export function AboutSection() {
               <div>
                 <h4
                   className="typo-section-heading font-cinzel font-bold text-lg mb-2"
-                  style={{ color: "#374151", fontSize: "1.1rem" }}
+                  style={{ color: "#0006B1", fontSize: "1.1rem" }}
                 >
                   {item.title}
                 </h4>

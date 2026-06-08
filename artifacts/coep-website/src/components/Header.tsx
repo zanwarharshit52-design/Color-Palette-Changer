@@ -14,16 +14,18 @@ import {
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
-/* ─── Brand colors (RUAN-style: white nav + crimson red) ─────────── */
+/* ─── Brand colors — Blue dominant + Red accent + Gold minimal ──── */
 const GOLD = "#EAB308";
 const GOLD_LIGHT = "#FACC15";
-const RED = "#DC2626";
-const BLACK = "#374151";
+const RED = "#741513";
+const BLUE_DARK = "#0006B1";
+const BLUE_BRIGHT = "#0013DE";
+const BLACK = "#0006B1";
 const WHITE = "#FFFFFF";
-const NAV_TEXT = "#4B5563";      /* Dark charcoal nav text on white bg */
+const NAV_TEXT = "#0006B1";      /* Deep blue nav text on white bg */
 const DARK_GREY = "#4B5563";
-const SUB_RIBBON_BG = "#374151"; /* Near-black top ribbon */
-const NAV_BG = "#FFFFFF";        /* White nav — RUAN style */
+const SUB_RIBBON_BG = "#0013DE"; /* Bright blue sub-ribbon */
+const NAV_BG = "#FFFFFF";        /* White nav */
 
 /* ─── Quick Links Ribbon (very top, white) ──────────────────────── */
 const QUICK_LINKS = [
@@ -44,8 +46,8 @@ function QuickLinksRibbon() {
     <div
       className="hidden md:flex items-center justify-between w-full"
       style={{
-        background: "#374151",
-        borderBottom: "1px solid rgba(201,162,39,0.3)",
+        background: `linear-gradient(90deg, ${BLUE_DARK} 0%, ${BLUE_BRIGHT} 100%)`,
+        borderBottom: "1px solid rgba(255,255,255,0.12)",
         height: "32px",
         fontSize: "0.68rem",
       }}
@@ -53,7 +55,7 @@ function QuickLinksRibbon() {
       <div className="max-w-[1280px] mx-auto px-4 xl:px-8 w-full flex items-center justify-between">
         <span
           className="font-inter font-semibold tracking-wider uppercase"
-          style={{ color: "#EAB308", fontSize: "0.62rem", letterSpacing: "0.1em" }}
+          style={{ color: GOLD, fontSize: "0.62rem", letterSpacing: "0.1em" }}
         >
           COEP Technological University — Est. 1854
         </span>
@@ -61,16 +63,16 @@ function QuickLinksRibbon() {
           {QUICK_LINKS.map((link, i) => (
             <span key={link.label} className="flex items-center">
               {i > 0 && (
-                <span style={{ color: "rgba(201,162,39,0.35)", padding: "0 4px" }}>|</span>
+                <span style={{ color: "rgba(255,255,255,0.30)", padding: "0 4px" }}>|</span>
               )}
               <a
                 href={link.href}
                 target={link.external ? "_blank" : undefined}
                 rel={link.external ? "noopener noreferrer" : undefined}
                 className="font-inter font-semibold transition-colors px-1.5 py-0.5"
-                style={{ color: "#EAB308", letterSpacing: "0.04em" }}
-                onMouseEnter={(e) => { e.currentTarget.style.color = "#fff"; }}
-                onMouseLeave={(e) => { e.currentTarget.style.color = "#EAB308"; }}
+                style={{ color: "rgba(255,255,255,0.85)", letterSpacing: "0.04em" }}
+                onMouseEnter={(e) => { e.currentTarget.style.color = GOLD; }}
+                onMouseLeave={(e) => { e.currentTarget.style.color = "rgba(255,255,255,0.85)"; }}
               >
                 {link.label}
               </a>
@@ -201,7 +203,7 @@ function SubRibbon() {
             <span key={item.label} className="flex items-center gap-4">
               <a
                 href={item.href}
-                className="font-inter transition-colors hover:text-[#DC2626]"
+                className="font-inter transition-colors hover:text-[#741513]"
                 style={{ color: "rgba(255,255,255,0.75)" }}
               >
                 {item.label}
@@ -215,7 +217,7 @@ function SubRibbon() {
         <div className="flex items-center gap-4">
           <a
             href="#"
-            className="font-inter transition-colors hover:text-[#DC2626]"
+            className="font-inter transition-colors hover:text-[#741513]"
             style={{ color: "rgba(255,255,255,0.75)" }}
           >
             Login
@@ -224,7 +226,7 @@ function SubRibbon() {
           <button
             type="button"
             aria-label="Search"
-            className="transition-colors hover:text-[#DC2626]"
+            className="transition-colors hover:text-[#741513]"
             style={{ color: "rgba(255,255,255,0.65)" }}
           >
             <Search className="w-3.5 h-3.5" />
@@ -243,7 +245,7 @@ function SubRibbon() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label={label}
-                className="transition-colors hover:text-[#DC2626]"
+                className="transition-colors hover:text-[#741513]"
                 style={{ color: "rgba(255,255,255,0.65)" }}
               >
                 <Icon className="w-3 h-3" />
@@ -405,9 +407,9 @@ function FlatDropdown({
                       <Link
                         to={link.href as "/"}
                         className="typo-footer-body flex items-center gap-2 py-1.5 transition-colors group"
-                        style={{ color: "#374151" }}
+                        style={{ color: "#0006B1" }}
                         onMouseEnter={(e) => { e.currentTarget.style.color = RED; }}
-                        onMouseLeave={(e) => { e.currentTarget.style.color = "#374151"; }}
+                        onMouseLeave={(e) => { e.currentTarget.style.color = "#0006B1"; }}
                         onClick={onClose}
                       >
                         <span
@@ -420,9 +422,9 @@ function FlatDropdown({
                       <a
                         href={link.href}
                         className="typo-footer-body flex items-center gap-2 py-1.5 transition-colors group"
-                        style={{ color: "#374151" }}
+                        style={{ color: "#0006B1" }}
                         onMouseEnter={(e) => { e.currentTarget.style.color = RED; }}
-                        onMouseLeave={(e) => { e.currentTarget.style.color = "#374151"; }}
+                        onMouseLeave={(e) => { e.currentTarget.style.color = "#0006B1"; }}
                         onClick={onClose}
                       >
                         <span

@@ -10,9 +10,9 @@ import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 
 const GOLD = "#EAB308";
-const RED = "#DC2626";
-const COBALT = "#DC2626";
-const DARK = "#374151";
+const RED = "#741513";
+const COBALT = "#741513";
+const DARK = "#0006B1";
 
 const DMS_BREADCRUMBS = [
   { label: "Home", to: "/" },
@@ -35,17 +35,17 @@ interface DmsSlide { image: string; fallbackGradient: string; subtitle: string; 
 const DMS_SLIDES: DmsSlide[] = [
   {
     image: "/assets/dms-mba-journey.jpg",
-    fallbackGradient: "linear-gradient(135deg, #DC2626 0%, #4B5563 100%)",
+    fallbackGradient: "linear-gradient(135deg, #741513 0%, #4B5563 100%)",
     subtitle: "Your MBA journey at COEP — from foundational management concepts to transformative leadership.",
   },
   {
     image: "/assets/coep-campus-hd.jpg",
-    fallbackGradient: "linear-gradient(135deg, #374151 0%, #DC2626 100%)",
+    fallbackGradient: "linear-gradient(135deg, #0006B1 0%, #741513 100%)",
     subtitle: "A premier MBA program with deep industry connections and a 95%+ placement record.",
   },
   {
     image: "/assets/generated/dms-hero-bg.dim_1600x900.jpg",
-    fallbackGradient: "linear-gradient(135deg, #DC2626 0%, #DC2626 100%)",
+    fallbackGradient: "linear-gradient(135deg, #741513 0%, #741513 100%)",
     subtitle: "Join a community of innovators, thinkers, and leaders — rooted in 172 years of excellence.",
   },
 ];
@@ -89,7 +89,7 @@ function DmsHeroSlider() {
             style={{
               objectFit: s.image.includes("dms-mba-journey") ? "contain" : "cover",
               objectPosition: "center",
-              background: s.image.includes("dms-mba-journey") ? '#374151' : undefined,
+              background: s.image.includes("dms-mba-journey") ? '#0006B1' : undefined,
               filter: "contrast(1.08) saturate(1.05) brightness(1.02)",
               imageRendering: "auto",
             }}
@@ -159,7 +159,7 @@ function DmsHeroSlider() {
             type="button"
             onClick={() => document.getElementById("programs")?.scrollIntoView({ behavior: "smooth" })}
             className="typo-btn px-6 py-2.5 rounded-full transition-all duration-200"
-            style={{ background: GOLD, color: '#374151' }}
+            style={{ background: GOLD, color: '#0006B1' }}
             onMouseEnter={(e) => { (e.currentTarget as HTMLButtonElement).style.background = "#b8960c"; }}
             onMouseLeave={(e) => { (e.currentTarget as HTMLButtonElement).style.background = GOLD; }}
           >
@@ -279,7 +279,7 @@ function WaveDivider({ flip = false }: { flip?: boolean }) {
   return (
     <div className="w-full overflow-hidden" style={{ height: "60px", transform: flip ? "scaleY(-1)" : "none" }}>
       <svg viewBox="0 0 1440 60" preserveAspectRatio="none" className="w-full h-full" aria-hidden="true">
-        <path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="rgba(200,16,46,0.05)" />
+        <path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="rgba(116,21,19,0.05)" />
       </svg>
     </div>
   );

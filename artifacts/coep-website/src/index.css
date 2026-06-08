@@ -34,12 +34,12 @@
 /* COEP Brand Colors — Red · Black · Yellow · Gray */
 :root {
   /* Primary palette */
-  --coep-crimson: #DC2626;
-  --coep-crimson-dark: #B91C1C;
+  --coep-crimson: #741513;
+  --coep-crimson-dark: #5A0F0E;
   --coep-gold: #EAB308;
   --coep-gold-light: #FACC15;
-  --coep-obsidian: #1F2937;
-  --coep-midnight: #374151;
+  --coep-obsidian: #0006B1;
+  --coep-midnight: #0006B1;
   --coep-charcoal: #4B5563;
   --coep-graphite: #6B7280;
   --coep-steel: #6B7280;
@@ -49,14 +49,14 @@
   --coep-platinum: #D1D5DB;
   --coep-white: #FFFFFF;
   --coep-off-white: #F9FAFB;
-  --coep-black: #374151;
+  --coep-black: #0006B1;
   --coep-mid-grey: #6B7280;
-  --coep-nav-text: #374151;
+  --coep-nav-text: #0006B1;
 
   /* Legacy compat */
-  --coep-red: #DC2626;
+  --coep-red: #741513;
   --coep-red-dark: #4B5563;
-  --coep-navy: #374151;
+  --coep-navy: #0006B1;
   --coep-dark-grey: #6B7280;
   --coep-light-grey: #E5E7EB;
   --coep-section-grey: #D1D5DB;
@@ -99,8 +99,8 @@
   --font-mono: "Courier New", monospace;
 
   --color-cobalt: #4B5563;
-  --color-deep-blue: #1F2937;
-  --color-midnight: #1F2937;
+  --color-deep-blue: #0006B1;
+  --color-midnight: #0006B1;
   --color-gold: #EAB308;
 
   --elevate-1: rgba(0,0,0,.03);
@@ -234,9 +234,9 @@
 .section-white { background-color: #FFFFFF; }
 .section-cream { background-color: #F5F5F5; }
 .section-cream-mid { background-color: #EBEBEB; }
-.section-grey { background-color: #E8E8E8; }
-.section-navy { background-color: #374151; }
-.section-dark { background-color: #1F2937; }
+.section-grey { background-color: #EEF0FF; }
+.section-navy { background-color: #0006B1; }
+.section-dark { background-color: #0006B1; }
 
 /* ── Yellow accent line utility ── */
 .gold-accent-top { border-top: 3px solid #EAB308; }

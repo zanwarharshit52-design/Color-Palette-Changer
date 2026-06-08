@@ -170,9 +170,9 @@ const PHASE_STYLES: Record<
 > = {
   Foundation: {
     bg: "rgba(193, 18, 31, 0.06)",
-    border: "#DC2626",
-    nodeGrad: "linear-gradient(135deg, #DC2626 0%, #4B5563 100%)",
-    text: "#DC2626",
+    border: "#741513",
+    nodeGrad: "linear-gradient(135deg, #741513 0%, #4B5563 100%)",
+    text: "#741513",
     glowColor: "rgba(193, 18, 31, 0.35)",
     label: "Year 1 · Semester 1",
   },
@@ -187,7 +187,7 @@ const PHASE_STYLES: Record<
   Advanced: {
     bg: "rgba(193, 18, 31, 0.05)",
     border: "#4B5563",
-    nodeGrad: "linear-gradient(135deg, #4B5563 0%, #DC2626 100%)",
+    nodeGrad: "linear-gradient(135deg, #4B5563 0%, #741513 100%)",
     text: "#4B5563",
     glowColor: "rgba(139, 0, 0, 0.3)",
     label: "Year 2 · Semester 3",
@@ -540,7 +540,7 @@ export function AcademicRoadmap() {
             className="px-5 py-1.5 mb-5 text-sm"
             style={{
               borderColor: "rgba(193, 18, 31, 0.35)",
-              color: "#DC2626",
+              color: "#741513",
               background: "rgba(193, 18, 31, 0.05)",
             }}
           >
@@ -552,11 +552,11 @@ export function AcademicRoadmap() {
           >
             Academic Roadmap
             <br />
-            <span style={{ color: "#DC2626" }}>— 2 Years, 4 Semesters</span>
+            <span style={{ color: "#741513" }}>— 2 Years, 4 Semesters</span>
           </h2>
           <p className="typo-body font-source text-muted-foreground max-w-2xl mx-auto text-xl leading-relaxed">
             Dual-track MBA: Choose between{" "}
-            <strong style={{ color: "#DC2626" }}>General Management</strong> and{" "}
+            <strong style={{ color: "#741513" }}>General Management</strong> and{" "}
             <strong style={{ color: "#4B5563" }}>Business Analytics</strong> —
             both designed for transformative, industry-ready leadership.
           </p>
@@ -628,9 +628,9 @@ export function AcademicRoadmap() {
                 style={{
                   background:
                     mobileTrack === t
-                      ? "linear-gradient(135deg, #DC2626 0%, #4B5563 100%)"
+                      ? "linear-gradient(135deg, #741513 0%, #4B5563 100%)"
                       : "transparent",
-                  color: mobileTrack === t ? "white" : "#DC2626",
+                  color: mobileTrack === t ? "white" : "#741513",
                   boxShadow:
                     mobileTrack === t
                       ? "0 4px 14px rgba(193, 18, 31, 0.3)"
@@ -650,7 +650,7 @@ export function AcademicRoadmap() {
             icon={Users}
             semesters={GM_SEMESTERS}
             track="gm"
-            color="#DC2626"
+            color="#741513"
           />
           <TrackColumn
             label="Business Analytics"
@@ -669,7 +669,7 @@ export function AcademicRoadmap() {
               icon={Users}
               semesters={GM_SEMESTERS}
               track="gm"
-              color="#DC2626"
+              color="#741513"
             />
           ) : (
             <TrackColumn

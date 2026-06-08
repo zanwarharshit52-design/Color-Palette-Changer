@@ -15,9 +15,9 @@ import {
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
-const COBALT = "#DC2626";
+const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#374151";
+const MIDNIGHT = "#0006B1";
 const GOLD = "#EAB308";
 
 const TABS = [
@@ -628,7 +628,7 @@ const CAT_CONFIG: Record<
   },
   Cultural: {
     bg: "#e8f0fe",
-    text: "#DC2626",
+    text: "#741513",
     icon: <Award className="w-3.5 h-3.5" />,
   },
   Social: {

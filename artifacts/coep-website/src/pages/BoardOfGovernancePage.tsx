@@ -5,9 +5,9 @@ import type { SubTab } from "../components/SubTabRibbon";
 import { BOARD_OF_GOVERNANCE } from "../data/aboutus";
 import type { BoardMember } from "../data/aboutus";
 
-const COBALT = "#DC2626";
+const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#374151";
+const MIDNIGHT = "#0006B1";
 const GOLD = "#EAB308";
 
 const ABOUT_US_TABS: SubTab[] = [
@@ -59,7 +59,7 @@ function HeroSection() {
     <section
       style={{
         background:
-          "linear-gradient(135deg, #4B5563 0%, #4B5563 45%, #DC2626 100%)",
+          "linear-gradient(135deg, #4B5563 0%, #4B5563 45%, #741513 100%)",
       }}
       className="relative overflow-hidden pt-28 pb-20 px-6"
       data-ocid="board-hero.section"
@@ -150,7 +150,7 @@ function ChairmanSection() {
               style={{
                 width: 148,
                 height: 148,
-                border: "4px solid #DC2626",
+                border: "4px solid #741513",
                 boxShadow: "0 0 0 6px rgba(193, 18, 31, 0.15)",
               }}
             >
@@ -189,7 +189,7 @@ function ChairmanSection() {
               }}
               aria-hidden
             />
-            <p className="typo-body" style={{ color: "#374151" }}>
+            <p className="typo-body" style={{ color: "#0006B1" }}>
               {chairman.bio}
             </p>
           </div>
@@ -219,7 +219,7 @@ function IntroSection() {
         <h2 className="typo-section-heading mb-6" style={{ color: DEEP_BLUE }}>
           About the Board
         </h2>
-        <p className="typo-body-lg mb-6" style={{ color: "#374151" }}>
+        <p className="typo-body-lg mb-6" style={{ color: "#0006B1" }}>
           {intro}
         </p>
         <div
@@ -312,7 +312,7 @@ function MembersSection() {
                   </td>
                   <td
                     className="py-4 px-5 typo-body"
-                    style={{ color: "#374151" }}
+                    style={{ color: "#0006B1" }}
                   >
                     {m.member}
                   </td>
@@ -449,7 +449,7 @@ function FrameworkSection() {
               >
                 {card.title}
               </h3>
-              <p className="typo-body" style={{ color: "#374151" }}>
+              <p className="typo-body" style={{ color: "#0006B1" }}>
                 {card.body}
               </p>
             </div>

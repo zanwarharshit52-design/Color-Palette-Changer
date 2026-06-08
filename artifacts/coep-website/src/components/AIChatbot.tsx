@@ -100,7 +100,7 @@ export function AIChatbot() {
           {/* Header */}
           <div
             className="flex items-center justify-between px-4 py-3 flex-shrink-0"
-            style={{ background: "#DC2626" }}
+            style={{ background: "#741513" }}
           >
             <div className="flex items-center gap-2">
               <Bot className="w-5 h-5 text-white" />
@@ -129,7 +129,7 @@ export function AIChatbot() {
                 {msg.role === "bot" && (
                   <div
                     className="w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 mr-2 mt-0.5"
-                    style={{ background: "#DC2626" }}
+                    style={{ background: "#741513" }}
                   >
                     <Bot className="w-3 h-3 text-white" />
                   </div>
@@ -138,7 +138,7 @@ export function AIChatbot() {
                   className="max-w-[75%] px-3 py-2 text-xs leading-relaxed whitespace-pre-line font-source"
                   style={{
                     background:
-                      msg.role === "bot" ? "rgba(200,16,46,0.08)" : "#DC2626",
+                      msg.role === "bot" ? "rgba(116,21,19,0.08)" : "#741513",
                     color: msg.role === "bot" ? "#4B5563" : "#fff",
                     borderRadius:
                       msg.role === "bot"
@@ -161,12 +161,12 @@ export function AIChatbot() {
                     onClick={() => handleQuickReply(qr)}
                     className="typo-support text-xs px-3 py-1.5 rounded-full border transition-smooth hover:text-white"
                     style={{
-                      borderColor: "#DC2626",
-                      color: "#DC2626",
+                      borderColor: "#741513",
+                      color: "#741513",
                       background: "transparent",
                     }}
                     onMouseEnter={(e) => {
-                      e.currentTarget.style.background = "#DC2626";
+                      e.currentTarget.style.background = "#741513";
                     }}
                     onMouseLeave={(e) => {
                       e.currentTarget.style.background = "transparent";
@@ -193,14 +193,14 @@ export function AIChatbot() {
               onKeyDown={(e) => e.key === "Enter" && handleSend()}
               placeholder="Type a question…"
               className="flex-1 text-xs outline-none bg-transparent font-source"
-              style={{ color: "#374151" }}
+              style={{ color: "#0006B1" }}
               data-ocid="chatbot.input"
             />
             <button
               type="button"
               onClick={handleSend}
               className="w-7 h-7 rounded-full flex items-center justify-center transition-smooth"
-              style={{ background: "#DC2626" }}
+              style={{ background: "#741513" }}
               aria-label="Send message"
               data-ocid="chatbot.submit_button"
             >
@@ -216,7 +216,7 @@ export function AIChatbot() {
         onClick={handleOpen}
         className="w-14 h-14 rounded-full flex items-center justify-center shadow-cobalt transition-smooth hover:scale-110"
         style={{
-          background: "#DC2626",
+          background: "#741513",
           animation: pulsed ? "chatbotPulse 2.5s ease-in-out 3" : undefined,
         }}
         aria-label="Open COEP Assistant"

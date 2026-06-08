@@ -5,9 +5,9 @@ import type { SubTab } from "../components/SubTabRibbon";
 import { ALUMNI_DATA, TIMELINE_DATA } from "../data/aboutus";
 import type { Alumni, TimelineEvent } from "../data/aboutus";
 
-const COBALT = "#DC2626";
+const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#374151";
+const MIDNIGHT = "#0006B1";
 const GOLD = "#EAB308";
 
 const ABOUT_US_TABS: SubTab[] = [
@@ -261,7 +261,7 @@ export default function AboutUniversityPage() {
         className="relative min-h-[420px] flex flex-col justify-center overflow-hidden"
         style={{
           background:
-            "linear-gradient(135deg, #4B5563 0%, #4B5563 45%, #DC2626 100%)",
+            "linear-gradient(135deg, #4B5563 0%, #4B5563 45%, #741513 100%)",
         }}
         data-ocid="about-university.hero"
       >
@@ -404,7 +404,7 @@ export default function AboutUniversityPage() {
               >
                 172 Years of Engineering Excellence
               </h2>
-              <p className="typo-body" style={{ color: "#374151" }}>
+              <p className="typo-body" style={{ color: "#0006B1" }}>
                 Established in the era of British in the year 1854, well before
                 any of the formal degree awarding universities took roots in
                 India, College of Engineering Pune (COEP) now known as COEP
@@ -413,14 +413,14 @@ export default function AboutUniversityPage() {
                 College of Engineering, Guindy, and IIT Roorkee, having glorious
                 history of 172 years.
               </p>
-              <p className="typo-body" style={{ color: "#374151" }}>
+              <p className="typo-body" style={{ color: "#0006B1" }}>
                 Started as the Poona Engineering Class and Mechanical School, it
                 was used for training officers involved in public works such as
                 the construction of buildings, dams, canals, railways and
                 bridges. The school was renamed several times before it became
                 College of Engineering, Poona (COEP), in the year 1911.
               </p>
-              <p className="typo-body" style={{ color: "#374151" }}>
+              <p className="typo-body" style={{ color: "#0006B1" }}>
                 It was initially affiliated to the University of Bombay for a
                 degree of Licentiate in Civil Engineering known as LCE and later
                 to the University of Pune. The degree programs in Civil
@@ -435,7 +435,7 @@ export default function AboutUniversityPage() {
               <div
                 className="rounded-2xl p-7 text-white relative overflow-hidden"
                 style={{
-                  background: "linear-gradient(135deg, #4B5563, #DC2626)",
+                  background: "linear-gradient(135deg, #4B5563, #741513)",
                 }}
               >
                 <div
@@ -510,7 +510,7 @@ export default function AboutUniversityPage() {
               className="absolute left-1/2 top-0 bottom-0 w-0.5 -translate-x-1/2 hidden md:block"
               style={{
                 background:
-                  "linear-gradient(to bottom, #DC2626, rgba(193, 18, 31, 0.1))",
+                  "linear-gradient(to bottom, #741513, rgba(193, 18, 31, 0.1))",
               }}
             />
             <div className="space-y-0">
@@ -571,7 +571,7 @@ export default function AboutUniversityPage() {
       <section
         className="py-14 text-white text-center"
         style={{
-          background: "linear-gradient(135deg, #4B5563 0%, #DC2626 100%)",
+          background: "linear-gradient(135deg, #4B5563 0%, #741513 100%)",
         }}
         data-ocid="about-university.cta"
       >

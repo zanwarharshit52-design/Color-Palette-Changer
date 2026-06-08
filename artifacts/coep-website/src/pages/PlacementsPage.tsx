@@ -22,9 +22,9 @@ import {
 } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
-const COBALT = "#DC2626";
+const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#374151";
+const MIDNIGHT = "#0006B1";
 const GOLD = "#EAB308";
 
 // ─── Sub-tabs ─────────────────────────────────────────────────────────────────
@@ -481,7 +481,7 @@ const RECRUITER_ROWS = [
 ];
 
 const SECTOR_COLORS: Record<string, string> = {
-  Technology: "#DC2626",
+  Technology: "#741513",
   Finance: "#4B5563",
   "IT Consulting": "#1a5e8a",
   "IT Services": "#2563eb",
@@ -489,7 +489,7 @@ const SECTOR_COLORS: Record<string, string> = {
   Engineering: "#0e7490",
   Manufacturing: "#065f46",
   Energy: "#4B5563",
-  "Automotive IT": "#DC2626",
+  "Automotive IT": "#741513",
   Automotive: "#059669",
   Industrial: "#b45309",
   "Precision Eng.": "#9f1239",
@@ -1414,7 +1414,7 @@ const ALUMNI = [
     batch: "2019",
     quote:
       "COEP's rigorous curriculum and TPC's structured mock interviews gave me the confidence and skills to crack Google. The faculty mentorship was exceptional.",
-    companyColor: "#DC2626",
+    companyColor: "#741513",
     initials: "PS",
   },
   {
@@ -1436,7 +1436,7 @@ const ALUMNI = [
     batch: "2020",
     quote:
       "COEP's MBA programme with its focus on analytical thinking and the TPC's finance-sector preparation workshops directly helped me land my role at Goldman Sachs.",
-    companyColor: "#374151",
+    companyColor: "#0006B1",
     initials: "SP",
   },
   {

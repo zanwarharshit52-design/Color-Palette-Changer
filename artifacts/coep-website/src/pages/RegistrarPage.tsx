@@ -12,9 +12,9 @@ import {
 import { useEffect, useRef } from "react";
 import { REGISTRAR } from "../data/administration";
 
-const COBALT = "#DC2626";
+const COBALT = "#741513";
 const DEEP_BLUE = "#4B5563";
-const MIDNIGHT = "#374151";
+const MIDNIGHT = "#0006B1";
 const GOLD = "#EAB308";
 
 function AnimatedSection({
@@ -82,7 +82,7 @@ function ContentCard({
           style={{
             background: accent
               ? "rgba(232,196,42,0.12)"
-              : "rgba(200,16,46,0.08)",
+              : "rgba(116,21,19,0.08)",
           }}
         >
           <Icon
@@ -166,7 +166,7 @@ export default function RegistrarPage() {
               >
                 {reg.designation}
               </p>
-              <p className="typo-body mb-8" style={{ color: "#374151" }}>
+              <p className="typo-body mb-8" style={{ color: "#0006B1" }}>
                 {reg.brief}
               </p>
               <div className="flex flex-col gap-2 mb-8">
@@ -197,7 +197,7 @@ export default function RegistrarPage() {
                   style={{
                     width: "320px",
                     aspectRatio: "4/5",
-                    border: "2px solid rgba(200,16,46,0.18)",
+                    border: "2px solid rgba(116,21,19,0.18)",
                     animation:
                       "revealScale 0.9s cubic-bezier(0.22,1,0.36,1) both",
                   }}
@@ -210,7 +210,7 @@ export default function RegistrarPage() {
                 </div>
                 <div
                   className="absolute -bottom-5 -right-5 w-24 h-24 rounded-full"
-                  style={{ background: "rgba(200,16,46,0.07)", zIndex: -1 }}
+                  style={{ background: "rgba(116,21,19,0.07)", zIndex: -1 }}
                 />
               </div>
             </div>
@@ -230,8 +230,8 @@ export default function RegistrarPage() {
             <div
               className="rounded-2xl p-8 md:p-12"
               style={{
-                background: "rgba(200,16,46,0.03)",
-                border: "1px solid rgba(200,16,46,0.1)",
+                background: "rgba(116,21,19,0.03)",
+                border: "1px solid rgba(116,21,19,0.1)",
                 borderLeftWidth: "4px",
                 borderLeftColor: DEEP_BLUE,
               }}
@@ -242,7 +242,7 @@ export default function RegistrarPage() {
               >
                 Overview
               </h3>
-              <p className="typo-body" style={{ color: "#374151" }}>
+              <p className="typo-body" style={{ color: "#0006B1" }}>
                 {reg.brief}
               </p>
               <p className="typo-body mt-4" style={{ color: "#4b5563" }}>
@@ -292,7 +292,7 @@ export default function RegistrarPage() {
                           key={area}
                           className="px-3 py-1 rounded-full typo-support text-xs"
                           style={{
-                            background: "rgba(200,16,46,0.08)",
+                            background: "rgba(116,21,19,0.08)",
                             color: DEEP_BLUE,
                           }}
                         >
@@ -316,7 +316,7 @@ export default function RegistrarPage() {
                           />
                           <p
                             className="typo-body text-sm leading-snug"
-                            style={{ color: "#374151" }}
+                            style={{ color: "#0006B1" }}
                           >
                             {edu}
                           </p>
@@ -334,7 +334,7 @@ export default function RegistrarPage() {
                   <ContentCard icon={Briefcase} title="Professional Experience">
                     <div
                       className="relative pl-6 border-l-2"
-                      style={{ borderColor: "rgba(200,16,46,0.15)" }}
+                      style={{ borderColor: "rgba(116,21,19,0.15)" }}
                     >
                       {reg.experience.map((exp) => (
                         <div
@@ -350,11 +350,11 @@ export default function RegistrarPage() {
                           />
                           <div
                             className="rounded-xl p-4"
-                            style={{ border: "1px solid rgba(200,16,46,0.08)" }}
+                            style={{ border: "1px solid rgba(116,21,19,0.08)" }}
                           >
                             <p
                               className="typo-body text-sm"
-                              style={{ color: "#374151" }}
+                              style={{ color: "#0006B1" }}
                             >
                               {exp}
                             </p>
@@ -392,7 +392,7 @@ export default function RegistrarPage() {
                           </div>
                           <p
                             className="typo-body text-sm"
-                            style={{ color: "#374151" }}
+                            style={{ color: "#0006B1" }}
                           >
                             {achievement}
                           </p>

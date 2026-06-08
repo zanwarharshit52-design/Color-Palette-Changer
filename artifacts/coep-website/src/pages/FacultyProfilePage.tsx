@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import { useEffect, useRef } from "react";
 
-const NAVY = "#DC2626";
+const NAVY = "#741513";
 const DARK_NAVY = "#4B5563";
 const LIGHT_NAVY = "#4B5563";
 const GOLD = "#EAB308";
@@ -87,7 +87,7 @@ function ContentCard({
           style={{
             background: accent
               ? "rgba(232,196,42,0.12)"
-              : "rgba(200,16,46,0.08)",
+              : "rgba(116,21,19,0.08)",
           }}
         >
           <Icon className="w-5 h-5" style={{ color: accent ? GOLD : NAVY }} />
@@ -117,7 +117,7 @@ export function FacultyProfilePage() {
         >
           <div
             className="w-20 h-20 rounded-full flex items-center justify-center mb-2"
-            style={{ background: "rgba(200,16,46,0.08)" }}
+            style={{ background: "rgba(116,21,19,0.08)" }}
           >
             <span className="text-3xl">🔍</span>
           </div>
@@ -211,7 +211,7 @@ export function FacultyProfilePage() {
                   style={{
                     width: "300px",
                     aspectRatio: "4/5",
-                    border: "2px solid rgba(200,16,46,0.15)",
+                    border: "2px solid rgba(116,21,19,0.15)",
                     animation:
                       "revealScale 0.9s cubic-bezier(0.22,1,0.36,1) both",
                   }}
@@ -275,7 +275,7 @@ export function FacultyProfilePage() {
               {faculty.bio && (
                 <p
                   className="typo-body leading-relaxed mb-8"
-                  style={{ color: "#374151" }}
+                  style={{ color: "#0006B1" }}
                 >
                   {faculty.bio}
                 </p>
@@ -357,7 +357,7 @@ export function FacultyProfilePage() {
                               key={area}
                               className="px-3 py-1 rounded-full text-xs font-semibold"
                               style={{
-                                background: "rgba(200,16,46,0.08)",
+                                background: "rgba(116,21,19,0.08)",
                                 color: NAVY,
                                 fontFamily: "Source Sans 3, sans-serif",
                               }}
@@ -408,7 +408,7 @@ export function FacultyProfilePage() {
                             <div>
                               <p
                                 className="typo-body leading-snug"
-                                style={{ color: "#374151" }}
+                                style={{ color: "#0006B1" }}
                               >
                                 {edu.degree}
                               </p>
@@ -440,7 +440,7 @@ export function FacultyProfilePage() {
                     >
                       <div
                         className="relative pl-6 border-l-2"
-                        style={{ borderColor: "rgba(200,16,46,0.15)" }}
+                        style={{ borderColor: "rgba(116,21,19,0.15)" }}
                       >
                         {faculty.experience.map((exp) => (
                           <div
@@ -454,12 +454,12 @@ export function FacultyProfilePage() {
                             <div
                               className="rounded-xl p-4"
                               style={{
-                                border: "1px solid rgba(200,16,46,0.08)",
+                                border: "1px solid rgba(116,21,19,0.08)",
                               }}
                             >
                               <p
                                 className="typo-support leading-relaxed"
-                                style={{ color: "#374151" }}
+                                style={{ color: "#0006B1" }}
                               >
                                 {exp}
                               </p>
@@ -502,7 +502,7 @@ export function FacultyProfilePage() {
                             </div>
                             <p
                               className="typo-body leading-relaxed"
-                              style={{ color: "#374151" }}
+                              style={{ color: "#0006B1" }}
                             >
                               {achievement}
                             </p>
@@ -519,8 +519,8 @@ export function FacultyProfilePage() {
                     <div
                       className="rounded-2xl p-8"
                       style={{
-                        background: "rgba(200,16,46,0.03)",
-                        border: "1px solid rgba(200,16,46,0.1)",
+                        background: "rgba(116,21,19,0.03)",
+                        border: "1px solid rgba(116,21,19,0.1)",
                         borderLeft: `4px solid ${NAVY}`,
                         borderLeftWidth: "4px",
                       }}
@@ -533,7 +533,7 @@ export function FacultyProfilePage() {
                       </h3>
                       <p
                         className="typo-body leading-relaxed"
-                        style={{ color: "#374151" }}
+                        style={{ color: "#0006B1" }}
                       >
                         {faculty.bio ||
                           "Detailed profile information for this faculty member is being updated. Please contact the department for more information."}
