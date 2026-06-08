@@ -24,7 +24,7 @@ const BLACK = "#101D6B";
 const WHITE = "#FFFFFF";
 const NAV_TEXT = "#101D6B";      /* Deep blue nav text on white bg */
 const DARK_GREY = "#4B5563";
-const SUB_RIBBON_BG = "#1A2FC9"; /* Bright blue sub-ribbon */
+const SUB_RIBBON_BG = "#741513"; /* Red sub-ribbon */
 const NAV_BG = "#FFFFFF";        /* White nav */
 
 /* ─── Quick Links Ribbon (very top, white) ──────────────────────── */
