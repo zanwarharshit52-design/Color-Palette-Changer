@@ -3,7 +3,7 @@ import { motion, useInView, useMotionValue, useSpring } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 
 const COBALT = "#741513";
-const DEEP_BLUE = "#4B5563";
+const DEEP_BLUE = "#101D6B";
 const MIDNIGHT = "#101D6B";
 const GOLD = "#B8860B";
 
@@ -16,30 +16,30 @@ const PLACEMENT_STATS = [
 
 const COMPANIES = [
   { name: "TCS", color: "#741513" },
-  { name: "Infosys", color: "#4B5563" },
+  { name: "Infosys", color: "#101D6B" },
   { name: "Wipro", color: "#741513" },
-  { name: "Cognizant", color: "#4B5563" },
+  { name: "Cognizant", color: "#101D6B" },
   { name: "KPMG", color: "#741513" },
-  { name: "Deloitte", color: "#4B5563" },
+  { name: "Deloitte", color: "#101D6B" },
   { name: "EY", color: "#B8860B" },
   { name: "PwC", color: "#741513" },
-  { name: "HDFC Bank", color: "#4B5563" },
+  { name: "HDFC Bank", color: "#101D6B" },
   { name: "ICICI Bank", color: "#741513" },
-  { name: "Axis Bank", color: "#4B5563" },
+  { name: "Axis Bank", color: "#101D6B" },
   { name: "Bajaj Finance", color: "#741513" },
-  { name: "Reliance", color: "#4B5563" },
+  { name: "Reliance", color: "#101D6B" },
   { name: "Mahindra", color: "#741513" },
-  { name: "L&T", color: "#4B5563" },
+  { name: "L&T", color: "#101D6B" },
   { name: "Bosch", color: "#741513" },
-  { name: "Emerson", color: "#4B5563" },
+  { name: "Emerson", color: "#101D6B" },
   { name: "Forbes Marshall", color: "#B8860B" },
-  { name: "Thermax", color: "#4B5563" },
+  { name: "Thermax", color: "#101D6B" },
   { name: "Cummins", color: "#741513" },
-  { name: "IBM", color: "#4B5563" },
+  { name: "IBM", color: "#101D6B" },
   { name: "Accenture", color: "#741513" },
-  { name: "Capgemini", color: "#4B5563" },
+  { name: "Capgemini", color: "#101D6B" },
   { name: "HCL", color: "#B8860B" },
-  { name: "Godrej", color: "#4B5563" },
+  { name: "Godrej", color: "#101D6B" },
 ];
 
 // Split companies into two rows for opposite-direction scrolling
@@ -181,7 +181,7 @@ export function PlacementsSection() {
       id="placements"
       className="py-24"
       style={{
-        background: "linear-gradient(180deg, #f7f8fc 0%, #edf0fb 100%)",
+        background: "linear-gradient(180deg, #F4F6FF 0%, #E8ECFF 100%)",
       }}
       data-ocid="dms.placements_section"
     >

@@ -35,7 +35,7 @@ interface DmsSlide { image: string; fallbackGradient: string; subtitle: string; 
 const DMS_SLIDES: DmsSlide[] = [
   {
     image: "/assets/dms-mba-journey.jpg",
-    fallbackGradient: "linear-gradient(135deg, #741513 0%, #4B5563 100%)",
+    fallbackGradient: "linear-gradient(135deg, #741513 0%, #101D6B 100%)",
     subtitle: "Your MBA journey at COEP — from foundational management concepts to transformative leadership.",
   },
   {

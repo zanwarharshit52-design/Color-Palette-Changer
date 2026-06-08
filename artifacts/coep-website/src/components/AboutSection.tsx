@@ -329,7 +329,7 @@ export function AboutSection() {
                 style={{
                   background:
                     i === 0
-                      ? "linear-gradient(135deg, #741513 0%, #4B5563 100%)"
+                      ? "linear-gradient(135deg, #741513 0%, #101D6B 100%)"
                       : "linear-gradient(135deg, #B8860B 0%, #b89a18 100%)",
                 }}
               >

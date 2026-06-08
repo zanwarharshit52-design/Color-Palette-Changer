@@ -37,7 +37,7 @@ const SPECIALIZATIONS: Specialization[] = [
     id: "finance",
     label: "Finance",
     icon: TrendingUp,
-    accentColor: "#332C6F",
+    accentColor: "#101D6B",
     cards: [
       {
         title: "Investment Banking",
@@ -238,7 +238,7 @@ const MAIN_PROGRAMS = [
       "100% placement assistance",
       "Specializations in Finance, Marketing, Operations, HR",
     ],
-    gradient: "linear-gradient(135deg, #4B5563 0%, #741513 60%, #4B5563 100%)",
+    gradient: "linear-gradient(135deg, #101D6B 0%, #741513 60%, #101D6B 100%)",
   },
   {
     id: "mba-ba",
@@ -252,7 +252,7 @@ const MAIN_PROGRAMS = [
       "Tableau, Power BI & Python certifications",
       "Top analytics & consulting placements",
     ],
-    gradient: "linear-gradient(135deg, #741513 0%, #4B5563 50%, #444444 100%)",
+    gradient: "linear-gradient(135deg, #741513 0%, #101D6B 50%, #101D6B 100%)",
   },
 ];
 
@@ -284,8 +284,8 @@ function DomainCurveCard({
       className="flex flex-col p-6 rounded-2xl cursor-default"
       style={{
         background: "#F8F7FF",
-        border: "1.5px solid rgba(51,44,111,0.14)",
-        boxShadow: "0 2px 12px rgba(51,44,111,0.07)",
+        border: "1.5px solid rgba(16,29,107,0.14)",
+        boxShadow: "0 2px 12px rgba(16,29,107,0.07)",
         transition: "border-color 0.25s ease, box-shadow 0.25s ease",
       }}
       data-ocid={`dms.programs.domain_card.${index + 1}`}
@@ -304,7 +304,7 @@ function DomainCurveCard({
       {/* Subtitle */}
       <p
         className="typo-body font-source text-sm leading-relaxed"
-        style={{ color: "#4B5563" }}
+        style={{ color: "#101D6B" }}
       >
         {card.subtitle}
       </p>
@@ -324,7 +324,7 @@ export function ProgramTabs() {
       id="programs"
       className="py-28"
       style={{
-        background: "linear-gradient(180deg, #f7f8fc 0%, #eef1f8 100%)",
+        background: "linear-gradient(180deg, #F4F6FF 0%, #EAEDff 100%)",
       }}
       data-ocid="dms.programs_section"
     >
@@ -341,16 +341,16 @@ export function ProgramTabs() {
             variant="outline"
             className="px-4 py-1 mb-4 text-sm"
             style={{
-              borderColor: "rgba(51,44,111,0.35)",
-              color: "#332C6F",
-              background: "rgba(51,44,111,0.05)",
+              borderColor: "rgba(16,29,107,0.35)",
+              color: "#101D6B",
+              background: "rgba(16,29,107,0.05)",
             }}
           >
             Our Programs
           </Badge>
           <h2
             className="typo-section-heading font-cinzel font-bold text-3xl md:text-5xl"
-            style={{ color: "#332C6F" }}
+            style={{ color: "#101D6B" }}
           >
             World-Class MBA Programs
           </h2>
@@ -371,10 +371,10 @@ export function ProgramTabs() {
               transition={{ duration: 0.6, delay: i * 0.15 }}
               whileHover={{
                 y: -8,
-                boxShadow: "0 24px 56px rgba(51,44,111,0.22)",
+                boxShadow: "0 24px 56px rgba(16,29,107,0.22)",
               }}
               className="rounded-2xl overflow-hidden flex flex-col cursor-pointer"
-              style={{ boxShadow: "0 8px 32px rgba(51,44,111,0.12)" }}
+              style={{ boxShadow: "0 8px 32px rgba(16,29,107,0.12)" }}
               data-ocid={`dms.programs.main_card.${i + 1}`}
             >
               {/* Gradient header */}
@@ -426,7 +426,7 @@ export function ProgramTabs() {
                     <li key={h} className="flex items-start gap-2.5">
                       <CheckCircle2
                         className="w-4 h-4 flex-shrink-0 mt-0.5"
-                        style={{ color: "#332C6F" }}
+                        style={{ color: "#101D6B" }}
                       />
                       <span className="typo-body font-source text-sm text-foreground">
                         {h}
@@ -462,7 +462,7 @@ export function ProgramTabs() {
         >
           <h3
             className="typo-section-heading font-cinzel font-bold text-3xl md:text-4xl mb-4"
-            style={{ color: "#332C6F" }}
+            style={{ color: "#101D6B" }}
           >
             Choose Your Specialisation
           </h3>
@@ -493,12 +493,12 @@ export function ProgramTabs() {
                 whileTap={{ scale: 0.97 }}
                 className="relative flex items-center gap-2.5 px-7 py-3 rounded-full font-semibold text-sm font-inter transition-colors duration-200 overflow-hidden"
                 style={{
-                  background: isActive ? "#332C6F" : "white",
-                  color: isActive ? "white" : "#332C6F",
-                  border: isActive ? "2px solid #332C6F" : "2px solid #332C6F",
+                  background: isActive ? "#101D6B" : "white",
+                  color: isActive ? "white" : "#101D6B",
+                  border: isActive ? "2px solid #101D6B" : "2px solid #101D6B",
                   boxShadow: isActive
-                    ? "0 8px 24px rgba(51,44,111,0.28)"
-                    : "0 2px 8px rgba(51,44,111,0.08)",
+                    ? "0 8px 24px rgba(16,29,107,0.28)"
+                    : "0 2px 8px rgba(16,29,107,0.08)",
                 }}
                 data-ocid={`dms.programs.spec_tab.${i + 1}`}
                 aria-pressed={isActive}
