@@ -17,14 +17,14 @@ import { useEffect, useRef, useState } from "react";
 /* ─── Brand colors — Blue dominant + Red accent + Gold minimal ──── */
 const GOLD = "#B8860B";
 const GOLD_LIGHT = "#D4A017";
-const RED = "#741513";
+const RED = "#ed1c24";
 const BLUE_DARK = "#101D6B";
 const BLUE_BRIGHT = "#1A2FC9";
 const BLACK = "#101D6B";
 const WHITE = "#FFFFFF";
 const NAV_TEXT = "#101D6B";      /* Deep blue nav text on white bg */
 const DARK_GREY = "#4B5563";
-const SUB_RIBBON_BG = "#741513"; /* Red sub-ribbon */
+const SUB_RIBBON_BG = "#ed1c24"; /* Bright red sub-ribbon */
 const NAV_BG = "#FFFFFF";        /* White nav */
 
 /* ─── Quick Links Ribbon (very top, white) ──────────────────────── */
@@ -46,9 +46,10 @@ function QuickLinksRibbon() {
     <div
       className="hidden md:flex items-center justify-between w-full"
       style={{
-        background: `linear-gradient(180deg, ${BLUE_DARK} 0%, #1E2D9A 100%)`,
-        height: "34px",
-        fontSize: "0.68rem",
+        background: BLUE_DARK,
+        borderBottom: `2px solid rgba(255,255,255,0.15)`,
+        height: "40px",
+        fontSize: "0.72rem",
       }}
     >
       <div className="max-w-[1280px] mx-auto px-4 xl:px-8 w-full flex items-center justify-between">
@@ -186,12 +187,13 @@ function SubRibbon() {
     <div
       className="hidden md:block"
       style={{
-        background: "linear-gradient(180deg, #1E2D9A 0%, #741513 100%)",
-        color: "rgba(255,255,255,0.7)",
-        fontSize: "0.75rem",
+        backgroundColor: SUB_RIBBON_BG,
+        borderBottom: "2px solid rgba(255,255,255,0.15)",
+        color: "rgba(255,255,255,0.95)",
+        fontSize: "0.78rem",
       }}
     >
-      <div className="max-w-[1280px] mx-auto px-4 xl:px-8 flex items-center justify-between h-9">
+      <div className="max-w-[1280px] mx-auto px-4 xl:px-8 flex items-center justify-between h-10">
         <div className="flex items-center gap-4">
           {[
             { label: "Students", href: "#" },
@@ -202,7 +204,7 @@ function SubRibbon() {
             <span key={item.label} className="flex items-center gap-4">
               <a
                 href={item.href}
-                className="font-inter transition-colors hover:text-[#741513]"
+                className="font-inter transition-colors hover:text-[#ed1c24]"
                 style={{ color: "rgba(255,255,255,0.75)" }}
               >
                 {item.label}
@@ -216,7 +218,7 @@ function SubRibbon() {
         <div className="flex items-center gap-4">
           <a
             href="#"
-            className="font-inter transition-colors hover:text-[#741513]"
+            className="font-inter transition-colors hover:text-[#ed1c24]"
             style={{ color: "rgba(255,255,255,0.75)" }}
           >
             Login
@@ -225,7 +227,7 @@ function SubRibbon() {
           <button
             type="button"
             aria-label="Search"
-            className="transition-colors hover:text-[#741513]"
+            className="transition-colors hover:text-[#ed1c24]"
             style={{ color: "rgba(255,255,255,0.65)" }}
           >
             <Search className="w-3.5 h-3.5" />
@@ -244,7 +246,7 @@ function SubRibbon() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label={label}
-                className="transition-colors hover:text-[#741513]"
+                className="transition-colors hover:text-[#ed1c24]"
                 style={{ color: "rgba(255,255,255,0.65)" }}
               >
                 <Icon className="w-3 h-3" />

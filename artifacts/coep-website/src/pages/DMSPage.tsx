@@ -10,8 +10,8 @@ import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 
 const GOLD = "#B8860B";
-const RED = "#741513";
-const COBALT = "#741513";
+const RED = "#ed1c24";
+const COBALT = "#ed1c24";
 const DARK = "#101D6B";
 
 const DMS_BREADCRUMBS = [
@@ -35,17 +35,17 @@ interface DmsSlide { image: string; fallbackGradient: string; subtitle: string; 
 const DMS_SLIDES: DmsSlide[] = [
   {
     image: "/assets/dms-mba-journey.jpg",
-    fallbackGradient: "linear-gradient(135deg, #741513 0%, #101D6B 100%)",
+    fallbackGradient: "linear-gradient(135deg, #ed1c24 0%, #101D6B 100%)",
     subtitle: "Your MBA journey at COEP — from foundational management concepts to transformative leadership.",
   },
   {
     image: "/assets/coep-campus-hd.jpg",
-    fallbackGradient: "linear-gradient(135deg, #101D6B 0%, #741513 100%)",
+    fallbackGradient: "linear-gradient(135deg, #101D6B 0%, #ed1c24 100%)",
     subtitle: "A premier MBA program with deep industry connections and a 95%+ placement record.",
   },
   {
     image: "/assets/generated/dms-hero-bg.dim_1600x900.jpg",
-    fallbackGradient: "linear-gradient(135deg, #741513 0%, #741513 100%)",
+    fallbackGradient: "linear-gradient(135deg, #ed1c24 0%, #ed1c24 100%)",
     subtitle: "Join a community of innovators, thinkers, and leaders — rooted in 172 years of excellence.",
   },
 ];

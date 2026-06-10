@@ -2,7 +2,7 @@ import { cn } from "@/lib/utils";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
-const COBALT = "#741513";
+const COBALT = "#ed1c24";
 const GOLD = "#B8860B";
 const MIDNIGHT = "#101D6B";
 

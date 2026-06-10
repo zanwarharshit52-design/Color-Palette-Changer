@@ -18,7 +18,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 
 /* ─── Brand palette — Blue 60% · Red 30% · Gold 10% ─────────────────── */
 const GOLD = "#B8860B";
-const RED = "#741513";
+const RED = "#ed1c24";
 const NAVY = "#101D6B";
 const BLUE_BRIGHT = "#1A2FC9";
 const DARK = NAVY; /* deep blue for headings & dark backgrounds */
@@ -60,24 +60,24 @@ interface EventItem {
   title: string; date: string; description: string; category: string; gradient: string;
 }
 const EVENTS: EventItem[] = [
-  { title: "ZEST '26 — Annual Technical Festival", date: "Jan 23–25, 2026", description: "COEP Tech's flagship technical extravaganza featuring robotics, hackathons, and innovation challenges drawing participants from 200+ colleges.", category: "Festival", gradient: "linear-gradient(135deg, #741513 0%, #101D6B 100%)" },
+  { title: "ZEST '26 — Annual Technical Festival", date: "Jan 23–25, 2026", description: "COEP Tech's flagship technical extravaganza featuring robotics, hackathons, and innovation challenges drawing participants from 200+ colleges.", category: "Festival", gradient: "linear-gradient(135deg, #ed1c24 0%, #101D6B 100%)" },
   { title: "98th Regatta Rowing Championships", date: "March 22, 2026", description: "Witness the spectacular 98th edition of COEP's legendary Regatta on the Mula river — Asia's oldest collegiate rowing event.", category: "Sports", gradient: "linear-gradient(135deg, #101D6B 0%, #1A2FC9 100%)" },
-  { title: "Impressions — Cultural Fest", date: "February 14–16, 2026", description: "Annual cultural festival celebrating music, dance, drama and fine arts with performances by renowned national artists.", category: "Culture", gradient: "linear-gradient(135deg, #B8860B 0%, #741513 100%)" },
-  { title: "Industry Connect Summit 2026", date: "April 10, 2026", description: "Annual conclave bringing industry leaders and COEP faculty together for panel discussions on emerging technology trends.", category: "Academic", gradient: "linear-gradient(135deg, #1A2FC9 0%, #741513 100%)" },
-  { title: "Research Paper Presentation Day", date: "March 28, 2026", description: "Showcase your research to faculty, industry experts, and peers. Best papers win publication support and cash awards.", category: "Research", gradient: "linear-gradient(135deg, #101D6B 0%, #741513 100%)" },
-  { title: "VIVEKMALA '26", date: "April 5–6, 2026", description: "From Vision to Victory — inter-college management and entrepreneurship conclave with case competitions and guest speakers.", category: "Management", gradient: "linear-gradient(135deg, #741513 0%, #1A2FC9 100%)" },
+  { title: "Impressions — Cultural Fest", date: "February 14–16, 2026", description: "Annual cultural festival celebrating music, dance, drama and fine arts with performances by renowned national artists.", category: "Culture", gradient: "linear-gradient(135deg, #B8860B 0%, #ed1c24 100%)" },
+  { title: "Industry Connect Summit 2026", date: "April 10, 2026", description: "Annual conclave bringing industry leaders and COEP faculty together for panel discussions on emerging technology trends.", category: "Academic", gradient: "linear-gradient(135deg, #1A2FC9 0%, #ed1c24 100%)" },
+  { title: "Research Paper Presentation Day", date: "March 28, 2026", description: "Showcase your research to faculty, industry experts, and peers. Best papers win publication support and cash awards.", category: "Research", gradient: "linear-gradient(135deg, #101D6B 0%, #ed1c24 100%)" },
+  { title: "VIVEKMALA '26", date: "April 5–6, 2026", description: "From Vision to Victory — inter-college management and entrepreneurship conclave with case competitions and guest speakers.", category: "Management", gradient: "linear-gradient(135deg, #ed1c24 0%, #1A2FC9 100%)" },
 ];
 
 interface NoticeItem {
   title: string; date: string; description: string; tag: string; gradient: string;
 }
 const NOTICES: NoticeItem[] = [
-  { title: "Examination Schedule 2024–25", date: "Issued: Dec 10, 2025", description: "End semester examinations for all UG and PG programs. Download hall tickets and report to exam halls 30 minutes early.", tag: "Examination", gradient: "linear-gradient(135deg, #741513 0%, #101D6B 100%)" },
-  { title: "Scholarship Application Deadline", date: "Last date: Jan 15, 2026", description: "Applications open for Government of Maharashtra merit and means-based scholarships. Submit required documents to the scholarship office.", tag: "Scholarship", gradient: "linear-gradient(135deg, #B8860B 0%, #741513 100%)" },
+  { title: "Examination Schedule 2024–25", date: "Issued: Dec 10, 2025", description: "End semester examinations for all UG and PG programs. Download hall tickets and report to exam halls 30 minutes early.", tag: "Examination", gradient: "linear-gradient(135deg, #ed1c24 0%, #101D6B 100%)" },
+  { title: "Scholarship Application Deadline", date: "Last date: Jan 15, 2026", description: "Applications open for Government of Maharashtra merit and means-based scholarships. Submit required documents to the scholarship office.", tag: "Scholarship", gradient: "linear-gradient(135deg, #B8860B 0%, #ed1c24 100%)" },
   { title: "Fee Payment — Last Date Notice", date: "Due: Jan 31, 2026", description: "Semester fee payment deadline for all enrolled students. Late submissions attract a penalty of ₹500 per day. Pay via SBI portal.", tag: "Finance", gradient: "linear-gradient(135deg, #101D6B 0%, #1A2FC9 100%)" },
-  { title: "Academic Calendar 2025–26 Released", date: "Published: Nov 1, 2025", description: "The official academic calendar for AY 2025–26 is now available. Review semester dates, holiday list, and examination windows.", tag: "Academic", gradient: "linear-gradient(135deg, #1A2FC9 0%, #741513 100%)" },
-  { title: "Holiday List 2024–25", date: "Updated: Jan 2025", description: "List of public holidays and university holidays for the academic year 2024–25 as approved by the Board of Governance.", tag: "General", gradient: "linear-gradient(135deg, #101D6B 0%, #741513 100%)" },
-  { title: "PhD Viva-Voce Schedule", date: "February 2026", description: "Open defense schedule for all registered PhD scholars for the February 2026 cycle. Candidates should contact their guides.", tag: "PhD", gradient: "linear-gradient(135deg, #741513 0%, #1A2FC9 100%)" },
+  { title: "Academic Calendar 2025–26 Released", date: "Published: Nov 1, 2025", description: "The official academic calendar for AY 2025–26 is now available. Review semester dates, holiday list, and examination windows.", tag: "Academic", gradient: "linear-gradient(135deg, #1A2FC9 0%, #ed1c24 100%)" },
+  { title: "Holiday List 2024–25", date: "Updated: Jan 2025", description: "List of public holidays and university holidays for the academic year 2024–25 as approved by the Board of Governance.", tag: "General", gradient: "linear-gradient(135deg, #101D6B 0%, #ed1c24 100%)" },
+  { title: "PhD Viva-Voce Schedule", date: "February 2026", description: "Open defense schedule for all registered PhD scholars for the February 2026 cycle. Candidates should contact their guides.", tag: "PhD", gradient: "linear-gradient(135deg, #ed1c24 0%, #1A2FC9 100%)" },
 ];
 
 interface NewsItem { num: number; title: string; date: string; excerpt: string; }
@@ -122,11 +122,11 @@ const TIMELINE_PREVIEW = [
 ];
 
 const LIFE_IMAGES = [
-  { label: "Historic Campus", gradient: "linear-gradient(135deg, #101D6B 20%, #741513 100%)" },
+  { label: "Historic Campus", gradient: "linear-gradient(135deg, #101D6B 20%, #ed1c24 100%)" },
   { label: "Sports & Athletics", gradient: "linear-gradient(135deg, #1A2FC9 0%, #101D6B 100%)" },
-  { label: "Cultural Fests", gradient: "linear-gradient(135deg, #741513 0%, #B8860B 100%)" },
+  { label: "Cultural Fests", gradient: "linear-gradient(135deg, #ed1c24 0%, #B8860B 100%)" },
   { label: "Research Labs", gradient: "linear-gradient(135deg, #101D6B 0%, #1A2FC9 100%)" },
-  { label: "Library", gradient: "linear-gradient(135deg, #1A2FC9 0%, #741513 100%)" },
+  { label: "Library", gradient: "linear-gradient(135deg, #1A2FC9 0%, #ed1c24 100%)" },
 ];
 
 /* ─── Hero slides ────────────────────────────────────────────────────── */
@@ -140,7 +140,7 @@ interface HeroSlide {
 const HERO_SLIDES: HeroSlide[] = [
   {
     image: "/assets/coep-campus-hd.jpg",
-    fallbackGradient: "linear-gradient(135deg, #101D6B 0%, #741513 100%)",
+    fallbackGradient: "linear-gradient(135deg, #101D6B 0%, #ed1c24 100%)",
     quote: "Big on Heritage. Bold on Technology.",
     attribution: "COEP Technological University · Since 1854",
     tag: "Since 1854",
@@ -154,14 +154,14 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     image: "/assets/hero-fireworks.png",
-    fallbackGradient: "linear-gradient(135deg, #741513 0%, #101D6B 100%)",
+    fallbackGradient: "linear-gradient(135deg, #ed1c24 0%, #101D6B 100%)",
     quote: "Shaping Minds. Building Nations.",
     attribution: "COEP Research & Innovation Park",
     tag: "Legacy",
   },
   {
     image: "/assets/engineering-ai-hero.png",
-    fallbackGradient: "linear-gradient(135deg, #1A2FC9 0%, #741513 100%)",
+    fallbackGradient: "linear-gradient(135deg, #1A2FC9 0%, #ed1c24 100%)",
     quote: "Empowering Students to Shape the Future with Knowledge & Purpose.",
     attribution: "NIRF Ranked · NAAC Accredited",
     tag: "Excellence",
@@ -868,7 +868,7 @@ function HistorySection() {
           {/* Centre spine + year nodes */}
           <div className="relative flex items-center" style={{ height: 48 }}>
             {/* Full-width horizontal line */}
-            <div className="absolute left-0 right-0 top-1/2 -translate-y-1/2 h-px" style={{ background: "linear-gradient(90deg, #101D6B, #741513, #1A2FC9)" }} />
+            <div className="absolute left-0 right-0 top-1/2 -translate-y-1/2 h-px" style={{ background: "linear-gradient(90deg, #101D6B, #ed1c24, #1A2FC9)" }} />
             {/* Year nodes */}
             {TIMELINE_PREVIEW.map((entry, index) => (
               <div key={`node-${entry.year}`} className="flex-1 flex justify-center relative z-10"
@@ -1112,7 +1112,7 @@ function ResearchCard({ paper, index }: { paper: ResearchPaper; index: number })
 
 function ResearchSection() {
   return (
-    <section className="py-20" style={{ background: `linear-gradient(135deg, #1A2FC9 0%, #101D6B 50%, #741513 100%)` }}>
+    <section className="py-20" style={{ background: `linear-gradient(135deg, #1A2FC9 0%, #101D6B 50%, #ed1c24 100%)` }}>
       <div className="container px-4 md:px-8">
         <SectionHead label="Knowledge Creation" title="Research & Innovation" desc="Pioneering discoveries at COEP Technological University" light />
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

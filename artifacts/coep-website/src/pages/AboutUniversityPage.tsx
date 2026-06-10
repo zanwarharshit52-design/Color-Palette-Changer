@@ -5,7 +5,7 @@ import type { SubTab } from "../components/SubTabRibbon";
 import { ALUMNI_DATA, TIMELINE_DATA } from "../data/aboutus";
 import type { Alumni, TimelineEvent } from "../data/aboutus";
 
-const COBALT = "#741513";
+const COBALT = "#ed1c24";
 const DEEP_BLUE = "#4B5563";
 const MIDNIGHT = "#101D6B";
 const GOLD = "#B8860B";
@@ -261,7 +261,7 @@ export default function AboutUniversityPage() {
         className="relative min-h-[420px] flex flex-col justify-center overflow-hidden"
         style={{
           background:
-            "linear-gradient(135deg, #4B5563 0%, #4B5563 45%, #741513 100%)",
+            "linear-gradient(135deg, #4B5563 0%, #4B5563 45%, #ed1c24 100%)",
         }}
         data-ocid="about-university.hero"
       >
@@ -435,7 +435,7 @@ export default function AboutUniversityPage() {
               <div
                 className="rounded-2xl p-7 text-white relative overflow-hidden"
                 style={{
-                  background: "linear-gradient(135deg, #4B5563, #741513)",
+                  background: "linear-gradient(135deg, #4B5563, #ed1c24)",
                 }}
               >
                 <div
@@ -510,7 +510,7 @@ export default function AboutUniversityPage() {
               className="absolute left-1/2 top-0 bottom-0 w-0.5 -translate-x-1/2 hidden md:block"
               style={{
                 background:
-                  "linear-gradient(to bottom, #741513, rgba(193, 18, 31, 0.1))",
+                  "linear-gradient(to bottom, #ed1c24, rgba(193, 18, 31, 0.1))",
               }}
             />
             <div className="space-y-0">
@@ -571,7 +571,7 @@ export default function AboutUniversityPage() {
       <section
         className="py-14 text-white text-center"
         style={{
-          background: "linear-gradient(135deg, #4B5563 0%, #741513 100%)",
+          background: "linear-gradient(135deg, #4B5563 0%, #ed1c24 100%)",
         }}
         data-ocid="about-university.cta"
       >

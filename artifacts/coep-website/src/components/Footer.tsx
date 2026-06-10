@@ -145,7 +145,7 @@ export function Footer() {
       className="text-white"
       data-testid="site-footer"
     >
-      <div className="w-full" style={{ height: "4px", background: `linear-gradient(90deg, #101D6B, #741513, ${GOLD}, #741513, #1A2FC9)`, boxShadow: "0 2px 8px rgba(0,0,0,0.35)" }} aria-hidden="true" />
+      <div className="w-full" style={{ height: "4px", background: `linear-gradient(90deg, #101D6B, #ed1c24, ${GOLD}, #ed1c24, #1A2FC9)`, boxShadow: "0 2px 8px rgba(0,0,0,0.35)" }} aria-hidden="true" />
 
       <div className="max-w-7xl mx-auto py-16 px-6 lg:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">

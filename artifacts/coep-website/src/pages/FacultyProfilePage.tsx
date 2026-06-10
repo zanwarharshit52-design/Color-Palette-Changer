@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import { useEffect, useRef } from "react";
 
-const NAVY = "#741513";
+const NAVY = "#ed1c24";
 const DARK_NAVY = "#4B5563";
 const LIGHT_NAVY = "#4B5563";
 const GOLD = "#B8860B";

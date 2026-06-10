@@ -77,7 +77,7 @@ export function FacultyCard({ faculty, index }: FacultyCardProps) {
               href={`mailto:${faculty.email}`}
               onClick={(e) => e.preventDefault()}
               className="absolute bottom-3 right-3 flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-inter font-semibold"
-              style={{ background: "rgba(255,255,255,0.92)", color: "#741513" }}
+              style={{ background: "rgba(255,255,255,0.92)", color: "#ed1c24" }}
               initial={{ opacity: 0, scale: 0.85 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.85 }}
@@ -101,7 +101,7 @@ export function FacultyCard({ faculty, index }: FacultyCardProps) {
           </h3>
           <p
             className="typo-support mt-1 leading-snug line-clamp-2"
-            style={{ color: "#741513" }}
+            style={{ color: "#ed1c24" }}
           >
             {faculty.designation}
           </p>
@@ -123,7 +123,7 @@ export function FacultyCard({ faculty, index }: FacultyCardProps) {
               className="typo-support text-[10px] px-2 py-0 font-normal border-0"
               style={{
                 background: "rgba(193, 18, 31, 0.08)",
-                color: "#741513",
+                color: "#ed1c24",
               }}
             >
               {tag}
@@ -147,8 +147,8 @@ export function FacultyCard({ faculty, index }: FacultyCardProps) {
           params={{ facultyId: faculty.id }}
           className="typo-btn flex items-center justify-between px-4 py-2.5 rounded-xl text-sm mt-1 transition-all duration-300"
           style={{
-            background: hovered ? "#741513" : "#fff3f3",
-            color: hovered ? "#fff" : "#741513",
+            background: hovered ? "#ed1c24" : "#fff3f3",
+            color: hovered ? "#fff" : "#ed1c24",
           }}
           data-ocid={`faculty.read_more.${index + 1}`}
         >

@@ -140,7 +140,7 @@ export function AboutSection() {
           >
             <h3
               className="typo-section-heading font-cinzel font-bold leading-snug"
-              style={{ color: "#741513", fontSize: "1.6rem" }}
+              style={{ color: "#ed1c24", fontSize: "1.6rem" }}
             >
               Department of Management Studies,{" "}
               <span style={{ color: "#B8860B" }}>COEP Tech</span>
@@ -329,7 +329,7 @@ export function AboutSection() {
                 style={{
                   background:
                     i === 0
-                      ? "linear-gradient(135deg, #741513 0%, #101D6B 100%)"
+                      ? "linear-gradient(135deg, #ed1c24 0%, #101D6B 100%)"
                       : "linear-gradient(135deg, #B8860B 0%, #b89a18 100%)",
                 }}
               >

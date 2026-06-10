@@ -22,7 +22,7 @@ import {
 } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
-const COBALT = "#741513";
+const COBALT = "#ed1c24";
 const DEEP_BLUE = "#4B5563";
 const MIDNIGHT = "#101D6B";
 const GOLD = "#B8860B";
@@ -481,7 +481,7 @@ const RECRUITER_ROWS = [
 ];
 
 const SECTOR_COLORS: Record<string, string> = {
-  Technology: "#741513",
+  Technology: "#ed1c24",
   Finance: "#4B5563",
   "IT Consulting": "#1a5e8a",
   "IT Services": "#2563eb",
@@ -489,7 +489,7 @@ const SECTOR_COLORS: Record<string, string> = {
   Engineering: "#0e7490",
   Manufacturing: "#065f46",
   Energy: "#4B5563",
-  "Automotive IT": "#741513",
+  "Automotive IT": "#ed1c24",
   Automotive: "#059669",
   Industrial: "#b45309",
   "Precision Eng.": "#9f1239",
@@ -1414,7 +1414,7 @@ const ALUMNI = [
     batch: "2019",
     quote:
       "COEP's rigorous curriculum and TPC's structured mock interviews gave me the confidence and skills to crack Google. The faculty mentorship was exceptional.",
-    companyColor: "#741513",
+    companyColor: "#ed1c24",
     initials: "PS",
   },
   {

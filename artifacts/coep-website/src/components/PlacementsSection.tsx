@@ -2,7 +2,7 @@ import { Badge } from "@/components/ui/badge";
 import { motion, useInView, useMotionValue, useSpring } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 
-const COBALT = "#741513";
+const COBALT = "#ed1c24";
 const DEEP_BLUE = "#101D6B";
 const MIDNIGHT = "#101D6B";
 const GOLD = "#B8860B";
@@ -15,28 +15,28 @@ const PLACEMENT_STATS = [
 ];
 
 const COMPANIES = [
-  { name: "TCS", color: "#741513" },
+  { name: "TCS", color: "#ed1c24" },
   { name: "Infosys", color: "#101D6B" },
-  { name: "Wipro", color: "#741513" },
+  { name: "Wipro", color: "#ed1c24" },
   { name: "Cognizant", color: "#101D6B" },
-  { name: "KPMG", color: "#741513" },
+  { name: "KPMG", color: "#ed1c24" },
   { name: "Deloitte", color: "#101D6B" },
   { name: "EY", color: "#B8860B" },
-  { name: "PwC", color: "#741513" },
+  { name: "PwC", color: "#ed1c24" },
   { name: "HDFC Bank", color: "#101D6B" },
-  { name: "ICICI Bank", color: "#741513" },
+  { name: "ICICI Bank", color: "#ed1c24" },
   { name: "Axis Bank", color: "#101D6B" },
-  { name: "Bajaj Finance", color: "#741513" },
+  { name: "Bajaj Finance", color: "#ed1c24" },
   { name: "Reliance", color: "#101D6B" },
-  { name: "Mahindra", color: "#741513" },
+  { name: "Mahindra", color: "#ed1c24" },
   { name: "L&T", color: "#101D6B" },
-  { name: "Bosch", color: "#741513" },
+  { name: "Bosch", color: "#ed1c24" },
   { name: "Emerson", color: "#101D6B" },
   { name: "Forbes Marshall", color: "#B8860B" },
   { name: "Thermax", color: "#101D6B" },
-  { name: "Cummins", color: "#741513" },
+  { name: "Cummins", color: "#ed1c24" },
   { name: "IBM", color: "#101D6B" },
-  { name: "Accenture", color: "#741513" },
+  { name: "Accenture", color: "#ed1c24" },
   { name: "Capgemini", color: "#101D6B" },
   { name: "HCL", color: "#B8860B" },
   { name: "Godrej", color: "#101D6B" },

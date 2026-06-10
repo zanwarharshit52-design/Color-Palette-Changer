@@ -158,7 +158,7 @@ export default function AuthoritiesPage() {
         data-ocid="authorities.hero"
         className="relative overflow-hidden"
         style={{
-          background: "linear-gradient(135deg, #4B5563 0%, #741513 100%)",
+          background: "linear-gradient(135deg, #4B5563 0%, #ed1c24 100%)",
           minHeight: "340px",
         }}
       >
@@ -215,7 +215,7 @@ export default function AuthoritiesPage() {
           </p>
           <div
             className="h-1 w-24 rounded-full fade-in-up"
-            style={{ background: "#741513", animationDelay: "340ms" }}
+            style={{ background: "#ed1c24", animationDelay: "340ms" }}
             aria-hidden="true"
           />
         </div>
@@ -371,13 +371,13 @@ export default function AuthoritiesPage() {
       >
         <div
           className="absolute top-0 left-0 w-full h-1"
-          style={{ background: "#741513" }}
+          style={{ background: "#ed1c24" }}
           aria-hidden="true"
         />
         <div
           className="absolute -right-24 top-1/2 -translate-y-1/2 w-72 h-72 rounded-full opacity-5"
           style={{
-            background: "radial-gradient(circle, #741513 0%, transparent 70%)",
+            background: "radial-gradient(circle, #ed1c24 0%, transparent 70%)",
           }}
           aria-hidden="true"
         />

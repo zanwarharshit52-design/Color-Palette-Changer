@@ -5,7 +5,7 @@ import type { SubTab } from "../components/SubTabRibbon";
 import { BOARD_OF_GOVERNANCE } from "../data/aboutus";
 import type { BoardMember } from "../data/aboutus";
 
-const COBALT = "#741513";
+const COBALT = "#ed1c24";
 const DEEP_BLUE = "#4B5563";
 const MIDNIGHT = "#101D6B";
 const GOLD = "#B8860B";
@@ -59,7 +59,7 @@ function HeroSection() {
     <section
       style={{
         background:
-          "linear-gradient(135deg, #4B5563 0%, #4B5563 45%, #741513 100%)",
+          "linear-gradient(135deg, #4B5563 0%, #4B5563 45%, #ed1c24 100%)",
       }}
       className="relative overflow-hidden pt-28 pb-20 px-6"
       data-ocid="board-hero.section"
@@ -150,7 +150,7 @@ function ChairmanSection() {
               style={{
                 width: 148,
                 height: 148,
-                border: "4px solid #741513",
+                border: "4px solid #ed1c24",
                 boxShadow: "0 0 0 6px rgba(193, 18, 31, 0.15)",
               }}
             >

@@ -14,7 +14,7 @@ import {
   VICE_CHANCELLOR,
 } from "../data/administration";
 
-const COBALT = "#741513";
+const COBALT = "#ed1c24";
 const DEEP_BLUE = "#4B5563";
 const MIDNIGHT = "#101D6B";
 const GOLD = "#B8860B";
@@ -852,7 +852,7 @@ export default function AdministrationPage() {
                         const fb = document.createElement("div");
                         fb.className = "img-fallback w-full h-full";
                         fb.style.background =
-                          "linear-gradient(135deg, #741513 0%, #4B5563 100%)";
+                          "linear-gradient(135deg, #ed1c24 0%, #4B5563 100%)";
                         parent.appendChild(fb);
                       }
                     }}

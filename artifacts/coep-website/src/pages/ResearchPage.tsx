@@ -22,7 +22,7 @@ import {
 import { useEffect, useRef, useState } from "react";
 
 // ─── Brand colours ───────────────────────────────────────────────────────────
-const COBALT = "#741513";
+const COBALT = "#ed1c24";
 const DEEP_BLUE = "#4B5563";
 const MIDNIGHT = "#101D6B";
 const GOLD = "#B8860B";

@@ -34,8 +34,8 @@
 /* COEP Brand Colors — Red · Black · Yellow · Gray */
 :root {
   /* Primary palette */
-  --coep-crimson: #741513;
-  --coep-crimson-dark: #5A0F0E;
+  --coep-crimson: #ed1c24;
+  --coep-crimson-dark: #c4161c;
   --coep-gold: #B8860B;
   --coep-gold-light: #D4A017;
   --coep-obsidian: #101D6B;
@@ -54,7 +54,7 @@
   --coep-nav-text: #101D6B;
 
   /* Legacy compat */
-  --coep-red: #741513;
+  --coep-red: #ed1c24;
   --coep-red-dark: #4B5563;
   --coep-navy: #101D6B;
   --coep-dark-grey: #6B7280;
