@@ -46,8 +46,8 @@ function QuickLinksRibbon() {
     <div
       className="hidden md:flex items-center justify-between w-full"
       style={{
-        background: BLUE_DARK,
-        borderBottom: `2px solid rgba(255,255,255,0.15)`,
+        background: RED,
+        borderBottom: `2px solid rgba(255,255,255,0.18)`,
         height: "40px",
         fontSize: "0.72rem",
       }}
@@ -55,7 +55,7 @@ function QuickLinksRibbon() {
       <div className="max-w-[1280px] mx-auto px-4 xl:px-8 w-full flex items-center justify-between">
         <span
           className="font-inter font-semibold tracking-wider uppercase"
-          style={{ color: GOLD, fontSize: "0.62rem", letterSpacing: "0.1em" }}
+          style={{ color: WHITE, fontSize: "0.62rem", letterSpacing: "0.1em" }}
         >
           COEP Technological University — Est. 1854
         </span>
@@ -187,7 +187,7 @@ function SubRibbon() {
     <div
       className="hidden md:block"
       style={{
-        backgroundColor: SUB_RIBBON_BG,
+        backgroundColor: "#c4161c",
         borderBottom: "2px solid rgba(255,255,255,0.15)",
         color: "rgba(255,255,255,0.95)",
         fontSize: "0.78rem",

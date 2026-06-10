@@ -269,8 +269,8 @@
 .section-cream { background-color: #F5F5F5; }
 .section-cream-mid { background-color: #EBEBEB; }
 .section-grey { background-color: #EEF0FF; }
-.section-navy { background-color: #101D6B; }
-.section-dark { background-color: #101D6B; }
+.section-navy { background-color: #ed1c24; }
+.section-dark { background-color: #c4161c; }
 
 /* ── Yellow accent line utility ── */
 .gold-accent-top { border-top: 3px solid #B8860B; }
